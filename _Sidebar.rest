@@ -2,8 +2,6 @@
 
 `CIME User's Guide <https://github.com/erika72/cime/wiki/CIME-Users-Guide>`_
 
-`CIME User's Guide - Section 2 <https://github.com/erika72/cime/wiki/CIME-Users-Guide/section-2>`_
-
 `CIME Developer's Guide <https://github.com/erika72/cime/wiki/CIME-Developers-Guide>`_
 
 `Editing this Wiki <https://github.com/erika72/cime/wiki/Editing-this-Wiki>`_
