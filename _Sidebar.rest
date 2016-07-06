@@ -1,7 +1,7 @@
 `Home <https://github.com/ESMCI/cime/wiki>`_
 
-`CIME User's Guide <https://github.com/ESMCI/cime/wiki/CIME-Users-Guide>`_
+`CIME User's Guide <https://github.com/erika72/cime/wiki/CIME-Users-Guide>`_
 
-`CIME Developer's Guide <https://github.com/ESMCI/cime/wiki/CIME-Developers-Guide>`_
+`CIME Developer's Guide <https://github.com/erika72/cime/wiki/CIME-Developers-Guide>`_
 
-`Editing this Wiki <https://github.com/ESMCI/cime/wiki/Editing-this-Wiki>`_
+`Editing this Wiki <https://github.com/erika72/cime/wiki/Editing-this-Wiki>`_
