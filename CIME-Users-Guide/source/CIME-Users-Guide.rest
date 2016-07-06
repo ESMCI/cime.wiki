@@ -9,6 +9,6 @@ Contents:
 
 `Using CIME - Basic <Using-CIME---Basic>`_
 
-`CIME User's Guide - Section 2 <https://github.com/erika72/cime/wiki/CIME-Users-Guide/section-2>`_
+`CIME User's Guide - Section 2 <section-2>`_
 
 `Using CIME - Advanced <CUG_UseAdv>`_
