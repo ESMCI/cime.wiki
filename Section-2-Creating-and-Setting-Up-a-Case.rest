@@ -1,8 +1,9 @@
 .. sidebar:: Sidebar Title
         :subtitle: Optional Sidebar Subtitle
 
-        lalalalalalalalalalala
-        lalalalalalalalalalala
+   Subsequent indented lines comprise
+   the body of the sidebar, and are
+   interpreted as body elements.
 
 The first step in creating a CESM experiment is to use create_newcase.
 
