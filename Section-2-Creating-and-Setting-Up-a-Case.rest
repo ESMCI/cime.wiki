@@ -22,7 +22,11 @@ The new component set (compset) longname has the form::
   WAV  = [SWAV, XWAV]				   
   BGC  = optional BGC scenario                    
 
-  The OPTIONAL %phys attributes specify sub-modes of the given system. For example DOCN%DOM is the  DOCN data ocean (rather than slab-ocean) mode. ALL the possible %phys choices for each component are listed by the calling **create_newcase** with the -list compsets argument. ALL data models now have a %phys option that corresponds to the data model mode 
+  The OPTIONAL %phys attributes specify sub-modes of the given system
+  For example DOCN%DOM is the  DOCN data ocean (rather than slab-ocean) 
+  mode. ALL the possible %phys choices for each component are listed by
+  the calling **create_newcase** with the -list compsets argument. ALL 
+  data models now have a %phys option that corresponds to the data model mode 
 
 As an example, the new longname, 20TR_CAM4_CLM40%CN_CICE_POP2_RTM_SGLC_SWAV, refers to running the prognostic components CAM, CLM, RTM, CICE, POP2 with stubs SGLC and SWAV components. The particular configuration will be a transient 1850 to 2000 run using cam5 physics, clm4.0 physics with clm4.0 cn, prognostic cice (default) and pop2 (default). The shortname and alias for this compset are now B_1850-2000_CAM5_CN and B20TRC5CN, which correspond to the CESM1.1 series longname and shortname, respectively. Any one of the three compset names (longname, shortname or alias) can be used as input to **create_newcase**. It is now also much easier to create your own custom compset (see How do I create my own compset?). All the out-of-the-box CESM1.2 release series compsets are listed in component sets. Upon clicking on any of the long names a pop up box will appear that provides more details of the component configuration.
 
