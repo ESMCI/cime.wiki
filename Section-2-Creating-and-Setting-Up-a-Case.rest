@@ -10,10 +10,9 @@ New Component Set Naming Convention
 
 The new component set (compset) longname has the form
 
-::
-TIME_ATM[%phys]_LND[%phys]_ICE[%phys]_OCN[%phys]_ROF[%phys]_GLC[%phys]_WAV[%phys][_BGC%phys]
+``TIME_ATM[%phys]_LND[%phys]_ICE[%phys]_OCN[%phys]_ROF[%phys]_GLC[%phys]_WAV[%phys][_BGC%phys]
 
-::
+
 TIME = model time period (e.g. 2000, 20TR, RCP8...)   
 ATM  = [CAM4, CAM5, DATM, SATM, XATM]	   
 LND  = [CLM40, CLM45, DLND, SLND, XLND]	   
@@ -22,7 +21,7 @@ OCN  = [POP2, DOCN, SOCN, XOCN,AQUAP]
 ROF  = [RTM, DROF, SROF, XROF]		   
 GLC  = [CISM1, SGLC, XGLC]			   
 WAV  = [SWAV, XWAV]				   
-BGC  = optional BGC scenario                    
+BGC  = optional BGC scenario``                    
 
 The OPTIONAL %phys attributes specify sub-modes of the given system
 For example DOCN%DOM is the  DOCN data ocean (rather than slab-ocean) mode.
