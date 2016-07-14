@@ -1,3 +1,9 @@
+.. sidebar:: Sidebar Title
+        :subtitle: Optional Sidebar Subtitle
+
+        lalalalalalalalalalala
+        lalalalalalalalalalala
+
 The first step in creating a CESM experiment is to use create_newcase.
 
 How to create a new case
