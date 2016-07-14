@@ -109,6 +109,12 @@ As a more general description, create_newcase creates the directory $CASEROOT, w
 
 Table 2-1. Result of invoking create_newcase
 
+.. csv-table:: a title
+   :header: "name", "firstname", "age"
+   :widths: 20, 20, 50
+
+   "sunny", "leigh", "suck it up buttercup"
+
 Directory or Filename	Description
 README.case	File detailing your create_newcase usage. This is a good place for you to keep track of runtime problems and changes.
 CaseStatus	File containing a list of operations done in the current case.
