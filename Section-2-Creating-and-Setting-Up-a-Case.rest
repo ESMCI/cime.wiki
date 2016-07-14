@@ -107,13 +107,13 @@ This example creates a $CASEROOT directory ~/cesm1/example1 where $CASE is "exam
 
 As a more general description, create_newcase creates the directory $CASEROOT, which is specified by the -case option. In $CASEROOT, create_newcase installs files to build and run the model and perform long term archiving of the case on the target platform. create_newcase also creates the directory $CASEROOT/Buildconf/, that in turn contains scripts to generate component namelist and build component libraries. The table below outlines the files and directories created by create_newcase
 
-Table 2-1. Result of invoking create_newcase
 
-.. csv-table:: a title
-   :header: "name", "firstname", "age"
-   :widths: 20, 20, 50
 
-   "sunny", "leigh", "suck it up buttercup"
+.. csv-table:: Table 2-1. Result of invoking create_newcase
+   :header: "Directory or Filename", "Description"
+   :widths: 50, 600
+
+   "README.case", "File detailing your create_newcase usage. This is a good place for you to keep track of runtime problems and changes."
 
 Directory or Filename	Description
 README.case	File detailing your create_newcase usage. This is a good place for you to keep track of runtime problems and changes.
