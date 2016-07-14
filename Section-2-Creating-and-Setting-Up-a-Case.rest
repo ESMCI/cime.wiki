@@ -33,22 +33,21 @@ As an example, the new longname, 20TR_CAM4_CLM40%CN_CICE_POP2_RTM_SGLC_SWAV, ref
 New Overall Model Grid Naming Convention
 ========================================
 
-The new model grid longname has the form
+The new model grid longname has the form::
 
+  a%name_l%name_oi%name_r%name_m%mask_g%name_w%name
 
-a%name_l%name_oi%name_r%name_m%mask_g%name_w%name
+  a%  = atmosphere grid 
+  l%  = land grid 
+  oi% = ocean/sea-ice grid (must be the same) 
+  r%  = river grid 
+  m%  = land mask grid 
+  g%  = internal land-ice (CISM) grid
+  w%  = wave component grid (not relevant in CESM1.2 series) 
 
-a%  = atmosphere grid 
-l%  = land grid 
-oi% = ocean/sea-ice grid (must be the same) 
-r%  = river grid 
-m%  = land mask grid 
-g%  = internal land-ice (CISM) grid
-w%  = wave component grid (not relevant in CESM1.2 series) 
-
-From the point of view of model coupling - the glc (CISM) grid is assumed to
-be identical to the land grid. However, the internal CISM grid can be different, 
-and is specified by the g% value.
+  From the point of view of model coupling - the glc (CISM) grid is assumed to
+  be identical to the land grid. However, the internal CISM grid can be different, 
+  and is specified by the g% value.
 
 As an example, the new longname, a%ne30np4_l%ne30np4_oi%gx1v6_r%r05_m%gx1v6_g%null_w%null, refers to running an ne30np4 spectral element 1-degree atmosphere and land grids a gx1v6 Greenland pole 1-degree ocean and sea-ice grids a 1/2 degree river routing grid, null wave and internal cism grids and an ocean/land mask that is determined by the gx1v6 ocean mask. The shortname and alias for this grid are now ne30np4_gx1v6 and ne30_g16, which correspond to the CESM1.1 series longname and shortname respectively. Any one of the three grid names (longname, shortname or alias) can be used as input to **create_newcase**. It is now simpler for you to introduce new user defined grids (see Adding a new user-defined grid). All the out-of-the-box CESM1.2 release series model grids are listed in grids . Upon clicking on any of the long names a pop up box will appear that provides more details of the model grid.
 
@@ -70,10 +69,9 @@ Component grids (such as the atmosphere grid or ocean grid above) are denoted by
 Using create_newcase
 ====================
 
-You should first use the -h option in calling **create_newcase** to document its input options. In addition, the **create_newcase** -list [compsets,grids,machine] option can also be used to see which component sets, model grids, and machines are supported. The links above, however, provide a much more complete determination. **create_newcase** can be called with the following arguments:
+You should first use the -h option in calling **create_newcase** to document its input options. In addition, the **create_newcase** -list [compsets,grids,machine] option can also be used to see which component sets, model grids, and machines are supported. The links above, however, provide a much more complete determination. **create_newcase** can be called with the following arguments:::
 
-
-create_newcase \     
+  create_newcase \     
      -case case-name \        
      -compset component-set \      
      -res resolution \         
@@ -95,14 +93,13 @@ create_newcase \
 
 Required arguments to **create_newcase** are -case, -mach, -compset and -res. If you want to use your own pes setup file, specify the full pathname of that file for the optional -pes_file argument. The required pes_file format is provided at $CCSMROOT/scripts/sample_pes_file.xml.
 
-Following is a simple example of using **create_newcase**: In what follows, $CCSMROOT is the full pathname of the root directory of the CESM distribution.
-
+Following is a simple example of using **create_newcase**: In what follows, $CCSMROOT is the full pathname of the root directory of the CESM distribution.::
  
-> cd $CCSMROOT/scripts 
-> create_newcase -case ~/cesm/example1 \ 
-  -compset B_1850_CAM5_CN \ 
-  -res ne30np4_gx1v6 \
-  -mach yellowstone
+  > cd $CCSMROOT/scripts 
+  > create_newcase -case ~/cesm/example1 \ 
+    -compset B_1850_CAM5_CN \ 
+    -res ne30np4_gx1v6 \
+    -mach yellowstone
 
 This example creates a $CASEROOT directory ~/cesm1/example1 where $CASE is "example1" with a model resolution of 0.9x1.25_gx1v6 (a 1-degree atmosphere/land grid with a nominal 1-degree ocean/ice grid using the gx1v6 ocean mask). The component set B_1850_CN uses fully active components configured to produce a present-day simulation. The complete example appears in the basic example. $CASE can include letters, numbers, ".", and "_". Note that **create_newcase** creates the $CASEROOT directory. If the directory already exists, it prints a warning and aborts.
 
