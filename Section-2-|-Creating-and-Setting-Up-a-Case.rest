@@ -113,11 +113,13 @@ As a more general description, create_newcase creates the directory $CASEROOT, w
 Table 2-1. Result of invoking create_newcase
 ============================================
 
-+-----------------------+--------------------------------------------------------------------------------------------+
-Directory or Filename	|Description                                                                                 |
-+=======================+============================================================================================+
-README.case	        |File detailing your create_newcase usage. This is a good place for you to keep track of runtime problems and changes.
-+=======================+============================================================================================+
++-----------+------------+------------+
+| Header 1  | Header 2   |  Header 3  |
++===========+============+============+
+
+Directory or Filename	Description                                                                                 
+
+README.case	        File detailing your create_newcase usage. This is a good place for you to keep track of runtime problems and changes.
 
 CaseStatus	File containing a list of operations done in the current case.
 Buildconf/	Directory containing scripts to generate component namelists and component and utility libraries (e.g., PIO, MCT). You should never have to edit the contents of this directory (unlike in CESM1.0.5)
