@@ -124,15 +124,15 @@ As a more general description, create_newcase creates the directory $CASEROOT, w
    "env_case.xml", "Sets case specific variables (e.g. model components, model and case root directories) and cannot be modified after a case has been created. To make changes, your should re-run create_newcase with different options."
    "env_build.xml", "Sets model build settings, including component resolutions and component configuration options (e.g. CAM_CONFIG_OTPS) where applicable (see env_build.xml variables)."
    "env_mach_pes.xml", "Sets component machine-specific processor layout (see the Section called Changing the PE layout). The settings in this are critical to a well-load-balanced simulation (see loadbalancing a run)."
-env_run.xml	Sets run-time settings such as length of run, frequency of restarts, output of coupler diagnostics, and short-term and long-term archiving. See run initialization variables, run stop variables, run restart control variables, for a more complete discussion of general run control settings.
-cesm_setup	Script used to set up the case (create the $CASE.run script and user_nl_xxx files)
-$CASE.$MACH.build	Script to build component and utility libraries and model executable.
-$CASE.$MACH.clean_build	Script to remove all object files and libraries and unlocks Macros and env_build.xml. This step is required before a clean build of the system.
-$CASE.$MACH.l_archive	Script to performs long-term archiving of output data (see long-term archiving). This script will only be created if long-term archiving is available on the target machine.
-xmlchange	Utility for modifying values in the xml files.
-preview_namelists	Utility to enable users to see their component namelists in $CASEROOT/CaseDocs before running the model. NOTE: the namelists generated in $CASEROOT/CaseDocs should not be edited by the user - they are only their to document model behavior.
-check_input_data	Utility that checks for various input datasets and moves them into place.
-create_production_test	Utility used to create a test of your case.
+   "env_run.xml", "Sets run-time settings such as length of run, frequency of restarts, output of coupler diagnostics, and short-term and long-term archiving. See run initialization variables, run stop variables, run restart control variables, for a more complete discussion of general run control settings."
+   "cesm_setup", "Script used to set up the case (create the $CASE.run script and user_nl_xxx files)"
+   "$CASE.$MACH.build",	"Script to build component and utility libraries and model executable."
+   "$CASE.$MACH.clean_build", "Script to remove all object files and libraries and unlocks Macros and env_build.xml. This step is required before a clean build of the system."
+   "$CASE.$MACH.l_archive", "Script to performs long-term archiving of output data (see long-term archiving). This script will only be created if long-term archiving is available on the target machine."
+   "xmlchange",	"Utility for modifying values in the xml files."
+   "preview_namelists",	"Utility to enable users to see their component namelists in $CASEROOT/CaseDocs before running the model. NOTE: the namelists generated in $CASEROOT/CaseDocs should not be edited by the user - they are only their to document model behavior."
+   "check_input_data", "Utility that checks for various input datasets and moves them into place."
+   "create_production_test", "Utility used to create a test of your case."
 
 For more complete information about the files in the case directory, see the Section called BASICS: What are the directories and files in my case directory? in Chapter 6
 
