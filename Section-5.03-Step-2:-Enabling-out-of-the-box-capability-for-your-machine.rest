@@ -6,14 +6,14 @@ Once a case is running, then the local setup for the case can be converted into 
 
 3. Edit config_compilers.xml to translate the additions you made to the Macros file to support "wilycoyote" specific settings.
 
-4. Create an env_mach_specific.wilycoyote file. This should be a copy of the env_mach_specific file from the test1 case directory in Step1 above.:
+4. Create an env_mach_specific.wilycoyote file. This should be a copy of the env_mach_specific file from the test1 case directory in Step1 above.::
 
   > cd $CCSMROOT/scripts/test1
   > cp env_mach_specific  $CCSMROOT/scripts/ccsm_utils/Machines/env_mach_specific.wilycoyote
 
 5. Create an mkbatch.wilycoyote file. The easiest way to do this is to find a machine closest to your machine and copy that file to mkbatch.wilycoyote. Then edit mkbatch.wilycoyote to match the changes made in the test1.userdefined.run file in the test1 case in Step1. In particular, the batch commands and the job launching will probably need to be changed. The batch commands and setup are the first section of the script. The job launching can be found by searching for the string "CSM EXECUTION".
 
-6. Test the new machine setup. Create a new case based on test1 using the wilycoyote machine setup
+6. Test the new machine setup. Create a new case based on test1 using the wilycoyote machine setup:
 
   > cd $CCSMROOT/scripts
   > create_newcase -case test1_wilycoyote \
