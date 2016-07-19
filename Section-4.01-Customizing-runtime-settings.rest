@@ -93,6 +93,7 @@ In addition, cesm_setup creates CICE's compile time block decomposition variable
   CPP variables in cice.buildexe.csh
 
 POP2
+^^^^
 See POP2 namelist variables for a complete description of the POP2 run-time namelist variables. Note that OCN_COUPLING, OCN_ICE_FORCING, OCN_TRANSIENT are normally utilized ONLY to set compset specific variables and should not be edited. For a complete documentation of namelist settings, see CICE namelist variables. To modify POP2 namelist settings, you should add the appropriate keyword/value pair at the end of the $CASEROOT/user_nl_pop2 file (see the documentation for each file at the top of that file). To see the result of your change, call **preview_namelists** and verify that the changes appear correctly in CaseDocs/ocn_in.
 
 In addition, cesm_setup also generates POP2's compile time compile time block decomposition variables in env_build.xml as follows::
@@ -105,12 +106,13 @@ In addition, cesm_setup also generates POP2's compile time compile time block de
   CPP variables in pop2.buildexe.csh
 
 CISM
+^^^^
 See CISM namelist variables for a complete description of the CISM run-time namelist variables. This includes variables that appear both in cism_in and in cism.config. To modify any of these settings, you should add the appropriate keyword/value pair at the end of the user_nl_cism file (see the documentation for each file at the top of that file). To see the result of your change, call **preview_namelists** and verify that the changes appear correctly in CaseDocs/cism_in and CaseDocs/cism.config.
-
 
 There are also some run-time settings set via env_run.xml, as documented in CISM run time variables - in particular, the model resolution, set via CISM_GRID. The value of CISM_GRID determines the default value of a number of other namelist parameters.
 
 DATM
+^^^^
 DATM is discussed in detail in Data Model's User's Guide. DATM is normally used to provide observational forcing data (or forcing data produced by a previous run using active components) to drive CLM (I compset), POP2 (C compset), and POP2/CICE (G compset). As a result, DATM variable settings are specific to the compset that will be targeted.
 
 DATM can be user configured in three different ways.
@@ -132,6 +134,7 @@ You can modify the contents of a DATM stream txt file. To do this:
 As an example, if the stream txt file in CaseDocs/ is datm.streams.txt.CORE2_NYF.GISS, the modified copy in $CASEROOT should be user_datm.streams.txt.CORE2_NYF.GISS. After calling **preview_namelists** again, you should see your new modifications appear in CaseDocs/datm.streams.txt.CORE2_NYF.GISS.
 
 DOCN
+^^^^
 DOCN is discussed in detail in Data Model's User's Guide.
 
 DOCN running in prescribed mode assumes that the only field in the input stream is SST and also that SST is in Celsius and must be converted to Kelvin. All other fields are set to zero except for ocean salinity, which is set to a constant reference salinity value. Normally the ice fraction data (used for prescribed CICE) is found in the same data files that provide SST data to the data ocean model since SST and ice fraction data are derived from the same observational data sets and are consistent with each other. For DOCN prescribed mode, default yearly climatological datasets are provided for various model resolutions. For multi-year runs requiring AMIP datasets of sst/ice_cov fields, you need to set the variables for DOCN_SSTDATA_FILENAME, DOCN_SSTDATA_YEAR_START, and DOCN_SSTDATA_YEAR_END. CICE in prescribed mode also uses these values.
@@ -158,6 +161,7 @@ As an example, if the stream text file in CaseDocs/ is
 doc.stream.txt.prescribed, the modified copy in $CASEROOT should be user_docn.streams.txt.prescribed. After changing this file and calling preview_namelists again, you should see your new modifications appear in CaseDocs/docn.streams.txt.prescribed.
 
 DICE
+^^^^
 DICE is discussed in detail in Data Model's User's Guide.
 
 DICE can be user-customized in three ways.
@@ -177,6 +181,7 @@ You can modify the contents of a DICE stream txt file. To do this:
 - Modify the user_dice.streams.txt.* file.
 
 DLND
+^^^^
 DLND is discussed in detail in Data Model's User's Guide. The data land model is different from the other data models because it can run as a purely data-land model (reading in coupler history data for atm/land fluxes and land albedos produced by a previous run), or to read in model output from CLM to send to CISM.
 
 DLND can be user-customized in three ways:
@@ -196,6 +201,7 @@ You can modify the contents of a DLND stream txt file. To do this:
 - Modify the user_dlnd.streams.txt.* file.
 
 DROF
+^^^^
 DROF is discussed in Data Model's User's Guide. The data river runoff model reads in runoff data and sends it back to the coupler. In general, the data river runoff model is only used to provide runoff forcing data to POP2 when running C or G compsets
 
 DROF can be user-customized in three ways:
