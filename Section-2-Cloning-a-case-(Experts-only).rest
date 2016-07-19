@@ -1,6 +1,6 @@
 This is an advanced feature provided for expert users. If you are a new user, skip this section.
 
-If you have access to the run you want to clone, the create_clone command will create a new case while also preserving local modifications to the case that you want to clone. You can run the utility create_clone either from $CCSMROOT or from the directory where you want the new case to be created. It has the following arguments:
+If you have access to the run you want to clone, the **create_clone** command will create a new case while also preserving local modifications to the case that you want to clone. You can run the utility **create_clone** either from $CCSMROOT or from the directory where you want the new case to be created. It has the following arguments:
 
 -case
 
