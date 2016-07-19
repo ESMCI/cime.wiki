@@ -2,7 +2,6 @@ Like the CESM1.1 series, the CESM1.2 series also has the new capability to run m
 
 In the following an F compset will be used as an illustration. Utilizing the multiple instance code involves the following steps:
 
-
 create the case:::
   > create_newcase -case Fmulti -compset F  -res ne30_g16 -mach hopper
   > cd Fmulti
@@ -51,7 +50,6 @@ Lets assume the following out of the box pe-layout for hopper:::
 
 For an F compset, only atm, lnd, rof are full prognostic components. The ocn is a prescribed data component, cice is a mixed prescribed/prognostic component (ice-coverage is prescribed) and glc and wav are stub components. Lets say we want to run 2 instances of CAM in this experiment. The current implementation of multi-instances will also require you to run 2 instances of CLM, CICE and RTM. However, you have the flexibility to run either 1 or 2 instances of DOCN (we can ignore glc and wav since they do not do anything in this compset). To run 2 instances of CAM, CLM, CICE, RTM and DOCN, all you need to do is to change NINST_ATM, NINST_LND, NINST_ICE, NINST_ROF and NINST_DOCN above from 1 to 2. This will result in the following env_mach_pes.xml file:
 
-
 <entry id="NTASKS_ATM"   value="128"  />    
 <entry id="NTHRDS_ATM"   value="1"  />    
 <entry id="ROOTPE_ATM"   value="0"  />    
@@ -96,7 +94,6 @@ As a result of this, you will have 2 instances of CAM, CLM and CICE (prescribed)
 
 A separate user_nl_xxx_NNNN file (where NNNN is the number of the component instances) will be generated when cesm_setup is called. In particular, calling cesm_setup with the above env_mach_pes.xml file will result in the following user_nl_* files in $CASEROOT
 
-
 user_nl_cam_0001
 user_nl_cam_0002
 user_nl_cice_0001
@@ -109,7 +106,6 @@ user_nl_docn_0002
 user_nl_rtm_0001
 user_nl_rtm_0002
 and the following *_in_* files and *txt* files in $CASEROOT/CaseDocs:
-
 
 atm_in_0001
 atm_in_0002
@@ -127,6 +123,7 @@ lnd_in_0001
 lnd_in_0002
 rof_in_0001
 rof_in_0002
+
 The namelist for each component instance can be modified by changing the corresponding user_nl_xxx_NNNN file for that component instance. Modifying the user_nl_cam_0002 will result in the namelist changes you put in to be active ONLY for instance 2 of CAM. To change the DOCN stream txt file instance 0002, you should place a copy of docn.streams.txt.prescribed_0002 in $CASEROOT with the name user_docn.streams.txt.prescribed_0002 and modify it accordlingly.
 
 It is also important to stress the following points:
