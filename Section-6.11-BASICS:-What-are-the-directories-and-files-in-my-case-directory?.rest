@@ -77,35 +77,24 @@ $CASEROOT/Tools/
 
 a directory containing many scripts that are used to set up the CESM model as well as run it. Some of particular note are
 
+- Makefile is the Makefile that will be used for the build.
 
-Makefile is the Makefile that will be used for the build.
+- cesm_buildexe is invoked by $CASEROOT/$CASE.build to generate the model executable. This script calls the component buildexe scripts in Buildconf.
 
+- cesm_buildnml is invoked by $CASEROOT/$CASE.build to generate the component namelists in $RUNDIR. This script calls the component buildnml scripts in Buildconf.
 
-cesm_buildexe is invoked by $CASEROOT/$CASE.build to generate the model executable. This script calls the component buildexe scripts in Buildconf.
+- ccsm_check_lockedfiles checks that any files in the $CASEROOT/LockedFiles/ directory match those in the $CASEROOT directory. This helps protect users from overwriting variables that should not be changed.
 
+- ccsm_getenv converts the xml variables in $CASEROOT to csh environmental variables.
 
-cesm_buildnml is invoked by $CASEROOT/$CASE.build to generate the component namelists in $RUNDIR. This script calls the component buildnml scripts in Buildconf.
+- getTiming.csh generates the timing information.
 
+- getTiming2.pl generates timing information and is used by getTiming.csh.
 
-ccsm_check_lockedfiles checks that any files in the $CASEROOT/LockedFiles/ directory match those in the $CASEROOT directory. This helps protect users from overwriting variables that should not be changed.
+- mkDepends generates Makefile dependencies in a form suitable for inclusion into a Makefile.
 
+- st_archive.sh is the short-term archive script. It moves model output out of run directory to the short-term archive directory. Associated with DOUT_S and DOUT_S_ROOT env variables in env_run.xml.
 
-ccsm_getenv converts the xml variables in $CASEROOT to csh environmental variables.
+- taskmaker.pl derives pe counts and task and thread geometry info based on env var values set in the env_mach_pes file.
 
-
-getTiming.csh generates the timing information.
-
-
-getTiming2.pl generates timing information and is used by getTiming.csh.
-
-
-mkDepends generates Makefile dependencies in a form suitable for inclusion into a Makefile.
-
-
-st_archive.sh is the short-term archive script. It moves model output out of run directory to the short-term archive directory. Associated with DOUT_S and DOUT_S_ROOT env variables in env_run.xml.
-
-
-taskmaker.pl derives pe counts and task and thread geometry info based on env var values set in the env_mach_pes file.
-
-
-xml2env converts env_*xml files to shell environment variable files that are then sourced for inclusion in the model environment. Used by the ccsm_getenv script.
+- xml2env converts env_*xml files to shell environment variable files that are then sourced for inclusion in the model environment. Used by the ccsm_getenv script.
