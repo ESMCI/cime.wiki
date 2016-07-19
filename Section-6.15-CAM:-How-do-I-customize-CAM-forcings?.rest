@@ -22,6 +22,6 @@ If scenario_ghg is set to "RAMPED" then the greenhouse gas surface values are in
 
 Edit user_nl_cam and add the following lines at the end of the file. The following assumes that "my_inputdata_path" is identical to $DIN_LOC_ROOT.:
 
-scenario_ghg = 'RAMPED'
-bndtvghg = 'my_inputdata_path/atm/cam/ggas/ghg_hist_1765-2005_c091218.nc'
-rampyear_ghg = 2000
+  scenario_ghg = 'RAMPED'
+  bndtvghg = 'my_inputdata_path/atm/cam/ggas/ghg_hist_1765-2005_c091218.nc'
+  rampyear_ghg = 2000
