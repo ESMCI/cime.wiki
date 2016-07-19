@@ -13,37 +13,37 @@ In the following an F compset will be used as an illustration. Utilizing the mul
    <entry id="NTHRDS_ATM"   value="1"  />    
    <entry id="ROOTPE_ATM"   value="0"  />    
    <entry id="NINST_ATM"   value="1"  />    
-   <entry id="NINST_ATM_LAYOUT"   value="concurrent"  />:  
+   <entry id="NINST_ATM_LAYOUT"   value="concurrent"  />  
 
    <entry id="NTASKS_LND"   value="128"  />    
    <entry id="NTHRDS_LND"   value="1"  />    
    <entry id="ROOTPE_LND"   value="0"  />    
    <entry id="NINST_LND"   value="1"  />    
-   <entry id="NINST_LND_LAYOUT"   value="concurrent"  />:    
+   <entry id="NINST_LND_LAYOUT"   value="concurrent"  />    
 
    <entry id="NTASKS_ICE"   value="128"  />    
    <entry id="NTHRDS_ICE"   value="1"  />    
    <entry id="ROOTPE_ICE"   value="0"  />    
    <entry id="NINST_ICE"   value="1"  />    
-   <entry id="NINST_ICE_LAYOUT"   value="concurrent"  />:    
+   <entry id="NINST_ICE_LAYOUT"   value="concurrent"  />    
 
    <entry id="NTASKS_OCN"   value="128"  />    
    <entry id="NTHRDS_OCN"   value="1"  />    
    <entry id="ROOTPE_OCN"   value="0"  />    
    <entry id="NINST_OCN"   value="1"  />    
-   <entry id="NINST_OCN_LAYOUT"   value="concurrent"  />:   
+   <entry id="NINST_OCN_LAYOUT"   value="concurrent"  />   
 
    <entry id="NTASKS_GLC"   value="128"  />    
    <entry id="NTHRDS_GLC"   value="1"  />    
    <entry id="ROOTPE_GLC"   value="0"  />    
    <entry id="NINST_GLC"   value="1"  />    
-   <entry id="NINST_GLC_LAYOUT"   value="concurrent"  />:    
+   <entry id="NINST_GLC_LAYOUT"   value="concurrent"  />    
 
    <entry id="NTASKS_WAV"   value="128"  />    
    <entry id="NTHRDS_WAV"   value="1"  />    
    <entry id="ROOTPE_WAV"   value="0"  />    
    <entry id="NINST_WAV"   value="1"  />    
-   <entry id="NINST_WAV_LAYOUT"   value="concurrent"  />:    
+   <entry id="NINST_WAV_LAYOUT"   value="concurrent"  />    
 
    <entry id="NTASKS_CPL"   value="128"  />    
    <entry id="NTHRDS_CPL"   value="1"  />    
