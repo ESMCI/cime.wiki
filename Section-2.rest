@@ -2,13 +2,13 @@ Creating and Setting Up a Case
 ==============================
 
   How to create a new case
-  - New Component Set Naming Convention
-  - New Overall Model Grid Naming Convention
-  - Using create_newcase
+    - New Component Set Naming Convention
+    - New Overall Model Grid Naming Convention
+    - Using create_newcase
 
   How to set up a case and customize the PE layout
-  - Calling cesm_setup
-  - Changing the PE layout
+    - Calling cesm_setup
+    - Changing the PE layout
 
   Multi-instance component functionality
 
