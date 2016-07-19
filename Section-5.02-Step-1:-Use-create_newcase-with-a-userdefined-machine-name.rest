@@ -4,9 +4,9 @@ This section describes how to set up a case using a userdefined machine name and
 
    > cd $CCSMROOT/scripts
    > create_newcase -case test1 \
-                       -res f45_g37 \
-                       -compset X \
-                       -mach userdefined
+                    -res f45_g37 \
+                    -compset X \
+                    -mach userdefined
    > cd test1
    > cesm_setup
 
