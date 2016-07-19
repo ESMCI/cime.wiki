@@ -20,8 +20,7 @@ Verify that the model has build successfully. For reference below - the $EXEROOT
    > ./cesm_setup
    > xmlchange EXEROOT=/scratch/scratchdirs/$CCSMUSER/RefExe/bld.
    > xmlchange BUILD_COMPLETE=TRUE
-   > qsub RefExe_Case1.run:
-
+   > qsub RefExe_Case1.run
    > cd $CCSMROOT/scripts
    > create_newcase -case RefExe_Case2 -compset B1850CN -res ne30_g16 -mach hopper
    > cd RefExe_Case1
