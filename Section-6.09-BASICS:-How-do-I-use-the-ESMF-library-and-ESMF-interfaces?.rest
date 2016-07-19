@@ -23,16 +23,14 @@ There are three possible modes of interaction between CESM and ESMF.
      - set USE_ESMF_LIB to "TRUE"
      - set ESMF_LIBDIR to a valid installation directory of ESMF version 5.3.0 
 
-Linking with an ESMF library in order to use ESMF component interfaces. In this mode ESMF timekeeping is also activated.
+3. Linking with an ESMF library in order to use ESMF component interfaces. In this mode ESMF timekeeping is also activated.
 
+   To run with the ESMF interfaces and ESMF time manager, set the following env variables::
 
-To run with the ESMF interfaces and ESMF time manager, set the following env variables
-
-
-- cd to your case directory
-- edit env_build.xml
-  - set COMP_INTERFACE to "ESMF"
-  - set USE_ESMF_LIB to "TRUE"
+   - cd to your case directory
+   - edit env_build.xml
+     - set COMP_INTERFACE to "ESMF"
+     - set USE_ESMF_LIB to "TRUE"
   - set ESMF_LIBDIR to a valid installation directory of ESMF version 5.3.0 
 
 The ESMF library can be activated in two ways in CESM. The primary way is via the ESMF_LIBDIR env variable in the env_build.xml file described above. The secondary way is via a system environment variable called ESMFMKFILE. If this environment variable is set either through a system or module command, then the ESMF library will be picked up by the CESM scripts, but the local CESM variable, ESMF_LIBDIR, will always have precedence.
