@@ -10,9 +10,7 @@ Check your test results. A successful test produces "PASS" as
 
 The above commands set up an exact restart test (ERS) at the 1.9x2.5_gx1v6 resolution using a dead model component set (X) for the machine yellowstone. The testid provides a unique tag for the test in case it needs to be rerun (i.e. using -testid t02).
 
-
-As an example, to create an entire suite of tests on yellowstone for the 'prebeta' test category, do the following:
-
+As an example, to create an entire suite of tests on yellowstone for the 'prebeta' test category, do the following::
 
 > cd $CCSMROOT/scripts
 > ./create_test \
@@ -21,34 +19,34 @@ As an example, to create an entire suite of tests on yellowstone for the 'prebet
      -xml_category prebeta \
      -testid alpha01a \
      -testroot /glade/scratch/$USER/alpha01a 
-The above command will run all of the 'prebeta' tests in the ccsm_utils/Testlistxml/testlist.xml file that are configured for the category prebeta using the Intel compiler on yellowstone. This is almost identical to the development testing that CSEG carries out on various machines. In addition to creating the suite of tests in your chosen test root, $create_test will also copy several helper scripts into the testroot directory. The first will be named cs.status.$testid.$machine. When run, this script will output the current status of all the tests. The second will be named cs.submit.$testid.$machine. This script is automatically run when all the test cases are created, and it builds and submits the suite of tests for you.
 
+The above command will run all of the 'prebeta' tests in the ccsm_utils/Testlistxml/testlist.xml file that are configured for the category prebeta using the Intel compiler on yellowstone. This is almost identical to the development testing that CSEG carries out on various machines. In addition to creating the suite of tests in your chosen test root, $create_test will also copy several helper scripts into the testroot directory. The first will be named cs.status.$testid.$machine. When run, this script will output the current status of all the tests. The second will be named cs.submit.$testid.$machine. This script is automatically run when all the test cases are created, and it builds and submits the suite of tests for you.
 
 Some things to note about CESM tests:
 
-For usage information about the create_test tool, run "create_test -help".
+- For usage information about the create_test tool, run "create_test -help".
 
-Test results are output in the TestStatus file. The TestStatus.out file provides additional details of the test run, which may aid in debugging failed tests.
+- Test results are output in the TestStatus file. The TestStatus.out file provides additional details of the test run, which may aid in debugging failed tests.
 
-At this time, tests are not always easily re-runnable from an existing test directory. Rather than rerun a previous test case, it's recommended to set up a clean test case, (i.e. create one with a new testid)
+- At this time, tests are not always easily re-runnable from an existing test directory. Rather than rerun a previous test case, it's recommended to set up a clean test case, (i.e. create one with a new testid)
 
-Tests are built using the .test_build script. This is different from regular production cases which are built using the .build script. Some tests require more than one executable, thus the .test_build script builds all required executables upfront interactively.
+- Tests are built using the .test_build script. This is different from regular production cases which are built using the .build script. Some tests require more than one executable, thus the .test_build script builds all required executables upfront interactively.
 
-The costs of tests vary widely. Some are short and some are long.
+- The costs of tests vary widely. Some are short and some are long.
 
-If a test fails, see the Section called Debugging Tests That Failfor debugging assistance.
+- If a test fails, see the Section called Debugging Tests That Failfor debugging assistance.
 
-There are -compare, -generate, and -baselineroot options for the create_test tool that support regression testing. These tools allow one to accomplish several goals:
+- There are -compare, -generate, and -baselineroot options for the create_test tool that support regression testing. These tools allow one to accomplish several goals:
 
--generate will save log files as well as coupler history NetCDF files in the baselineroot under the current case name. Later tests will compare their coupler history files against these baselines to check for numerical differences.
+- -generate will save log files as well as coupler history NetCDF files in the baselineroot under the current case name. Later tests will compare their coupler history files against these baselines to check for numerical differences.
 
--compare will compare the current tag's tests against a previous tag's results, again for numerical accuracy.
+- -compare will compare the current tag's tests against a previous tag's results, again for numerical accuracy.
 
--baselineroot simply specifies where you would like your baseline files to be stored. By default, the test system will choose the configured baseline root for your machine.
+- -baselineroot simply specifies where you would like your baseline files to be stored. By default, the test system will choose the configured baseline root for your machine.
 
-There are extra test options that can be added to the test such as _D, _E, or _P*. These are described in more detail in the create_test -help output.
+- There are extra test options that can be added to the test such as _D, _E, or _P*. These are described in more detail in the create_test -help output.
 
-There is also a new option to create_test, -nlcompareonly. This allows one to create a suite of Smoke Build Namelist tests. These tests aren't compiled or run, the test cases are simply generated. These are useful in that you can create a suite for a previous CESM tag, then compare the current CESM tag's generated namelists against the previous tag. This can potentially spot hard-to-find answer-changing errors, and/or unintended changes in development.
+- There is also a new option to create_test, -nlcompareonly. This allows one to create a suite of Smoke Build Namelist tests. These tests aren't compiled or run, the test cases are simply generated. These are useful in that you can create a suite for a previous CESM tag, then compare the current CESM tag's generated namelists against the previous tag. This can potentially spot hard-to-find answer-changing errors, and/or unintended changes in development.
 
 The test status results have the following meaning
 
