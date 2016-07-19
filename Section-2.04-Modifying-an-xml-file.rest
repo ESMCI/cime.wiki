@@ -24,7 +24,7 @@ You can edit the xml files directly to change the variable values. However, modi
 
 -verbose
 
-  Echoes all settings made by create_newcase and cesm_setup. (optional)
+  Echoes all settings made by **create_newcase** and **cesm_setup**. (optional)
 
 -help
 
