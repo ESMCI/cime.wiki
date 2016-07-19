@@ -59,19 +59,12 @@ It is important to note that runs that are initialized as branch or hybrid runs,
 Whenever a component writes a restart file, it also writes a restart pointer file of the form, rpointer.$component. The restart pointer file contains the restart filename that was just written by the component. Upon a restart, each component reads its restart pointer file to determine the filename(s) to read in order to continue the model run. As examples, the following pointer files will be created for a component set using full active model components.::
 
 - rpointer.atm
-
 - rpointer.drv
-
 - rpointer.ice
-
 - rpointer.lnd
-
 - rpointer.rof
-
 - rpointer.cism
-
 - rpointer.ocn.ovf
-
 - rpointer.ocn.restart
 
 If short-term archiving is turned on, then the model archives the component restart datasets and pointer files into $DOUT_S_ROOT/rest/yyyy-mm-dd-sssss, where yyyy-mm-dd-sssss is the model date at the time of the restart (see below for more details). If long-term archiving these restart then archived in $DOUT_L_MSROOT/rest. DOUT_S_ROOT and DOUT_L_MSROOT are set in env_run.xml, and can be changed at any time during the run.
