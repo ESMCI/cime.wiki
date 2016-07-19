@@ -2,9 +2,9 @@
    align: left
 
 CESM User's Guide
-============================
+=================
 
-Detailed technical documentation on CIME CESM and its components.
+.. |nav-cesm-ug| image:: nav-cesm-ug.png Detailed technical documentation on CIME CESM and its components.
 
 - Section 1.00
 - Section 2.00
