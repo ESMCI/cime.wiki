@@ -6,11 +6,11 @@ Note: This will be generalized in CESM1.2. TO DO
 
 CESM provides completely new support for you to add your own specific component grid combinations. To achieve this, CESM has a new top level directory $CCSMROOT/mapping/. A brief list of the steps needed to add a new component grid to the model system follows. Again, this process can be simplified if the atmosphere and land are running on the same grid.
 
-1. Start with SCRIP grid files for atmosphere, land, and ocean.
+1. **Start with SCRIP grid files for atmosphere, land, and ocean.**
 
    You must first create or obtain SCRIP format grid files for the atmosphere, land and ocean grids. At present there is no supported functionality for creating the SCRIP format file, although that is planned for CESM1.2. (check)
 
-2. Build the check_map utility.
+2. **Build the check_map utility.**
 
    When you add new user-defined grid files, you will also need to generate a set of mapping files so the coupler can send data from a component on one grid to a component on another grid. There is an ESMF tool that tests the mapping file by comparing a mapping of a smooth function to its true value on the destination grid. We have tweaked this utility to test a suite of of smooth functions, as well as ensure conservation (when the map is conservative). Before generating mapping functions it is highly recommended that you build this utility.
 
