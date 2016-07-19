@@ -4,7 +4,7 @@
 CESM User's Guide
 =================
 
-.. |nav-cesm-ug| image:: nav-cesm-ug.png Detailed technical documentation on CIME CESM and its components.
+.. |nav-cesm-ug| image:: https://github.com/erika72/cime/blob/master/nav-cesm-ug.png?raw=true Detailed technical documentation on CIME CESM and its components.
 
 - Section 1.00
 - Section 2.00
