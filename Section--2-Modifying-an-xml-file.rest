@@ -6,26 +6,26 @@ You can edit the xml files directly to change the variable values. However, modi
           [-help] [-silent] [-verbose] [-warn] [-append] [-file]
 -id
 
-The xml variable name to be changed. (required)
+  The xml variable name to be changed. (required)
 
 -val
 
-The intended value of the variable associated with the -id argument. (required)
+  The intended value of the variable associated with the -id argument. (required)
 
-Note: If you want a single quotation mark ("'", also called an apostrophe) to appear in the string provided by the -val option, you must specify it as "&apos;".
+    *Note*: If you want a single quotation mark ("'", also called an apostrophe) to appear in the string provided by the -val option, you must specify it as "&apos;".
 
 -file
 
-The xml file to be edited. (optional)
+  The xml file to be edited. (optional)
 
 -silent
 
-Turns on silent mode. Only fatal messages will be issued. (optional)
+  Turns on silent mode. Only fatal messages will be issued. (optional)
 
 -verbose
 
-Echoes all settings made by create_newcase and cesm_setup. (optional)
+  Echoes all settings made by create_newcase and cesm_setup. (optional)
 
 -help
 
-Print usage info to STDOUT. (optional)
+  Print usage info to STDOUT. (optional)
