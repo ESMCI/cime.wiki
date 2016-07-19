@@ -1,32 +1,22 @@
-
 The following provides a very general overview of what you need to do to add a new atm, lnd, ocn, ice, glc or rof component to CESM.
 
+#. You must support init, run, and final top level interfaces.
 
-You must support init, run, and final top level interfaces.
+#. You must "send" the component grid and decomposition at initialization.
 
+#. You must pack and unpack coupling fields to/from interface datatypes.
 
-You must "send" the component grid and decomposition at initialization.
+#. You must integrate forward a fixed amount of time and confirm that your model is in sync with the driver clock.
 
+#. You must provide/use "expected" scalar information as needed. - provide present/prognostic flags at initialization - provide "nextsw_cday" if atm component, use nextsw_cday if surface model - use mpicom - use stop and restart information - use inst_name, inst_index, inst_suffix (for cesm[version]) - use other infodata information as needed (ie. starttype, case_name, configuration settings like aqua_planet, orbital settings)
 
-You must pack and unpack coupling fields to/from interface datatypes.
+#. Use I/O unit manager in CESM
 
-You must integrate forward a fixed amount of time and confirm that your model is in sync with the driver clock.
-
-
-You must provide/use "expected" scalar information as needed. - provide present/prognostic flags at initialization - provide "nextsw_cday" if atm component, use nextsw_cday if surface model - use mpicom - use stop and restart information - use inst_name, inst_index, inst_suffix (for cesm[version]) - use other infodata information as needed (ie. starttype, case_name, configuration settings like aqua_planet, orbital settings)
-
-
-Use I/O unit manager in CESM
-
-
-You must meet filename conventions for history, restart, and log files
-
+#. You must meet filename conventions for history, restart, and log files
 
 There are some component to component variations in the interfaces and in the provide/use of scalar data, so it's best to follow another component of the same flavor. The top level interface will be a fortran file called ***_comp_mct.F90 where *** is atm, ocn, ice, or lnd. That file exists in all components. Below is a generic summary of what is going on using the atm component as an example. Other components are very close.
 
-
-You must support init, run, and final top level interfaces. The interfaces must follow the naming convention and argument types exactly. These interfaces must be in a file called atm_comp_mct.F90 and the module must be called atm_comp_mod. The driver will access the component model only through the init, run, and final interfaces.
-
+#. You must support init, run, and final top level interfaces. The interfaces must follow the naming convention and argument types exactly. These interfaces must be in a file called atm_comp_mct.F90 and the module must be called atm_comp_mod. The driver will access the component model only through the init, run, and final interfaces.::
 
       module atm_comp_mct
 
@@ -49,7 +39,7 @@ You must support init, run, and final top level interfaces. The interfaces must 
 
       subroutine atm_final_mct( )
 
-You must "send" the component grid and decomp at initialization The cdata datatype contains data for a grid and decomp. The decomp is an mct gsmap and the grid is an general grid. To access these data type from the init method, do the following.
+#. You must "send" the component grid and decomp at initialization The cdata datatype contains data for a grid and decomp. The decomp is an mct gsmap and the grid is an general grid. To access these data type from the init method, do the following.
 
 
       type(mct_gsMap), pointer   :: gsMap_atm
@@ -62,7 +52,7 @@ You must "send" the component grid and decomp at initialization The cdata dataty
       ! call an mct_gGrid_init method and fill the lon/lat/area/mask/frac
       !   arrays
 
-You must pack and unpack coupling fields to/from interface datatypes The fields coupling datatypes are mct attribute vectors. x2a contains the coupler->atm fields. a2x contains the atm->coupler fields. This datatype must be initialized by the component in the init method. To do that use the fields list provided by seq_flds_mod and initialize the gsmap first. lsize below is the local number of gridcells on the processor. the mct_aVect_init calls below allocate arrays in the attribute vector to store the appropriate number of fields of appropriate local size.
+#. You must pack and unpack coupling fields to/from interface datatypes The fields coupling datatypes are mct attribute vectors. x2a contains the coupler->atm fields. a2x contains the atm->coupler fields. This datatype must be initialized by the component in the init method. To do that use the fields list provided by seq_flds_mod and initialize the gsmap first. lsize below is the local number of gridcells on the processor. the mct_aVect_init calls below allocate arrays in the attribute vector to store the appropriate number of fields of appropriate local size.
 
 
       use seq_flds_mod
