@@ -7,7 +7,7 @@ The section setting the case initialization discussed starting a new case as a b
                  -mach yellowstone
 > cd ~/cesm/EXAMPLE_CASEp
 
-For a branch run, modify env_run.xml to branch from EXAMPLE_CASE at year 0001-02-01.:
+For a branch run, modify env_run.xml to branch from EXAMPLE_CASE at year 0001-02-01.::
 
 > xmlchange RUN_TYPE=branch
 > xmlchange RUN_REFCASE=EXAMPLE_CASE
