@@ -1,0 +1,1 @@
+Additional implementation details are provided in the the CESM coupler user guide about sequencing, parallel IO, performance, grids, threading, budgets, and other items.
