@@ -15,7 +15,8 @@ In the following an F compset will be used as an illustration. Utilizing the mul
    <entry id="NINST_ATM"   value="1"  />    
    <entry id="NINST_ATM_LAYOUT"   value="concurrent"  />:
  
-   \<entry id="NTASKS_LND"   value="128"  />    
+   
+   <entry id="NTASKS_LND"   value="128"  />    
    <entry id="NTHRDS_LND"   value="1"  />    
    <entry id="ROOTPE_LND"   value="0"  />    
    <entry id="NINST_LND"   value="1"  />    
