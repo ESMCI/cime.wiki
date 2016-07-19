@@ -23,6 +23,7 @@ If you have access to the run you want to clone, the create_clone command will c
   Prints usage instructions.
 
 Here is the simplest example of using create_clone::
+
   > cd $CCSMROOT/scripts
   > create_clone -case $CASEROOT -clone $CLONEROOT 
 
