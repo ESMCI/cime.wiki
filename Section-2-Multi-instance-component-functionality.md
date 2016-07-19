@@ -2,11 +2,11 @@ Like the CESM1.1 series, the CESM1.2 series also has the new capability to run m
 
 In the following an F compset will be used as an illustration. Utilizing the multiple instance code involves the following steps:
 
-create the case:::
+create the case:
   > create_newcase -case Fmulti -compset F  -res ne30_g16 -mach hopper
   > cd Fmulti
 
-Lets assume the following out of the box pe-layout for hopper:::
+Lets assume the following out of the box pe-layout for hopper:
 
   <entry id="NTASKS_ATM"   value="128"  />    
   <entry id="NTHRDS_ATM"   value="1"  />    
