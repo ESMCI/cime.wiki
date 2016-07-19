@@ -38,7 +38,7 @@ For example, the following env_mach_pes.xml settings::
 
 would cause the ocean component to run on 128 hardware processors with 128 MPI tasks using one thread per task starting from global MPI task 0 (zero).
 
-In this next example:::
+In this next example::
 
   <entry id="NTASKS_ATM" value="16" />
   <entry id="NTHRDS_ATM" value="4"  />
