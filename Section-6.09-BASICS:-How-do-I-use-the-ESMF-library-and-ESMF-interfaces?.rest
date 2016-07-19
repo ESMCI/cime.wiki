@@ -9,8 +9,7 @@ There are three possible modes of interaction between CESM and ESMF.
    To run with the MCT interfaces and the native time manager, set the following env variables::
 
    - cd to your case directory
-   - edit env_build.xml
-
+   - edit env_build.xml::
      - set COMP_INTERFACE to "MCT"
      - set USE_ESMF_LIB to "FALSE"
 
