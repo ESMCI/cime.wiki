@@ -1,4 +1,4 @@
-.. csv-table:: **Quick Navigation**
+.. csv-table:: 
    :header: "About CIME", "CIME User's Guide", "CIME Developer's Guide", "CESM User Guide", "Technical Documentation"
    :widths: 120, 120, 120, 120, 120
 
