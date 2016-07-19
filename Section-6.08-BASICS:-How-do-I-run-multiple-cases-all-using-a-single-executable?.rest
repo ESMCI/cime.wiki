@@ -2,7 +2,7 @@ In CESM, the directory containing the model executable is cleanly separated from
 
 The following outlines the steps involved to do this.
 
-Create the executable that all runs will use. Call this case RefExe. The following would be a sample create_newcase command:
+Create the executable that all runs will use. Call this case RefExe. The following would be a sample create_newcase command::
 
   > cd $CCSMROOT/scripts
   > create_newcase -case RefExe -compset B1850CN -res ne30_g16 -mach hopper
