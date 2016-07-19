@@ -42,7 +42,7 @@ Add datesec variable: extract (using ncks) datesec (correct number of months) fr
 
    a. Rename SST_cpl to SST, and ice_cov to ICEFRAC in the current SST/ICE file:::
 
-> ncrename -v SST_cpl,SST -v ice_cov,ICEFRAC ssticetemp.nc
+      > ncrename -v SST_cpl,SST -v ice_cov,ICEFRAC ssticetemp.nc
 
    b. In driver.f90, sufficiently expand the lengths of variables prev_history and history (16384 should be sufficient); also comment out the test that the climate year be between 1982 and 2001 (lines 152-158).
 
