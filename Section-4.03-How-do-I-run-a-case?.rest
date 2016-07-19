@@ -21,7 +21,7 @@ and xmlchange should be invoked as follows in CASEROOT::
 Submitting the run
 ------------------
 
-Once you have configured and built the model, submit $CASE.run to your machine's batch queue system using the $CASE.submit command.:
+Once you have configured and built the model, submit $CASE.run to your machine's batch queue system using the $CASE.submit command.::
 
   > $CASE.submit 
 
