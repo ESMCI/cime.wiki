@@ -7,11 +7,11 @@ CESM User's Guide
 Detailed technical documentation on CIME CESM and its components.
 
 - Section 1.00
-- Section 2.00
-- Section 3.00
-- Section 4.00
-- Section 5.00
-- Section 6.00
-- Section 7.00
-- Section 8.00
+- Section 2.00 Creating and Setting up a Case
+- Section 3.00 Building CESM
+- Section 4.00 Running CESM
+- Section 5.00 Porting and Validating CESM on a new platform
+- Section 6.00 Use Cases and FAQs
+- Section 7.00 CESM Testing
+- Section 8.00 Troubleshooting
 - Glossary
