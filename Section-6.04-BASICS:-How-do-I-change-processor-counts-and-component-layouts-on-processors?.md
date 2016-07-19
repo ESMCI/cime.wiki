@@ -1,6 +1,4 @@
-
 This example modifies the PE layout for our original run, EXAMPLE_CASE. We now target the model to run on the yellowstone supercomputer and modify our PE layout to use a common load balanced configuration for CESM on large IBM machines. Also see the Section called Changing the PE layout in Chapter 2.
-
 
 In our original example, EXAMPLE_CASE, we used 128 pes with each component running sequentially over the entire set of processors.
 
@@ -10,7 +8,7 @@ Now we change the layout to use 1728 processors and run the ice, lnd, and cpl mo
 
 1728-pes/896-tasks layout
 
-Since we will be modifying env_mach_pes.xml after cesm_setup was called, the following needs to be invoked::
+Since we will be modifying env_mach_pes.xml after cesm_setup was called, the following needs to be invoked:::
 
 > ./cesm_setup -clean
 > xmlchange NTASKS_ATM=832
