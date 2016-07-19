@@ -90,15 +90,25 @@ As a result of this, you will have 2 instances of CAM, CLM and CICE (prescribed)
 3. A separate user_nl_xxx_NNNN file (where NNNN is the number of the component instances) will be generated when cesm_setup is called. In particular, calling cesm_setup with the above env_mach_pes.xml file will result in the following user_nl_* files in $CASEROOT::
 
    user_nl_cam_0001
+
    user_nl_cam_0002
+
    user_nl_cice_0001
+
    user_nl_cice_0002
+
    user_nl_clm_0001
+
    user_nl_clm_0002
+
    user_nl_cpl
+
    user_nl_docn_0001
+
    user_nl_docn_0002
+
    user_nl_rtm_0001
+
    user_nl_rtm_0002
 
 and the following *_in_* files and *txt* files in $CASEROOT/CaseDocs::
