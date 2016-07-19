@@ -1,12 +1,12 @@
 This section describes how to set up a case using a userdefined machine name and then within that case, how to modify the scripts to get that case running on a local machine.
 
-1. Run **create_newcase** wtih a "userdefined" machine name. Then run **cesm_setup** in the new case directory.::
+#. Run **create_newcase** wtih a "userdefined" machine name. Then run **cesm_setup** in the new case directory.::
 
    > cd $CCSMROOT/scripts
    > create_newcase -case test1 \
                     -res f45_g37 \
                     -compset X \
-                    -mach userdefined::
+                    -mach userdefined
    > cd test1
    > cesm_setup
 
