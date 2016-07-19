@@ -3,7 +3,7 @@ Calling cesm_setup
 
 The *cesm_setup* command does the following:
 
-- Creates the Macros file if it does not exist. Calling *cesm_setup -clean* does not remove this file.
+- Creates the Macros file if it does not exist. Calling **cesm_setup -clean** does not remove this file.
 
 - Creates the files, user_nl_xxx, (where xxx denotes the set of components targeted for the specific case). As an example, for a B_ compset, xxx would denote [cam,clm,rtm,cice,pop2,cpl]. In CESM1.2, these files are where all user component namelist modifications are now made. *cesm_setup -clean* does not remove these files
 
