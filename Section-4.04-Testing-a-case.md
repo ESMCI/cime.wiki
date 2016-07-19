@@ -1,0 +1,1 @@
+After the case has built and has demonstrated the ability to run via a short test, it is important to formally test exact restart capability before a production run is started. See the Section called Using create_production_test in Chapter 7 for more information about how to use create_production_test.
