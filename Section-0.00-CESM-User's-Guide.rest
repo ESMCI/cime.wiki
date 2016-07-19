@@ -4,6 +4,6 @@
 Introducing CIME - why CIME?
 ============================
 
-- Support scripts, data models, utility libraries, a “main” and other tools essential for a single-executable coupled ESM. - - Case class is the heart of the CIME Case Control system
+- Support scripts, data models, utility libraries, a “main” and other tools essential for a single-executable coupled ESM. - Case class is the heart of the CIME Case Control system
 - Detailed technical documentation on CIME CESM and its components
 - Managing Externals in CIME, ReST syntax & Sphinx, Convert ACME from cime2 to the latest ESMCI cime.
