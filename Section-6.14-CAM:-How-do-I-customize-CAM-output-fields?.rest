@@ -8,12 +8,9 @@ nhtfrq
 
 Array of write frequencies for each history files series.
 
-
 When NHTFRQ(1) = 0, the file will be a monthly average. Only the first file series may be a monthly average.
 
-
 When NHTFRQ(i) > 0, frequency is input as number of timesteps.
-
 
 When NHTFRQ(i) < 0, frequency is input as number of hours.
 
@@ -43,14 +40,14 @@ List of the field names to exclude from the auxiliary history files.
 
 Edit user_nl_cam and add the following lines at the end of the file::
 
-avgflag_pertape = 'A','I'
-nhtfrq = 0 ,-6
-mfilt  = 1 , 30
-ndens  = 2 , 2
-fincl1 = 'FSN200','FSN200C','FLN200',
-         'FLN200C','QFLX','PRECTMX:X','TREFMXAV:X','TREFMNAV:M',
-         'TSMN:M','TSMX:X'
-fincl2 = 'T','Z3','U','V','PSL','PS','TS','PHIS'
+  avgflag_pertape = 'A','I'
+  nhtfrq = 0 ,-6
+  mfilt  = 1 , 30
+  ndens  = 2 , 2
+  fincl1 = 'FSN200','FSN200C','FLN200',
+           'FLN200C','QFLX','PRECTMX:X','TREFMXAV:X','TREFMNAV:M',
+           'TSMN:M','TSMX:X'
+  fincl2 = 'T','Z3','U','V','PSL','PS','TS','PHIS'
 
 *avgflag_pertape* specifies how the output data will be averaged. In the first output file, b40.2000p.cam2.h0.yyyy-mm.nc, data will be averaged monthly. In the second output file, b40.2000p.cam2.h1.yyyy-mm-dd.nc, data will be instantaneous.
 
