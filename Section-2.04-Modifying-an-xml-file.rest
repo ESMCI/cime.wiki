@@ -20,11 +20,7 @@ You can edit the xml files directly to change the variable values. However, modi
 
 -silent
 
-  Turns on silent mode. Only fatal messages will be issued. (optional)
-
--verbose
-
-  Echoes all settings.
+  Turns on silent mode. Only fatal messages will be issued. (optional).
 
 -verbose
 
