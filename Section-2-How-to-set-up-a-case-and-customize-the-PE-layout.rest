@@ -30,7 +30,7 @@ Changing the PE layout
 
 env_mach_pes.xml variables determine the number of processors for each component, the number of instances of each component and the layout of the components across the hardware processors. Optimizing the throughput and efficiency of a CESM experiment often involves customizing the processor (PE) layout for load balancing. CESM has significant flexibility with respect to the layout of components across different hardware processors. In general, the CESM components -- atm, lnd, ocn, ice, glc, rof, and cpl -- can run on overlapping or mutually unique processors. Whereas Each component is associated with a unique MPI communicator, the driver runs on the union of all processors and controls the sequencing and hardware partitioning. The component processor layout is via three settings: the number of MPI tasks, the number of OpenMP threads per task, and the root MPI processor number from the global set.
 
-For example, the following env_mach_pes.xml settings:
+For example, the following env_mach_pes.xml settings::
 
   <entry id="NTASKS_OCN" value="128" />
   <entry id="NTHRDS_OCN" value="1" />
