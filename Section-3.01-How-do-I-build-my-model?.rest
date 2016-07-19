@@ -6,7 +6,6 @@ How do I build my model?
 After calling **cesm_setup**, you can build the model executable by running **./$CASE.build**. Running this will:
 
 1. create the component namelists in $RUNDIR (by calling the Buildconf/$component.buildnml.csh scripts).
-
 2. check for the required input data sets and download missing data automatically on local disk, and if successful proceed to the following steps.
 
 3. create the necessary utility libraries by calling Buildconf/mct.buildlib, Buildconf/pio.buildlib and Buildconf/gptl.buildlib and Buildconf/csm_share.buildlib.
