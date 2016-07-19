@@ -38,7 +38,7 @@ For example, the following env_mach_pes.xml settings::
 
 would cause the ocean component to run on 128 hardware processors with 128 MPI tasks using one thread per task starting from global MPI task 0 (zero).
 
-In this next example:
+In this next example::
 
   <entry id="NTASKS_ATM" value="16" />
   <entry id="NTHRDS_ATM" value="4"  />
@@ -60,7 +60,7 @@ the atmosphere component will run on 64 hardware processors using 16 MPI tasks a
 
 - If all components have identical NTASKS, NTHRDS, and ROOTPE set, all components will run sequentially on the same hardware processors.
 
-The root processor is set relative to the MPI global communicator, not the hardware processor counts. For instance, in the following example:
+The root processor is set relative to the MPI global communicator, not the hardware processor counts. For instance, in the following example::
 
   <entry id="NTASKS_ATM" value="16" />
   <entry id="NTHRDS_ATM" value="4"  />
