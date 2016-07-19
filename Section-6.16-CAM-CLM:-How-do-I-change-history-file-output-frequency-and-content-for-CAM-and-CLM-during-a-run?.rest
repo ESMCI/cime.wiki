@@ -6,7 +6,7 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
 
 1. The first step is to create case b40.20th.1deg and run the case for years 1850 through 1949 with your initial settings for output.
 
-2. Next move your entire case directory, $CASEDIR, somewhere else, because you need to rebuild and rerun the case using the same name.:
+2. Next move your entire case directory, $CASEDIR, somewhere else, because you need to rebuild and rerun the case using the same name.::
 
    > cd $CASEDIR 
    > mv b40.20th.1deg b40.20th.1deg.1850-1949
