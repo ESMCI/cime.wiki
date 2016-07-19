@@ -45,7 +45,7 @@ So in this example the system module defines a variable NETCDF_DIR, but CESM exp
 
 Build the case
 --------------
-:
+
   > ./test1.userdefined.build
 
 This step will often fail if paths to compilers, compiler versions, or libraries are not set properly, if compiler options are not set properly, or if machine environment variables are not set properly. Review and edit the env_mach_specific and Macros files, clean the build,
