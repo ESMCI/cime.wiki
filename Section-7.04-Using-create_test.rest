@@ -3,7 +3,7 @@ The new **$create_test tool** is located in the $CCSMROOT/scripts/ directory and
 > cd $CCSMROOT/scripts
 > ./create_test -testname ERS.f19_g16.X.yellowstone_intel -testid t01
 > cd ERS.f19_g16.X.yellowstone_intel.t01
-> ERS.f19_g16.X.yellowstone_intel.t01.test_build::
+> ERS.f19_g16.X.yellowstone_intel.t01.test_build
 ./ERS.f19_g16.X.yellowstone_intel.t01.submit
 Check your test results. A successful test produces "PASS" as the first word in the file TestStatus
 
