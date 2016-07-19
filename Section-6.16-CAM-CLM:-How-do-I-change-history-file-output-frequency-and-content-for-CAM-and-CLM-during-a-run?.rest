@@ -11,42 +11,37 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
    > cd $CASEDIR 
    > mv b40.20th.1deg b40.20th.1deg.1850-1949
 
-Now move your run directory, $RUNDIR, somewhere else as well.
+3. Now move your run directory, $RUNDIR, somewhere else as well.::
 
+  > cd $RUNDIR 
+  > mv b40.20th.1deg b40.20th.1deg.1850-1949
 
-> cd $RUNDIR 
-> mv b40.20th.1deg b40.20th.1deg.1850-1949
+4. Next create a new case in your case directory with the same name, b40.20th.1deg.::
 
-Next create a new case in your case directory with the same name, b40.20th.1deg.
+  > cd $CASEDIR/scripts
+  > create_newcase -mach yellowstone -compset B_1850-2000_CN -res f09_g16 -case b40.20th.1deg 
+  cd $RUNDIR
 
+5. Next invoke the following commands::
 
-> cd $CASEDIR/scripts
-> create_newcase -mach yellowstone -compset B_1850-2000_CN -res f09_g16 -case b40.20th.1deg 
-cd $RUNDIR
+  > cd $CASEROOT
+  > xmlchange RUN_TYPE='branch'
+  > xmlchange RUN_REFCASE='b40.20th.1deg'
+  > xmlchange RUN_REFDATE='1948-01-01'
+  > xmlchange CAM_NML_USE_CASE='1850-2005_cam4'
+  > xmlchange BRNCH_RETAIN_CASENAME='TRUE'
+  > xmlchange GET_REFCASE='FALSE'
 
-Next invoke the following commands
+6. Next set up the case and edit the coupler and CAM and CLM namelists.
 
+   a. Set up the case.::
 
-> cd $CASEROOT
-> xmlchange RUN_TYPE='branch'
-> xmlchange RUN_REFCASE='b40.20th.1deg'
-> xmlchange RUN_REFDATE='1948-01-01'
-> xmlchange CAM_NML_USE_CASE='1850-2005_cam4'
-> xmlchange BRNCH_RETAIN_CASENAME='TRUE'
-> xmlchange GET_REFCASE='FALSE'
-
-Next set up the case and edit the coupler and CAM and CLM namelists.
-
-Set up the case.
-
-
-  > ./cesm_setup
+      > ./cesm_setup
   
 
- Edit user_nl_cpl. Add the following to the end of the file. brnch_retain_casename = .true.
+   b. Edit user_nl_cpl. Add the following to the end of the file. brnch_retain_casename = .true.
 
-Edit user_nl_cam. Check that bndtvghg = '$DIN_LOC_ROOT' and add the following to the end of the file
-
+   c. Edit user_nl_cam. Check that bndtvghg = '$DIN_LOC_ROOT' and add the following to the end of the file::
 
        doisccp = .true.        
        isccpdata = '/fis/cgd/cseg/csm/inputdata/atm/cam/rad/isccp.tautab_invtau.nc'        
@@ -64,8 +59,7 @@ Edit user_nl_cam. Check that bndtvghg = '$DIN_LOC_ROOT' and add the following to
                  'PS:I','QREFHT:I','TREFHT:I','TS:I'        
                   /
    
-Edit user_nl_clm. This adds four auxilary history files in addition to the standard monthly files. The first two are daily, and the last two are six and three hourly.
-
+   d. Edit user_nl_clm. This adds four auxilary history files in addition to the standard monthly files. The first two are daily, and the last two are six and three hourly.::
 
       hist_mfilt   = 1,365,30,120,240        
       hist_nhtfrq  = 0,-24,-24,-6,-3        
@@ -75,8 +69,7 @@ Edit user_nl_clm. This adds four auxilary history files in addition to the stand
       hist_fincl5  = 'TSOI', 'TG',   'TV',   'FIRE',   'FSR', 'FSH', 'EFLX_LH_TOT', 'WT'
     
 
-Now build and run the case.
+7. Now build and run the case.::
 
-
-> b40.20th.1deg.build
-> bsub < b40.20th.1deg.run
+   > b40.20th.1deg.build
+   > bsub < b40.20th.1deg.run
