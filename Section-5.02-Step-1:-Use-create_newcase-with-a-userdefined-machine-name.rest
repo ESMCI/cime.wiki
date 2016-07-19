@@ -6,7 +6,7 @@ This section describes how to set up a case using a userdefined machine name and
    > create_newcase -case test1 \
                     -res f45_g37 \
                     -compset X \
-                    -mach userdefined
+                    -mach userdefined::
    > cd test1
    > cesm_setup
 
