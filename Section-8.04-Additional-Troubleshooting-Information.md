@@ -1,0 +1,1 @@
+The Community Land Model (CLM) documentation, Chapter 6., provides some additional trouble shooting tips that may be useful beyond those listed here.
