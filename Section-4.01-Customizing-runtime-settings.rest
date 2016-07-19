@@ -245,7 +245,7 @@ By default, each component also periodically writes history files (usually month
 
 The raw history data does not lend itself well to easy time-series analysis. For example, CAM writes one or more large netCDF history file(s) at each requested output period. While this behavior is optimal for model execution, it makes it difficult to analyze time series of individual variables without having to access the entire data volume. Thus, the raw data from major model integrations is usually postprocessed into more user-friendly configurations, such as single files containing long time-series of each output fields, and made available to the community.
 
-As an example, for the following example settings:
+As an example, for the following example settings::
 
   DOUT_S = TRUE
   DOUT_S_ROOT = /ptmp/$user/archive
