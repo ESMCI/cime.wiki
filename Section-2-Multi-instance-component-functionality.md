@@ -4,7 +4,6 @@ In the following an F compset will be used as an illustration. Utilizing the mul
 
 
 create the case:::
-
   > create_newcase -case Fmulti -compset F  -res ne30_g16 -mach hopper
   > cd Fmulti
 
