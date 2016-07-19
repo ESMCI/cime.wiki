@@ -15,14 +15,14 @@ There are three possible modes of interaction between CESM and ESMF.
 
 2. Linking with an ESMF library to use the ESMF time manager but continued use of the native CESM component interfaces.
 
-   To run with the native interfaces and ESMF time manager, set the following env variables
+   To run with the native interfaces and ESMF time manager, set the following env variables::
 
+   - cd to your case directory
+   - edit env_build.xml
+     - set COMP_INTERFACE to "MCT"
+     - set USE_ESMF_LIB to "TRUE"
+     - set ESMF_LIBDIR to a valid installation directory of ESMF version 5.3.0 
 
-- cd to your case directory
-- edit env_build.xml
-  - set COMP_INTERFACE to "MCT"
-  - set USE_ESMF_LIB to "TRUE"
-  - set ESMF_LIBDIR to a valid installation directory of ESMF version 5.3.0 
 Linking with an ESMF library in order to use ESMF component interfaces. In this mode ESMF timekeeping is also activated.
 
 
