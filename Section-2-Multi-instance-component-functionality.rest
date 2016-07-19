@@ -125,10 +125,10 @@ The namelist for each component instance can be modified by changing the corresp
 
 It is also important to stress the following points:
 
-Different component instances can ONLY differ by differences in namelist settings - they are ALL using the same model executable.
+1. Different component instances can ONLY differ by differences in namelist settings - they are ALL using the same model executable.
 
-Only 1 coupler component is supported in the CESM1.2 series multiple instance implementation.
+2. Only 1 coupler component is supported in the CESM1.2 series multiple instance implementation.
 
-user_nl_* files once they are created by cesm_setup ARE NOT removed by calling cesm_setup -clean. The same is true for Macros files.
+3. user_nl_* files once they are created by cesm_setup ARE NOT removed by calling cesm_setup -clean. The same is true for Macros files.
 
-In general, you should run multiple instances concurrently (the default setting in env_mach_pes.xml). The serial setting is only for EXPERT USERS in upcoming development code implementations.
+4. In general, you should run multiple instances concurrently (the default setting in env_mach_pes.xml). The serial setting is only for EXPERT USERS in upcoming development code implementations.
