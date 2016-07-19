@@ -1,10 +1,11 @@
-Like the CESM1.1 series, the CESM1.2 series also has the new capability to run multiple component instances under one model executable. The only caveat to this usage is that if N multiple instances of any one active component is used, then N multiple instances of ALL active components are required. More details are discussed below. The primary motivation for this development was to be able to run an ensemble Kalman-Filter for data assimilation and parameter estimation (e.g. UQ). However, it also provides you with the ability to run a set of experiments within a single CESM executable where each instance can have a different namelist, and have all the output go to one directory.
+Like the CESM1.1 series, the CESM1.2 series also has the new capability to run multiple component instances under one model executable. The only caveat to this usage is that if N multiple instances of any one active component is used, then N multiple instances of ALL active components are required. More details are discussed below. The primary motivation for this development was to be able to run an ensemble Kalman-Filter for data assimilation and parameter estimation (e.g. UQ). However, it also provides you with the ability to run a set of experiments within a single CESM executable where each instance can have a different namelist, and have all the output go to one directory. 
 
 In the following an F compset will be used as an illustration. Utilizing the multiple instance code involves the following steps:
 
-  create the case:::
-     > create_newcase -case Fmulti -compset F  -res ne30_g16 -mach hopper
-     > cd Fmulti
+  create the case::
+
+  > create_newcase -case Fmulti -compset F  -res ne30_g16 -mach hopper
+  > cd Fmulti
 
 Lets assume the following out of the box pe-layout for hopper:
 
