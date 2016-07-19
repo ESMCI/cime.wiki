@@ -2,14 +2,13 @@ This section describes how to set up a case using a userdefined machine name and
 
 1. Run **create_newcase** wtih a "userdefined" machine name. Then run **cesm_setup** in the new case directory.:
 
-
-  > cd $CCSMROOT/scripts
-  > create_newcase -case test1 \
-                   -res f45_g37 \
-                   -compset X \
-                   -mach userdefined
-  > cd test1
-  > cesm_setup
+   > cd $CCSMROOT/scripts
+   > create_newcase -case test1 \
+                    -res f45_g37 \
+                    -compset X \
+                    -mach userdefined
+   > cd test1
+   > cesm_setup
 
 The output from **cesm_setup** will indicate which xml variables you are now required to set.:
 
