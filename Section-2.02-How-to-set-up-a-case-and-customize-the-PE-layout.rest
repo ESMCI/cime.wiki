@@ -1,7 +1,7 @@
 Calling cesm_setup
 ------------------
 
-The *cesm_setup* command does the following:
+The **cesm_setup** command does the following:
 
 - Creates the Macros file if it does not exist. Calling **cesm_setup -clean** does not remove this file.
 
