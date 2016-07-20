@@ -5,7 +5,7 @@ This example modifies the PE layout for our original run, EXAMPLE_CASE. We now t
 In our original example, EXAMPLE_CASE, we used 128 pes with each component running sequentially over the entire set of processors.
 
 
-
+..image:: https://github.com/erika72/cime/blob/master/128pe_layout.jpg?raw=true
 128-pes/128-tasks layout
 
 
