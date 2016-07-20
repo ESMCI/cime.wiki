@@ -1,11 +1,10 @@
 You can edit the xml files directly to change the variable values. However, modification of the xml variables is best done using **xmlchange** in the $CASEROOT directory since it performs variable error checking as part of changing values in the xml files. To invoke **xmlchange**:
 ```
-  xmlchange <entry id>=<value>
-  -- OR --
-  xmlchange -id <entry id> -val <name> -file <filename>
+xmlchange <entry id>=<value>
+-- OR --
+xmlchange -id <entry id> -val <name> -file <filename>
           [-help] [-silent] [-verbose] [-warn] [-append] [-file]
 ```
-
 -id
 
   The xml variable name to be changed. (required)
