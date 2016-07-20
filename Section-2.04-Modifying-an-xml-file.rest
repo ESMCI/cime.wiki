@@ -22,13 +22,11 @@ xmlchange -id <entry id> -val <name> -file <filename>
 
 -silent
 
-  |Turns on silent mode. Only fatal messages 
-  |will be issued. (optional)
+  Turns on silent mode. Only fatal messages will be issued. (optional)
 
 -verbose
 
-  |Echoes all settings made by **create_newcase** 
-  |and **cesm_setup**. (optional)
+  Echoes all settings made by **create_newcase** and **cesm_setup**. (optional)
 
 -help
 
