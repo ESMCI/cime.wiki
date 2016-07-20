@@ -1,15 +1,12 @@
 The first step in creating a CESM experiment is to use create_newcase.
 
-How to create a new case
-========================
-
-CESM supports out of the box component sets, model grids and hardware platforms. Component sets (usually referred to as compsets) define both the specific model components that will be used in a given CESM configuration, and any component-specific namelist or configuration settings that are specific to this configuration. In the CESM1.2 release series (starting with CESM1.2.0) component sets and resolutions have been significantly changed to permit addressing the growing model complexity. Both compsets and models grids are now associated with three names: a new longname, a new short name (that is backwards compatible with the older CESM1.1 release series long name) and a new alias name (that is backwards compatible with the older CESM1.1 release series short name).
+CESM supports out of the box component sets, model grids and hardware platforms. Component sets (usually referred to as compsets) define both the specific model components that will be used in a given CESM configuration, *and* any component-specific namelist or configuration settings that are specific to this configuration. In the CESM1.2 release series (starting with CESM1.2.0) component sets and resolutions have been significantly changed to permit addressing the growing model complexity. Both compsets and models grids are now associated with three names: a new longname, a new short name (that is backwards compatible with the older CESM1.1 release series long name) and a new alias name (that is backwards compatible with the older CESM1.1 release series short name).
 
 New Component Set Naming Convention
 -----------------------------------
 
-The new component set (compset) longname has the form::
-
+The new component set (compset) longname has the form
+```
   TIME_ATM[%phys]_LND[%phys]_ICE[%phys]_OCN[%phys]_ROF[%phys]_GLC[%phys]_WAV[%phys][_BGC%phys]::
 
   TIME = model time period (e.g. 2000, 20TR, RCP8...)   
@@ -27,14 +24,14 @@ The new component set (compset) longname has the form::
   mode. ALL the possible %phys choices for each component are listed by
   the calling **create_newcase** with the -list compsets argument. ALL 
   data models now have a %phys option that corresponds to the data model mode 
-
-As an example, the new longname, 20TR_CAM4_CLM40%CN_CICE_POP2_RTM_SGLC_SWAV, refers to running the prognostic components CAM, CLM, RTM, CICE, POP2 with stubs SGLC and SWAV components. The particular configuration will be a transient 1850 to 2000 run using cam5 physics, clm4.0 physics with clm4.0 cn, prognostic cice (default) and pop2 (default). The shortname and alias for this compset are now B_1850-2000_CAM5_CN and B20TRC5CN, which correspond to the CESM1.1 series longname and shortname, respectively. Any one of the three compset names (longname, shortname or alias) can be used as input to **create_newcase**. It is now also much easier to create your own custom compset (see How do I create my own compset?). All the out-of-the-box CESM1.2 release series compsets are listed in component sets. Upon clicking on any of the long names a pop up box will appear that provides more details of the component configuration.
+```
+As an example, the new longname, 20TR_CAM4_CLM40%CN_CICE_POP2_RTM_SGLC_SWAV, refers to running the prognostic components CAM, CLM, RTM, CICE, POP2 with stubs SGLC and SWAV components. The particular configuration will be a transient 1850 to 2000 run using cam5 physics, clm4.0 physics with clm4.0 cn, prognostic cice (default) and pop2 (default). The shortname and alias for this compset are now B_1850-2000_CAM5_CN and B20TRC5CN, which correspond to the CESM1.1 series longname and shortname, respectively. *Any one of the three compset names* (longname, shortname or alias) can be used as input to **create_newcase**. It is now also much easier to create your own custom compset (see How do I create my own compset?). All the out-of-the-box CESM1.2 release series compsets are listed in component sets. Upon clicking on any of the long names a pop up box will appear that provides more details of the component configuration.
 
 New Overall Model Grid Naming Convention
 ----------------------------------------
 
-The new model grid longname has the form::
-
+The new model grid longname has the form
+```
   a%name_l%name_oi%name_r%name_m%mask_g%name_w%name
 
   a%  = atmosphere grid 
@@ -48,9 +45,8 @@ The new model grid longname has the form::
   From the point of view of model coupling - the glc (CISM) grid is assumed to
   be identical to the land grid. However, the internal CISM grid can be different, 
   and is specified by the g% value.
-
-As an example, the new longname, a%ne30np4_l%ne30np4_oi%gx1v6_r%r05_m%gx1v6_g%null_w%null, refers to running an ne30np4 spectral element 1-degree atmosphere and land grids a gx1v6 Greenland pole 1-degree ocean and sea-ice grids a 1/2 degree river routing grid, null wave and internal cism grids and an ocean/land mask that is determined by the gx1v6 ocean mask. The shortname and alias for this grid are now ne30np4_gx1v6 and ne30_g16, which correspond to the CESM1.1 series longname and shortname respectively. Any one of the three grid names (longname, shortname or alias) can be used as input to **create_newcase**. It is now simpler for you to introduce new user defined grids (see Adding a new user-defined grid). All the out-of-the-box CESM1.2 release series model grids are listed in grids . Upon clicking on any of the long names a pop up box will appear that provides more details of the model grid.
-
+```
+As an example, the new longname, a%ne30np4_l%ne30np4_oi%gx1v6_r%r05_m%gx1v6_g%null_w%null, refers to running an ne30np4 spectral element 1-degree atmosphere and land grids a gx1v6 Greenland pole 1-degree ocean and sea-ice grids a 1/2 degree river routing grid, null wave and internal cism grids and an ocean/land mask that is determined by the gx1v6 ocean mask. The shortname and alias for this grid are now ne30np4_gx1v6 and ne30_g16, which correspond to the CESM1.1 series longname and shortname respectively. *Any one of the three grid names* (longname, shortname or alias) can be used as input to **create_newcase**. It is now simpler for you to introduce new user defined grids (see Adding a new user-defined grid). All the out-of-the-box CESM1.2 release series model grids are listed in grids . Upon clicking on any of the long names a pop up box will appear that provides more details of the model grid.
 
 Component grids (such as the atmosphere grid or ocean grid above) are denoted by the following naming convention:
 
@@ -69,8 +65,8 @@ Component grids (such as the atmosphere grid or ocean grid above) are denoted by
 Using create_newcase
 --------------------
 
-You should first use the -h option in calling **create_newcase** to document its input options. In addition, the **create_newcase** -list [compsets,grids,machine] option can also be used to see which component sets, model grids, and machines are supported. The links above, however, provide a much more complete determination. **create_newcase** can be called with the following arguments:::
-
+You should first use the -h option in calling **create_newcase** to document its input options. In addition, the **create_newcase** -list [compsets,grids,machine] option can also be used to see which component sets, model grids, and machines are supported. The links above, however, provide a much more complete determination. **create_newcase** can be called with the following arguments:
+```
   create_newcase \     
      -case case-name \        
      -compset component-set \      
@@ -90,22 +86,21 @@ You should first use the -h option in calling **create_newcase** to document its
      [-verbose [or -v]] \
      [-xmlmode [normal, expert]] \
      [-nowarning]      
+```
+Required arguments to **create_newcase** are -case, -mach, -compset and -res. If you want to use your own pes setup file, specify the full pathname of that file for the optional -pes_file argument. The required pes_file format is provided at ``$CCSMROOT/scripts/sample_pes_file.xml``.
 
-Required arguments to **create_newcase** are -case, -mach, -compset and -res. If you want to use your own pes setup file, specify the full pathname of that file for the optional -pes_file argument. The required pes_file format is provided at $CCSMROOT/scripts/sample_pes_file.xml.
-
-Following is a simple example of using **create_newcase**: In what follows, $CCSMROOT is the full pathname of the root directory of the CESM distribution.::
- 
-  > cd $CCSMROOT/scripts 
-  > create_newcase -case ~/cesm/example1 \ 
-    -compset B_1850_CAM5_CN \ 
-    -res ne30np4_gx1v6 \
-    -mach yellowstone
-
-This example creates a $CASEROOT directory ~/cesm1/example1 where $CASE is "example1" with a model resolution of 0.9x1.25_gx1v6 (a 1-degree atmosphere/land grid with a nominal 1-degree ocean/ice grid using the gx1v6 ocean mask). The component set B_1850_CN uses fully active components configured to produce a present-day simulation. The complete example appears in the basic example. $CASE can include letters, numbers, ".", and "_". Note that **create_newcase** creates the $CASEROOT directory. If the directory already exists, it prints a warning and aborts.
+Following is a simple example of using **create_newcase**: In what follows, ``$CCSMROOT`` is the full pathname of the root directory of the CESM distribution.
+``` 
+> cd $CCSMROOT/scripts 
+> create_newcase -case ~/cesm/example1 \ 
+  -compset B_1850_CAM5_CN \ 
+  -res ne30np4_gx1v6 \
+  -mach yellowstone
+```
+This example creates a ``$CASEROOT directory ~/cesm1/example1`` where ``$CASE`` is "example1" with a model resolution of 0.9x1.25_gx1v6 (a 1-degree atmosphere/land grid with a nominal 1-degree ocean/ice grid using the gx1v6 ocean mask). The component set B_1850_CN uses fully active components configured to produce a present-day simulation. The complete example appears in the basic example. ``$CASE`` can include letters, numbers, ".", and "_". Note that **create_newcase** creates the ``$CASEROOT`` directory. If the directory already exists, it prints a warning and aborts.
 
 
-As a more general description, **create_newcase** creates the directory $CASEROOT, which is specified by the -case option. In $CASEROOT, **create_newcase** installs files to build and run the model and perform long term archiving of the case on the target platform. **create_newcase** also creates the directory $CASEROOT/Buildconf/, that in turn contains scripts to generate component namelist and build component libraries. The table below outlines the files and directories created by **create_newcase**
-
+As a more general description, **create_newcase** creates the directory ``$CASEROOT``, which is specified by the -case option. In ``$CASEROOT``, **create_newcase** installs files to build and run the model and perform long term archiving of the case on the target platform. **create_newcase** also creates the directory ``$CASEROOT/Buildconf/``, that in turn contains scripts to generate component namelist and build component libraries. The table below outlines the files and directories created by **create_newcase**
 
 
 .. csv-table:: **Table 2-1. Result of invoking create_newcase**
@@ -125,18 +120,17 @@ As a more general description, **create_newcase** creates the directory $CASEROO
    "env_run.xml", "Sets run-time settings such as length of run, frequency of restarts, output of coupler diagnostics, and short-term and long-term archiving. See run initialization variables, run stop variables, run restart control variables, for a more complete discussion of general run control settings."
    "cesm_setup", "Script used to set up the case (create the $CASE.run script and user_nl_xxx files)"
    "$CASE.$MACH.build",	"Script to build component and utility libraries and model executable."
-   "$CASE.$MACH.clean_build", "Script to remove all object files and libraries and unlocks Macros and env_build.xml. This step is required before a clean build of the system."
+   "$CASE.$MACH.clean_build", "Script to remove all object files and libraries and unlocks ``Macros`` and ``env_build.xml``. This step is required before a clean build of the system."
    "$CASE.$MACH.l_archive", "Script to performs long-term archiving of output data (see long-term archiving). This script will only be created if long-term archiving is available on the target machine."
    "xmlchange",	"Utility for modifying values in the xml files."
-   "preview_namelists",	"Utility to enable users to see their component namelists in $CASEROOT/CaseDocs before running the model. NOTE: the namelists generated in $CASEROOT/CaseDocs should not be edited by the user - they are only their to document model behavior."
+   "preview_namelists",	"Utility to enable users to see their component namelists in ``$CASEROOT/CaseDocs`` before running the model. NOTE: the namelists generated in ``$CASEROOT/CaseDocs`` should not be edited by the user - they are only their to document model behavior."
    "check_input_data", "Utility that checks for various input datasets and moves them into place."
    "create_production_test", "Utility used to create a test of your case."
 
 For more complete information about the files in the case directory, see the Section called BASICS: What are the directories and files in my case directory? in Chapter 6
 
-
-The xml variables in the env_*.xml files are translated into csh environment variables with the same name by the script **$CASEROOT/Tools/ccsm_getenv**. Conversion of xml variables to environment variables is used by numerous script utilities as part of building, and running a given case. It is important to note that you do not explicitly see this conversion.
+The xml variables in the ``env_*.xml`` files are translated into csh environment variables with the same name by the script ``**$CASEROOT/Tools/ccsm_getenv**``. Conversion of xml variables to environment variables is used by numerous script utilities as part of building, and running a given case. It is important to note that you do not explicitly see this conversion.
 
 **Note**: Users can only modify the xml variables. Users cannot modify the csh environment variables directly.
 
-Complete lists of CESM environment variables in the xml files that appear in $CASEROOT are provided in case variables , pe layout variables , build-time variables , and run-time variables.
+Complete lists of CESM environment variables in the xml files that appear in ``$CASEROOT`` are provided in case variables , pe layout variables , build-time variables , and run-time variables.
