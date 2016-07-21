@@ -123,54 +123,54 @@ The attribute vectors store only the "local" data and you basically just need to
    - Provide present/prognostic flags at initialization. The logical flag present means the component provides data. The logical flag prognostic means the component uses data. Stub models set both to false. Data models generally set present to true and prognostic to false, except in cases where a data model needs some coupling data for some internal computations (e.g. DOCN-SOM). Active models generally set both flags to true.
 
 ```
-        call seq_infodata_PutData(infodata, atm_present=.true.)
-        call seq_infodata_PutData(infodata, atm_prognostic=.true.)
+     call seq_infodata_PutData(infodata, atm_present=.true.)
+     call seq_infodata_PutData(infodata, atm_prognostic=.true.)
 ```
    - Provide "nextsw_cday" if you are adding an atm component. Use nextsw_cday if you are adding a surface model. The real variable nextsw_cday is the time of the next atm radiation calculation if it occurs at the next coupling period. If there is no radiation calculation on the next timestep, this should be set to -1. This allows surface albedos and the atm radiation calculation to stay synced up. The surface models use the nextsw_day field and compute albedos based on that time.
 
 ```
-        call seq_infodata_PutData( infodata, nextsw_cday=nextsw_cday )
+     call seq_infodata_PutData( infodata, nextsw_cday=nextsw_cday )
 ```
    - Use the mpi communicator, mpicom, which is provided by the driver to the component. This must be used for all internal model communication. The data is provided in the cdata datatype.
 
 ```
-        call seq_cdata_setptrs(cdata_a, mpicom=mpicom_atm)
+     call seq_cdata_setptrs(cdata_a, mpicom=mpicom_atm)
 ```
    - Use stop and restart information provided by the driver. The driver will tell the component if this is the last coupling period and/or if a restart is required at the end of this coupling period. The component should listen to both these flags.
 
 ```
-        stop_now = seq_timemgr_StopAlarmIsOn(EClock)
-        restart_now = seq_timemgr_RestartAlarmIsOn(EClock)
+     stop_now = seq_timemgr_StopAlarmIsOn(EClock)
+     restart_now = seq_timemgr_RestartAlarmIsOn(EClock)
 ```
    - Use inst_name, inst_index, inst_suffix needed for for the multiple instance capability. As a starting point, the following provides standard code that can be added
 
 ```
-        integer(IN)   :: COMPID                ! mct comp id
-        integer       :: inst_index            ! number of current instance (ie. 1)
-        character(len=16) :: inst_name         ! fullname of current instance (ie. "lnd_0001")
-        character(len=16) :: inst_suffix       ! char string associated with instance 
+     integer(IN)   :: COMPID                ! mct comp id
+     integer       :: inst_index            ! number of current instance (ie. 1)
+     character(len=16) :: inst_name         ! fullname of current instance (ie. "lnd_0001")
+     character(len=16) :: inst_suffix       ! char string associated with instance 
 
-        call seq_cdata_setptrs(cdata, ID=COMPID)
-        inst_name   = seq_comm_name(COMPID)
-        inst_index  = seq_comm_inst(COMPID)
-        inst_suffix = seq_comm_suffix(COMPID)
+     call seq_cdata_setptrs(cdata, ID=COMPID)
+     inst_name   = seq_comm_name(COMPID)
+     inst_index  = seq_comm_inst(COMPID)
+     inst_suffix = seq_comm_suffix(COMPID)
 ```
    - Use other infodata information as needed (ie. starttype, case_name, configuration settings like aqua_planet, orbital settings)
 
 6. Use the I/O unit manager in CESM. To avoid conflicts in I/O unit numbers between components, models should call the shr_file_getUnit and shr_file_freeUnit methods to acquire and release available unit numbers.
 
 ```
-       nunit = shr_file_getUnit()
-       open(nunit,file='xyz')
-       read(nunit,*) xyz
-       close(nunit)
-       call shr_file_freeUnit(nunit)
+   nunit = shr_file_getUnit()
+   open(nunit,file='xyz')
+   read(nunit,*) xyz
+   close(nunit)
+   call shr_file_freeUnit(nunit)
 ```
 7. Meet filename conventions for history, restart, and log files. There are specific filename conventions for CESM. In particular, all history files should be CF compliant netcdf. This format is also recommended for restart files. The format is something like
 
 ```
-     $CASE.atm.ha.2001-01.nc         ! history
-     $CASE.atm.r.2001-01-00000.nc    ! restart
+   $CASE.atm.ha.2001-01.nc         ! history
+   $CASE.atm.r.2001-01-00000.nc    ! restart
 ```
 The log files are set by a shared method. In particular, models should do something like
 ```
