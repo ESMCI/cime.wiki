@@ -31,21 +31,22 @@ The major steps of assimilating observations into CAM follow.
 
    - date and timing characteristics of the assimilation,
 
-   - machine and resource characteristics.::
-
+   - machine and resource characteristics.
+```
       - Copy CESM_setup.csh to the directory where the user wants to build CAM.  
       - Edit that CESM_setup.csh to set most of the assimilation parameters.
       - Run CESM_setup.csh.
+```
 
-5. Set the rest of the assimilation parameters::
-
+5. Set the rest of the assimilation parameters:
+```
    - cd to $CASE
    - Edit input.nml to set other characteristics of the assimilation. 
      For details see the online help pages or the html in the user's $DART/filter/filter.html#GettingStarted.
    - Edit assimilate.csh to set the location of the observations to be assimilated.
      Sets of real observations are available for use, or synthetic observations
      can be created using the user's model.  
-
+```
 6. Submit the job using $CASE.submit in the $CASEROOT directory.
 
 7. Output from the assimilation is handled by the CESM archiver(s), which has been modified to handle DART output. Output appears in a new short-term archive directory .../archive/.../dart/hist. The 3 files created at each assimilation time are
@@ -54,10 +55,11 @@ The major steps of assimilating observations into CAM follow.
 
    - Posterior_Diag.YYYY-MM-DD-SSSSS.nc: same as Prior, but from after the assimilation.
 
-   - obs_seq.YYYY-MM-DD-SSSSS.final: the actual observations assimilated and the ensemble members estimates of those observations.::
-
+   - obs_seq.YYYY-MM-DD-SSSSS.final: the actual observations assimilated and the ensemble members estimates of those observations.
+```
       The obs_seq.final files are usually processed by the obs_diag 
       program in DART (.../DART/diagnostics/threed_sphere/obs_diag.f90),
       and the resulting NetCDF files are usually processed with Matlab scripts
       included in DART (or similar).  Little knowledge of Matlab is needed to use them.
       The Prior and Posterior files can be examined with any NetCDF viewing tool.
+```
