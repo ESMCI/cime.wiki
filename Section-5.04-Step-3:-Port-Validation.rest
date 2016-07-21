@@ -36,5 +36,6 @@ The following port validation is recommended for any new machine. Carrying out t
 
 4. Perform two, one-year runs (using the expected load-balanced configuration) as separate job submissions and verify that atmosphere history files are bfb for the last month. Do this after some performance testing is complete; you may also combine this with the production test by running the first year as a single run and the second year as a multi-submission production run. This will test reproducibility, exact restart over the one-year timescale, and production capability all in one test.
 
+
 5. Carry out a 20-30 year 1.9x2.5_gx1v6 resolution, B_1850_CN compset simulation and compare the results with the diagnostics plots for the 1.9x2.5_gx1v6 Pre-Industrial Control (see the 
 CCSM4.0 diagnostics ). Model output data for these runs will be available on the Earth System Grid (ESG) as well.
