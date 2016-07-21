@@ -2,29 +2,37 @@ Setting the time limits
 -----------------------
 
 Before you can run the job, you need to make sure the batch queue variables are set correctly for the specific run being targeted. This is done currently by manually editing ``$CASE.run``. You should carefully check the batch queue submission lines and make sure that you have appropriate account numbers, time limits, and stdout file names. In looking at the ccsm_timing.$CASE.$datestamp files for "Model Throughput", output like the following will be found:
+
 ```
 Overall Metrics:
 Model Cost: 327.14 pe-hrs/simulated_year (scale= 0.50)
 Model Throughput: 4.70 simulated_years/day
 ```
+
 The model throughput is the estimated number of model years that you can run in a wallclock day. Based on this, you can maximize $CASE.run queue limit and change $STOP_OPTION and $STOP_N in ``env_run.xml``. For example, say a model's throughput is 4.7 simulated_years/day. On yellowstone(??), the maximum runtime limit is 6 hours. 4.7 model years/24 hours * 6 hours = 1.17 years. On the massively parallel computers, there is always some variability in how long it will take a job to run. On some machines, you may need to leave as much as 20% buffer time in your run to guarantee that jobs finish reliably before the time limit. For that reason we will set our model to run only one model year/job. Continuing to assume that the run is on yellowstone, in ``$CASE.yellowstone.run set``:
+
 ```
 #BSUB -W 6:00
 ```
+
 and ``xmlchange`` should be invoked as follows in ``CASEROOT``:
+
 ```
 ./xmlchange STOP_OPTION=nyears
 ./xmlchange STOP_N=1 
 ./xmlchange REST_OPTION=nyears
 ./xmlchange REST_N=1 
 ```
+
 Submitting the run
 ------------------
 
 Once you have configured and built the model, submit $CASE.run to your machine's batch queue system using the ``$CASE.submit`` command.
+
 ```
 > $CASE.submit 
 ```
+
 You can see a complete example of how to run a case in the basic example.
 
 When executed, the run script, ``$CASE.run``:
@@ -57,6 +65,7 @@ Restart files are written by each active component (and some data components) at
 It is important to note that runs that are initialized as branch or hybrid runs, will require restart/initial files from previous model runs (as specified by the variables, ``$RUN_REFCASE`` and ``$RUN_REFDATE``). These required files must be prestaged by the user to the case ``$RUNDIR`` (normally ``$EXEROOT/run``) before the model run starts. This is normally done by just copying the contents of the relevant ``$RUN_REFCASE/rest/$RUN_REFDATE.00000`` directory.
 
 Whenever a component writes a restart file, it also writes a restart pointer file of the form, ``rpointer.$component``. The restart pointer file contains the restart filename that was just written by the component. Upon a restart, each component reads its restart pointer file to determine the filename(s) to read in order to continue the model run. As examples, the following pointer files will be created for a component set using full active model components.
+
 ```
 - rpointer.atm
 - rpointer.drv
@@ -67,6 +76,7 @@ Whenever a component writes a restart file, it also writes a restart pointer fil
 - rpointer.ocn.ovf
 - rpointer.ocn.restart
 ```
+
 If short-term archiving is turned on, then the model archives the component restart datasets and pointer files into ``$DOUT_S_ROOT/rest/yyyy-mm-dd-sssss``, where yyyy-mm-dd-sssss is the model date at the time of the restart (see below for more details). If long-term archiving these restart then archived in ``$DOUT_L_MSROOT/rest``. ``DOUT_S_ROOT`` and ``DOUT_L_MSROOT`` are set in ``env_run.xml``, and can be changed at any time during the run.
 
 Backing up to a previous restart
@@ -91,7 +101,8 @@ If no short-term archiving is performed, then all model output data will remain 
 Short-term archiving
 ^^^^^^^^^^^^^^^^^^^^
 
-If short-term archiving is enabled, the component output files will be moved to the short term archiving area on local disk, as specified by ``$DOUT_S_ROOT``. The directory ``DOUT_S_ROOT`` is normally set to ``$EXEROOT/../archive/$CASE.`` and will contain the following directory structure::
+If short-term archiving is enabled, the component output files will be moved to the short term archiving area on local disk, as specified by ``$DOUT_S_ROOT``. The directory ``DOUT_S_ROOT`` is normally set to ``$EXEROOT/../archive/$CASE.`` and will contain the following directory structure:
+
 ```
   atm/
       hist/ logs/
@@ -109,7 +120,8 @@ If short-term archiving is enabled, the component output files will be moved to 
       yyyy-mm-dd-sssss/
       ....
       yyyy-mm-dd-sssss/
-``
+```
+
 hist/ contains component history output for the run.
 
 logs/ contains component log files created during the run. In addition to ``$LOGDIR``, log files are also copied to the short-term archiving directory and therefore are available for long-term archiving.
@@ -118,6 +130,7 @@ rest/ contains a subset of directories that each contain a *consistent* set of r
 
 Long-term archiving
 ^^^^^^^^^^^^^^^^^^^
+
 For long production runs that generate many giga-bytes of data, you will normally want to move the output data from local disk to a long-term archival location. Long-term archiving can be activated by setting ``$DOUT_L_MS`` to TRUE in ``env_run.xml``. By default, the value of this variable is FALSE, and long-term archiving is disabled. If the value is set to TRUE, then the following additional variables are: ``$DOUT_L_MSROOT, $DOUT_S_ROOT DOUT_S`` (see 
 variables for output data management ).
 
