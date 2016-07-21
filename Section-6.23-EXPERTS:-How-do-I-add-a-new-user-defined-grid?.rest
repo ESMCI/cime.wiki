@@ -117,6 +117,7 @@ Notes:
       $ ./mksurfdata.pl -res usrspec -usr_gname <atm resolution name> \
                         -usr_gdate yymmdd -y 2000
 ```
+
 7. **Create grid file needed for create_newcase.**
    The next step is to create a file - call it ``mygrid.xml`` - with all the grid and domain information. Assuming the domain files that were generated earlier are in ``$DOMAIN_FILE_LOC``, the contents of this file should be
 ```
