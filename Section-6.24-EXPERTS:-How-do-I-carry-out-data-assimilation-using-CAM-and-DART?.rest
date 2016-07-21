@@ -47,6 +47,7 @@ The major steps of assimilating observations into CAM follow.
      Sets of real observations are available for use, or synthetic observations
      can be created using the user's model.  
 ```
+
 6. Submit the job using $CASE.submit in the $CASEROOT directory.
 
 7. Output from the assimilation is handled by the CESM archiver(s), which has been modified to handle DART output. Output appears in a new short-term archive directory .../archive/.../dart/hist. The 3 files created at each assimilation time are
@@ -56,7 +57,7 @@ The major steps of assimilating observations into CAM follow.
    - Posterior_Diag.YYYY-MM-DD-SSSSS.nc: same as Prior, but from after the assimilation.
 
    - obs_seq.YYYY-MM-DD-SSSSS.final: the actual observations assimilated and the ensemble members estimates of those observations.
-   - 
+ 
 ```
       The obs_seq.final files are usually processed by the obs_diag 
       program in DART (.../DART/diagnostics/threed_sphere/obs_diag.f90),
