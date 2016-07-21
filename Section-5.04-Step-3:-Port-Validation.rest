@@ -18,11 +18,11 @@ The following port validation is recommended for any new machine. Carrying out t
 
 2. Verify performance and scaling analysis.
 
-   a.Create one or two load-balanced configurations to check into ``Machines/config_pes.xml`` for the new machine.
+   a. Create one or two load-balanced configurations to check into ``Machines/config_pes.xml`` for the new machine.
 
-   b.Verify that performance and scaling are reasonable.
+   b. Verify that performance and scaling are reasonable.
 
-   c.Review timing summaries in ``$CASEROOT`` for load balance and throughput.
+   c. Review timing summaries in ``$CASEROOT`` for load balance and throughput.
 
    d. Review coupler "daily" timing output for timing inconsistencies. As has been mentioned in the section on load balancing a case , useful timing information is contained in cpl.log.$date file that is produced for every run. The cpl.log file contains the run time for each model day during the model run. This diagnostic is output as the model runs. You can search for tStamp in this file to see this information. This timing information is useful for tracking down temporal variability in model cost either due to inherent model variability cost (I/O, spin-up, seasonal, etc) or possibly due to variability due to hardware. The model daily cost is generally pretty constant unless I/O is written intermittently such as at the end of the month.
 
