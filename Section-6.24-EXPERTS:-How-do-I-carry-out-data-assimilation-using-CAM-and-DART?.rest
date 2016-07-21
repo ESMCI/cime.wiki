@@ -56,6 +56,7 @@ The major steps of assimilating observations into CAM follow.
    - Posterior_Diag.YYYY-MM-DD-SSSSS.nc: same as Prior, but from after the assimilation.
 
    - obs_seq.YYYY-MM-DD-SSSSS.final: the actual observations assimilated and the ensemble members estimates of those observations.
+   - 
 ```
       The obs_seq.final files are usually processed by the obs_diag 
       program in DART (.../DART/diagnostics/threed_sphere/obs_diag.f90),
