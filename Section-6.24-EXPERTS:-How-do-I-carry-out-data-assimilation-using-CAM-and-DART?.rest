@@ -46,9 +46,7 @@ The major steps of assimilating observations into CAM follow.
      Sets of real observations are available for use, or synthetic observations
      can be created using the user's model.  
 ```
-
 6. Submit the job using $CASE.submit in the $CASEROOT directory.
-
 7. Output from the assimilation is handled by the CESM archiver(s), which has been modified to handle DART output. Output appears in a new short-term archive directory .../archive/.../dart/hist. The 3 files created at each assimilation time are
 
    - Prior_Diag.YYYY-MM-DD-SSSSS.nc: the ensemble mean, spread, members (optionally), and 'inflation' fields from before the assimilation (at the end of the forecast).
