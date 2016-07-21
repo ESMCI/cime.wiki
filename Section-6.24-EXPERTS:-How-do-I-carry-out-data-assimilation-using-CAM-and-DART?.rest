@@ -37,7 +37,6 @@ The major steps of assimilating observations into CAM follow.
       - Edit that CESM_setup.csh to set most of the assimilation parameters.
       - Run CESM_setup.csh.
 ```
-
 5. Set the rest of the assimilation parameters:
 ```
    - cd to $CASE
