@@ -48,7 +48,8 @@ Some things to note about CESM tests:
 - There is also a new option to create_test, -nlcompareonly. This allows one to create a suite of Smoke Build Namelist tests. These tests aren't compiled or run, the test cases are simply generated. These are useful in that you can create a suite for a previous CESM tag, then compare the current CESM tag's generated namelists against the previous tag. This can potentially spot hard-to-find answer-changing errors, and/or unintended changes in development.
 
 The test status results have the following meaning
-.. csv-table::
+
+.. csv-table:: title
    :header: "Test Result", "Description"
    :widths: 150, 600
 
@@ -67,7 +68,8 @@ The test status results have the following meaning
    "UNDEF, "undefined result"
 
 The following tests are available at the time of writing:
-.. csv-table::
+
+.. csv-table:: title
    :header: "Test", "Description"
    :widths: 150, 600
 
