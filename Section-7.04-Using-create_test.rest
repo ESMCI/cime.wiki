@@ -21,7 +21,8 @@ As an example, to create an entire suite of tests on yellowstone for the 'prebet
 ```
 The above command will run all of the 'prebeta' tests in the ccsm_utils/Testlistxml/testlist.xml file that are configured for the category prebeta using the Intel compiler on yellowstone. This is almost identical to the development testing that CSEG carries out on various machines. In addition to creating the suite of tests in your chosen test root, **$create_test** will also copy several helper scripts into the testroot directory. The first will be named cs.status.$testid.$machine. When run, this script will output the current status of all the tests. The second will be named cs.submit.$testid.$machine. This script is automatically run when all the test cases are created, and it builds and submits the suite of tests for you.
 
-Some things to note about CESM tests
+
+Some things to note about CESM tests:
 
 - For usage information about the create_test tool, run "create_test -help".
 
