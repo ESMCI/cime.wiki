@@ -49,7 +49,7 @@ Some things to note about CESM tests:
 
 The test status results have the following meaning
 
-.. csv-table:: title
+.. csv-table:: 
    :header: "Test Result", "Description"
    :widths: 150, 600
 
@@ -69,7 +69,7 @@ The test status results have the following meaning
 
 The following tests are available at the time of writing:
 
-.. csv-table:: title
+.. csv-table:: 
    :header: "Test", "Description"
    :widths: 150, 600
 
