@@ -9,6 +9,6 @@ In general, after configuring and testing a case and before starting a long prod
 
 Check your test results. A successful test produces "PASS" as
 the first word in the file, $CASE_ERT/TestStatus
-``
+```
 
 If the test fails, see the Section called *Debugging Tests That Fail* for test debugging guidance.
