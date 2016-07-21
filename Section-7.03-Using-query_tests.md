@@ -22,7 +22,7 @@ In CESM1.2, automated regression and system tests are now found in a single xml-
 
 As an example to see all the tests that are supported for the compset B1850C5CN, call **$query_tests** as follows:
 ```
-  ./query_tests -compset B1850C5CN
+./query_tests -compset B1850C5CN
 ```
 And the following output will appear
 ```
@@ -50,11 +50,11 @@ The output will show the compset, test name, grid, machine / compiler combinaton
 
 To find all the tests configured to run on titan, using the PGI compiler, and using the 'prebeta' category, run:
 ```
-  > ./query_tests -mach titan -compiler pgi -category prebeta
+> ./query_tests -mach titan -compiler pgi -category prebeta
 ```
 To find all the tests using the B1850 compset, run:
 ```
-  > ./query_tests -compset B1850
+> ./query_tests -compset B1850
 ```
 If one wanted a new test list based on a particular query, one can use the -outputxml option to get the query output in XML format:
 ```
