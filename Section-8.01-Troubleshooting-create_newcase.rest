@@ -4,4 +4,5 @@ If **create_newcase** fails on a relatively generic error, first check carefully
 ```
 > create_newcase -help
 ```
+
 and review usage.
