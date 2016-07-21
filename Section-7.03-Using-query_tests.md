@@ -1,5 +1,6 @@
-In CESM1.2, automated regression and system tests are now found in a single xml-based file in $CCSMROOT&/scripts/ccsm_utils/Testlistxml/testlist.xml. The new utility **query_tests** allows you to quickly and easily query the different CESM test categories that are supported as well as what tests are available for different grids, compsets, machines and compilers. You should use this command to become familiar with the latest CESM testing capabilities before you utilize **create_test**. You should first use the -h option in calling **query_tests** to document its input options. **query_tests** can be called with the following arguments::
+In CESM1.2, automated regression and system tests are now found in a single xml-based file in ``$CCSMROOT&/scripts/ccsm_utils/Testlistxml/testlist.xml``. The new utility **query_tests** allows you to quickly and easily query the different CESM test categories that are supported as well as what tests are available for different grids, compsets, machines and compilers. You should use this command to become familiar with the latest CESM testing capabilities before you utilize **create_test**. You should first use the -h option in calling **query_tests** to document its input options. **query_tests** can be called with the following arguments:
 
+```
   query_tests \
      -list name             
           name can be [compsets,grids,compilers,machines,categories,tests] \
@@ -17,8 +18,9 @@ In CESM1.2, automated regression and system tests are now found in a single xml-
           outputs the found tests to the old-style text test lists. \ 
      -outputxml  
           outputs the found tests to an xml test list. 
+```
 
-As an example to see all the tests that are supported for the compset B1850C5CN, call $query_tests as follows:
+As an example to see all the tests that are supported for the compset B1850C5CN, call **$query_tests** as follows:
 
   ./query_tests -compset B1850C5CN
 
