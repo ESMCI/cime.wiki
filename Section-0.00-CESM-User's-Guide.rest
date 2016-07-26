@@ -25,6 +25,11 @@ Section 2.00 Creating and Setting up a Case
 
 Section 3.00 Building CESM
 --------------------------
+- How do I build my model?
+- Input data
+  - User-created input data
+  - Using the input data server
+- Rebuilding the model
 Section 4.00 Running CESM
 -------------------------
 Section 5.00 Porting and Validating CESM on a new platform
