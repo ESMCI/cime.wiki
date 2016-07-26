@@ -69,7 +69,7 @@ Section 1.00
 
   - Model timing data
   - Using model timing data
-- `How do I run a case? <Section-4.03-How-do-I-run-a-case%3F>`_
+- `How do I run a case? <Section-4.03-How-do-I-run-a-case>`_
 
   - Setting the time limits
   - Submitting the run
