@@ -60,22 +60,22 @@ Section 1.00
 
 `Section 4.00 Running CESM <Section-4.00-Running-CESM>`_
 --------------------------
-`- Customizing runtime settings <Section-4.01-Customizing-runtime-settings>`_
+- `Customizing runtime settings <Section-4.01-Customizing-runtime-settings>`_
 
   - Controlling starting, stopping and restarting a run
   - Customizing component-specific namelist settings
   - Controlling output data
-`- Load balancing a case <Section-4.02-Load-balancing-a-case>`_
+- `Load balancing a case <Section-4.02-Load-balancing-a-case>`_
 
   - Model timing data
   - Using model timing data
-`- How do I run a case? <Section-4.03-How-do-I-run-a-case%3F>`_
+- `How do I run a case? <Section-4.03-How-do-I-run-a-case%3F>`_
 
   - Setting the time limits
   - Submitting the run
   - Restarting a run
   - Data flow during a model run
-`- Testing a case <Section-4.04-Testing-a-case>`_
+- `Testing a case <Section-4.04-Testing-a-case>`_
 
 Section 5.00 Porting and Validating CESM on a new platform
 ----------------------------------------------------------
