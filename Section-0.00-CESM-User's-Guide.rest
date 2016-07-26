@@ -81,7 +81,6 @@ Section 1.00
   - Data flow during a model run
 
 - `Testing a case <Section-4.04-Testing-a-case>`_
-
 `Section 5.00 Porting and Validating CESM on a new platform <Section-5.00-Porting-and-Validating-CESM-on-a-new-platform>`_
 -----------------------------------------------------------
 - `Porting Overview <Section-5.01-Porting-Overview>`_
