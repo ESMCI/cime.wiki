@@ -45,6 +45,7 @@ Section 4.00 Running CESM
   - Restarting a run
   - Data flow during a model run
 - Testing a case
+
 Section 5.00 Porting and Validating CESM on a new platform
 ----------------------------------------------------------
 Section 6.00 Use Cases and FAQs
