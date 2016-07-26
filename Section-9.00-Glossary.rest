@@ -1,13 +1,11 @@
 Branch
-One of the three ways to initialize CESM runs. CESM runs can be started as startup, hybrid or branch. Branch runs use the BRANCH $RUN_TYPE and the restart files from a previous run. See **setting up a branch run**.
+  One of the three ways to initialize CESM runs. CESM runs can be started as startup, hybrid or branch. Branch runs use the BRANCH $RUN_TYPE and the restart files from a previous run. See **setting up a branch run**.
 
 case
-
-The name of your job. This can be any string.
+  The name of your job. This can be any string.
 
 $CASE
-
-The case name. But when running **create_newcase**, it doubles as the case directory path name where build and run scripts are placed. $CASE is defined when you execute the **create_newcase** command;, and set ``in env_case.xml``. Please see create a new case.
+  The case name. But when running **create_newcase**, it doubles as the case directory path name where build and run scripts are placed. $CASE is defined when you execute the **create_newcase** command;, and set ``in env_case.xml``. Please see create a new case.
 
 $CASEROOT
 
