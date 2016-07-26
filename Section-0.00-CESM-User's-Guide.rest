@@ -97,5 +97,10 @@ Section 7.00 CESM Testing
 
 Section 8.00 Troubleshooting
 ----------------------------
+- Troubleshooting create_newcase
+- Troubleshooting job submission problems
+- Troubleshooting runtime problems
+- Additional Troubleshooting Information
+
 Glossary
 --------
