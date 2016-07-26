@@ -89,6 +89,12 @@ Section 6.00 Use Cases and FAQs
 
 Section 7.00 CESM Testing
 -------------------------
+- Testing overview
+- Using create_production_test
+- Using query_tests
+- Using create_test
+- Debugging Tests That Fail
+
 Section 8.00 Troubleshooting
 ----------------------------
 Glossary
