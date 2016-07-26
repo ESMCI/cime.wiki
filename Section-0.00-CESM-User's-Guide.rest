@@ -85,8 +85,8 @@ Section 1.00
 - `Step 2: Enabling out-of-the box capability for your machine <Section-5.03-Step-2:-Enabling-out-of-the-box-capability-for-your-machine>`_
 - `Step 3: Port Validation <Section-5.04-Step-3:-Port-Validation>`_
 `Section 6.00 Use Cases and FAQs <Section-6.00-Cases-and-FAQs>`_
-
 --------------------------------
+
 - `BASICS: A basic example <Section-6.01-BASICS:-A-basic-example>`_
 - `BASICS: How do I set up a branch or hybrid run? <Section-6.02-BASICS:-How-do-I-set-up-a-branch-or-hybrid-run%3F>`_
 - `BASICS: What calendars are supported in CESM? <Section-6.03-BASICS:-What-calendars-are-supported-in-CESM%3F>`_
