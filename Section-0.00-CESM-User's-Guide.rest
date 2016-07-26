@@ -9,7 +9,6 @@ Detailed technical documentation on CIME CESM and its components.
 Section 1.00
 ------------
 - What is CIME? ​​
-
   - Overview (M​​ariana and Rob will write this)
   - Where is it lo​​cated? 
   - Stand-alone ​​capability and download if not using as part of CESM or ACME download.
