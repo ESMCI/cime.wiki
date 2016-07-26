@@ -50,31 +50,32 @@ Section 1.00
 - `Cloning a case (Experts only) <Section-2.05-Cloning-a-case-(Experts-only)>`_
 
 `Section 3.00 Building CESM <Section-3.00-Building-CESM>`_
---------------------------
+---------------------------
 - `How do I build my model? <Section-3.01-How-do-I-build-my-model%3F>`_
 - `Input data <Section-3.02-Input-Data>`_
 
   - User-created input data
   - Using the input data server
 - `Rebuilding the model <Section-3.03-Rebuilding-the-model>`_
-Section 4.00 Running CESM
--------------------------
-- Customizing runtime settings
+
+`Section 4.00 Running CESM <Section-4.00-Running-CESM>`_
+--------------------------
+`- Customizing runtime settings <Section-4.01-Customizing-runtime-settings>`_
 
   - Controlling starting, stopping and restarting a run
   - Customizing component-specific namelist settings
   - Controlling output data
-- Load balancing a case
+`- Load balancing a case <Section-4.02-Load-balancing-a-case>`_
 
   - Model timing data
   - Using model timing data
-- How do I run a case?
+`- How do I run a case? <Section-4.03-How-do-I-run-a-case%3F>`_
 
   - Setting the time limits
   - Submitting the run
   - Restarting a run
   - Data flow during a model run
-- Testing a case
+`- Testing a case <Section-4.04-Testing-a-case>`_
 
 Section 5.00 Porting and Validating CESM on a new platform
 ----------------------------------------------------------
