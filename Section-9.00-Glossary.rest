@@ -8,53 +8,40 @@ $CASE
   The case name. But when running **create_newcase**, it doubles as the case directory path name where build and run scripts are placed. $CASE is defined when you execute the **create_newcase** command;, and set ``in env_case.xml``. Please see create a new case.
 
 $CASEROOT
-
-$CASEROOT - the full pathname of the root directory for case scripts (e.g. /user/$CASE). You define $CASEROOT when you execute the **create_newcase**, and is set in ``env_case.xml``. $CASEROOT must be unique.
+  $CASEROOT - the full pathname of the root directory for case scripts (e.g. /user/$CASE). You define $CASEROOT when you execute the **create_newcase**, and is set in ``env_case.xml``. $CASEROOT must be unique.
 
 component
-
-component - Each model can be run with one of several components. Examples of components include CAM, CICE, CLM, and POP. Component names will always be in all caps.
+  component - Each model can be run with one of several components. Examples of components include CAM, CICE, CLM, and POP. Component names will always be in all caps.
 
 component set (compset)
-
-Preset configuration settings for a model run. These are defined in component sets.
+  Preset configuration settings for a model run. These are defined in component sets.
 
 $CCSMROOT
-
-The full pathname of the root directory of the CESM source code. $CCSMROOT is defined when you execute the **create_newcase** command.
+  The full pathname of the root directory of the CESM source code. $CCSMROOT is defined when you execute the **create_newcase** command.
 
 $EXEROOT
-
-The case executable directory root. $EXEROOT is defined when you execute the **configure** command, and is set in ``env_build.xml``.
+  The case executable directory root. $EXEROOT is defined when you execute the **configure** command, and is set in ``env_build.xml``.
 
 hybrid run
-
-A type of run. Hybrid runs use the HYBRID $RUN_TYPE and are initialized as an initial run, but use restart datasets from a previous CESM case. Please see **setting up a hybrid run**.
+  A type of run. Hybrid runs use the HYBRID $RUN_TYPE and are initialized as an initial run, but use restart datasets from a previous CESM case. Please see **setting up a hybrid run**.
 
 $MACH
-
-The supported machine name, and is defined in ``env_case.xml`` when you run the configure command. Please see hardware platforms for the list of supported machines.
+  The supported machine name, and is defined in ``env_case.xml`` when you run the configure command. Please see hardware platforms for the list of supported machines.
 
 model
-
-CESM is comprised of five models (atm, ice, glc, lnd, ocn) and the coupler, cpl. The word model is loosely used to mean any one of the models or the coupler.
+  CESM is comprised of five models (atm, ice, glc, lnd, ocn) and the coupler, cpl. The word model is loosely used to mean any one of the models or the coupler.
 
 model input data
-
-Refers to static input data for the model. Input data are provided as part of the release via an inputdata area or data from a server.
+  Refers to static input data for the model. Input data are provided as part of the release via an inputdata area or data from a server.
 
 release
-
-A supported version of CESM.
+  A supported version of CESM.
 
 restart
-
-Refers to a set of data files and pointer files that the model generates and uses to restart a case.
+  Refers to a set of data files and pointer files that the model generates and uses to restart a case.
 
 $RUNDIR
-
-The directory where the model is run, output data files are created, and log files are found when the job fails. This is usually $EXEROOT/run, and is set in env_build.xml by the configure command.
+  The directory where the model is run, output data files are created, and log files are found when the job fails. This is usually $EXEROOT/run, and is set in env_build.xml by the configure command.
 
 tag
-
-A version of CESM. Note: A tag may not be supported.
+  A version of CESM. Note: A tag may not be supported.
