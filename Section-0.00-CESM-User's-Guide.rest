@@ -49,14 +49,14 @@ Section 1.00
 - `Modifying an xml file <Section-2.04-Modifying-an-xml-file>`_
 - `Cloning a case (Experts only) <Section-2.05-Cloning-a-case-(Experts-only)>`_
 
-Section 3.00 Building CESM
+`Section 3.00 Building CESM <Section-3.00-Building-CESM>`
 --------------------------
-- How do I build my model?
-- Input data
+- `How do I build my model? <Section-3.01-How-do-I-build-my-model%3F>`
+- `Input data <Section-3.02-Input-Data>`
 
   - User-created input data
   - Using the input data server
-- Rebuilding the model
+- `Rebuilding the model <Section-3.03-Rebuilding-the-model>`
 Section 4.00 Running CESM
 -------------------------
 - Customizing runtime settings
