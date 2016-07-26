@@ -78,7 +78,7 @@ Section 1.00
 - `Testing a case <Section-4.04-Testing-a-case>`_
 
 `Section 5.00 Porting and Validating CESM on a new platform <Section-5.00-Porting-and-Validating-CESM-on-a-new-platform>`_
------------------------------------------------------------
+
 - `Porting Overview <Section-5.01-Porting-Overview>`_
 - `Step 1: Use create_newcase with a userdefined machine name <Section-5.02-Step-1:-Use-create_newcase-with-a-userdefined-machine-name>`_
 - `Step 2: Enabling out-of-the box capability for your machine <Section-5.03-Step-2:-Enabling-out-of-the-box-capability-for-your-machine>`_
