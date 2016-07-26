@@ -32,7 +32,6 @@ Section 1.00
 - CIME quick start
 
 .. _Section 2.00 Creating and Setting up a Case: https://github.com/erika72/cime/wiki/Section-2.00-Creating-and-Setting-Up-a-Case
---------------------------------------------------------------------------------------------
 - How to create a new case
 
   - New Component Set Naming Convention
