@@ -32,6 +32,19 @@ Section 3.00 Building CESM
 - Rebuilding the model
 Section 4.00 Running CESM
 -------------------------
+- Customizing runtime settings
+  - Controlling starting, stopping and restarting a run
+  - Customizing component-specific namelist settings
+  - Controlling output data
+- Load balancing a case
+  - Model timing data
+  - Using model timing data
+- How do I run a case?
+  - Setting the time limits
+  - Submitting the run
+  - Restarting a run
+  - Data flow during a model run
+- Testing a case
 Section 5.00 Porting and Validating CESM on a new platform
 ----------------------------------------------------------
 Section 6.00 Use Cases and FAQs
