@@ -77,12 +77,7 @@ Section 1.00
   - Data flow during a model run
 - `Testing a case <Section-4.04-Testing-a-case>`_
 
-`Section 5.00 Porting and Validating CESM on a new platform <Section-5.00-Porting-and-Validating-CESM-on-a-new-platform>`_
------------------------------------------------------------
-- `Porting Overview <Section-5.01-Porting-Overview>`_
-- `Step 1: Use create_newcase with a userdefined machine name <Section-5.02-Step-1:-Use-create_newcase-with-a-userdefined-machine-name>`_
-- `Step 2: Enabling out-of-the box capability for your machine <Section-5.03-Step-2:-Enabling-out-of-the-box-capability-for-your-machine>`_
-- `Step 3: Port Validation <Section-5.04-Step-3:-Port-Validation>`_
+
 `Section 6.00 Use Cases and FAQs <Section-6.00-Cases-and-FAQs>`_
 --------------------------------
 - `BASICS: A basic example <Section-6.01-BASICS:-A-basic-example>`_
