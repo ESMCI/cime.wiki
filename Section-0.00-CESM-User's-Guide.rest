@@ -11,11 +11,13 @@ Section 1.00
 Section 2.00 Creating and Setting up a Case
 -------------------------------------------
 - How to create a new case
+
   - New Component Set Naming Convention
   - New Overall Model Grid Naming Convention
   - Using create_newcase
 
 - How to set up a case and customize the PE layout
+
   - Calling cesm_setup
   - Changing the PE layout
 
@@ -27,19 +29,23 @@ Section 3.00 Building CESM
 --------------------------
 - How do I build my model?
 - Input data
+
   - User-created input data
   - Using the input data server
 - Rebuilding the model
 Section 4.00 Running CESM
 -------------------------
 - Customizing runtime settings
+
   - Controlling starting, stopping and restarting a run
   - Customizing component-specific namelist settings
   - Controlling output data
 - Load balancing a case
+
   - Model timing data
   - Using model timing data
 - How do I run a case?
+
   - Setting the time limits
   - Submitting the run
   - Restarting a run
