@@ -122,7 +122,7 @@ Section 1.00
 `Section 8.00 Troubleshooting <Section-8.00-Troubleshooting>`_
 -----------------------------
 - `Troubleshooting create_newcase <Section-8.01-Troubleshooting-create_newcase>`_
-- `Troubleshooting job submission problems <Section-8.02-Troubleshooting-job-submission-problems-Troubleshooting runtime problems>`_
+- `Troubleshooting job submission problems <Section-8.02-Troubleshooting-job-submission-problems>`_
 - `Additional Troubleshooting Information <Section-8.04-Additional-Troubleshooting-Information>`_
 
 `Glossary <Section-9.00-Glossary>`_
