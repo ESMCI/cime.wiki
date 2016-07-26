@@ -77,54 +77,54 @@ Section 1.00
   - Data flow during a model run
 - `Testing a case <Section-4.04-Testing-a-case>`_
 
-`Section 5.00 Porting and Validating CESM on a new platform <Section-5.00-Porting-and-Validating-CESM-on-a-new-platform`_
+`Section 5.00 Porting and Validating CESM on a new platform <Section-5.00-Porting-and-Validating-CESM-on-a-new-platform>`_
 -----------------------------------------------------------
-- `Porting Overview <Section-5.01-Porting-Overview`_
-- `Step 1: Use create_newcase with a userdefined machine name <Section-5.02-Step-1:-Use-create_newcase-with-a-userdefined-machine-name`_
-- `Step 2: Enabling out-of-the box capability for your machine <Section-5.03-Step-2:-Enabling-out-of-the-box-capability-for-your-machine`_
-- `Step 3: Port Validation <Section-5.04-Step-3:-Port-Validation`_
+- `Porting Overview <Section-5.01-Porting-Overview>`_
+- `Step 1: Use create_newcase with a userdefined machine name <Section-5.02-Step-1:-Use-create_newcase-with-a-userdefined-machine-name>`_
+- `Step 2: Enabling out-of-the box capability for your machine <Section-5.03-Step-2:-Enabling-out-of-the-box-capability-for-your-machine>`_
+- `Step 3: Port Validation <Section-5.04-Step-3:-Port-Validation>`_
 
-`Section 6.00 Use Cases and FAQs <Section-6.00-Cases-and-FAQs`_
+`Section 6.00 Use Cases and FAQs <Section-6.00-Cases-and-FAQs>`_
 --------------------------------
-- `BASICS: A basic example <Section-6.01-BASICS:-A-basic-example`_
-- `BASICS: How do I set up a branch or hybrid run? <Section-6.02-BASICS:-How-do-I-set-up-a-branch-or-hybrid-run%3F`_
-- `BASICS: What calendars are supported in CESM? <Section-6.03-BASICS:-What-calendars-are-supported-in-CESM%3F`_
-- `BASICS: How do I change processor counts and component layouts on processors? <Section-6.04-BASICS:-How-do-I-change-processor-counts-and-component-layouts-on-processors%3F`_
-- `BASICS: What are CESM xml variables and CESM environment variables? <Section-6.04-BASICS:-How-do-I-change-processor-counts-and-component-layouts-on-processors%3F`_
-- `BASICS: How do I modify the value of CESM xml variables? <Section-6.05-BASICS:-What-are-CESM-xml-variables-and-CESM-environment-variables%3F`_
-- `BASICS: Why aren't my $CASEROOT xml variable changes working? <Section-6.06-BASICS:-How-do-I-modify-the-value-of-CESM-xml-variables%3F`_
-- `BASICS: How do I run multiple cases all using a single executable? <Section-6.07-BASICS:-Why-aren't-my-$CASEROOT-xml-variable-changes-working%3F`_
-- `BASICS: How do I use the ESMF library and ESMF interfaces? <Section-6.08-BASICS:-How-do-I-run-multiple-cases-all-using-a-single-executable%3F`_
-- `BASICS: Why is there file locking and how does it work? <Section-6.09-BASICS:-How-do-I-use-the-ESMF-library-and-ESMF-interfaces%3F`_
-- `BASICS: What are the directories and files in my case directory? <Section-6.10-BASICS:-Why-is-there-file-locking-and-how-does-it-work%3F`_
-- `IO: What is pio? <Section-6.12-IO:-What-is-pio%3F`_
-- `IO: How do I use pnetcdf? <Section-6.13-IO:-How-do-I-use-pnetcdf%3F`_
-- `CAM: How do I customize CAM output fields? <Section-6.14-CAM:-How-do-I-customize-CAM-output-fields%3F`_
-- `CAM: How do I customize CAM forcings? <Section-6.15-CAM:-How-do-I-customize-CAM-forcings%3F`_
-- `CAM/CLM: How do I change history file output frequency and content for CAM and CLM during a run? <Section-6.16-CAM-CLM:-How-do-I-change-history-file-output-frequency-and-content-for-CAM-and-CLM-during-a-run%3F`_
-- `CAM: How do I use B compset history output to create SST/ICE data files to drive an F compset? <Section-6.17-CAM:-How-do-I-use-B-compset-history-output-to-create-SST-ICE-data-files-to-drive-an-F-compset%3F`_
-- `POP/CICE: How are CICE and POP decompositions set and how do I override them? <Section-6.18-POP-CICE:-How-are-CICE-and-POP-decompositions-set-and-how-do-I-override-them%3F`_
-- `POP: How do I initialize POP2 with a spun-up initial condition? <Section-6.19-POP:-How-do-I-initialize-POP2-with-a-spun-up-initial-condition%3F`_
-- `DRIVER: Is there more information about the coupler/driver implementation? <Section-6.20-DRIVER:-Is-there-more-information-about-the-coupler-driver-implementation%3F`_
-- `DRIVER: How do I pass in new fields between components? <Section-6.21-DRIVER:-How-do-I-pass-in-new-fields-between-components%3F`_
-- `EXPERTS: How do I add a new user-defined component set? <Section-6.22-EXPERTS:-How-do-I-add-a-new-user-defined-component-set%3F`_
-- `EXPERTS: How do I add a new user-defined grid? <Section-6.23-EXPERTS:-How-do-I-add-a-new-user-defined-grid%3F`_
-- `EXPERTS: How do I carry out data assimilation using CAM and DART? <Section-6.24-EXPERTS:-How-do-I-carry-out-data-assimilation-using-CAM-and-DART%3F`_
-- `EXPERTS: How do I add a new CESM model component? <Section-6.25-EXPERTS:-How-do-I-add-a-new-CESM-model-component%3F`_
+- `BASICS: A basic example <Section-6.01-BASICS:-A-basic-example>`_
+- `BASICS: How do I set up a branch or hybrid run? <Section-6.02-BASICS:-How-do-I-set-up-a-branch-or-hybrid-run%3F>`_
+- `BASICS: What calendars are supported in CESM? <Section-6.03-BASICS:-What-calendars-are-supported-in-CESM%3F>`_
+- `BASICS: How do I change processor counts and component layouts on processors? <Section-6.04-BASICS:-How-do-I-change-processor-counts-and-component-layouts-on-processors%3F>`_
+- `BASICS: What are CESM xml variables and CESM environment variables? <Section-6.04-BASICS:-How-do-I-change-processor-counts-and-component-layouts-on-processors%3F>`_
+- `BASICS: How do I modify the value of CESM xml variables? <Section-6.05-BASICS:-What-are-CESM-xml-variables-and-CESM-environment-variables%3F>`_
+- `BASICS: Why aren't my $CASEROOT xml variable changes working? <Section-6.06-BASICS:-How-do-I-modify-the-value-of-CESM-xml-variables%3F>`_
+- `BASICS: How do I run multiple cases all using a single executable? <Section-6.07-BASICS:-Why-aren't-my-$CASEROOT-xml-variable-changes-working%3F>`_
+- `BASICS: How do I use the ESMF library and ESMF interfaces? <Section-6.08-BASICS:-How-do-I-run-multiple-cases-all-using-a-single-executable%3F>`_
+- `BASICS: Why is there file locking and how does it work? <Section-6.09-BASICS:-How-do-I-use-the-ESMF-library-and-ESMF-interfaces%3F>`_
+- `BASICS: What are the directories and files in my case directory? <Section-6.10-BASICS:-Why-is-there-file-locking-and-how-does-it-work%3F>`_
+- `IO: What is pio? <Section-6.12-IO:-What-is-pio%3F>`_
+- `IO: How do I use pnetcdf? <Section-6.13-IO:-How-do-I-use-pnetcdf%3F>`_
+- `CAM: How do I customize CAM output fields? <Section-6.14-CAM:-How-do-I-customize-CAM-output-fields%3F>`_
+- `CAM: How do I customize CAM forcings? <Section-6.15-CAM:-How-do-I-customize-CAM-forcings%3F>`_
+- `CAM/CLM: How do I change history file output frequency and content for CAM and CLM during a run? <Section-6.16-CAM-CLM:-How-do-I-change-history-file-output-frequency-and-content-for-CAM-and-CLM-during-a-run%3F>`_
+- `CAM: How do I use B compset history output to create SST/ICE data files to drive an F compset? <Section-6.17-CAM:-How-do-I-use-B-compset-history-output-to-create-SST-ICE-data-files-to-drive-an-F-compset%3F>`_
+- `POP/CICE: How are CICE and POP decompositions set and how do I override them? <Section-6.18-POP-CICE:-How-are-CICE-and-POP-decompositions-set-and-how-do-I-override-them%3F>`_
+- `POP: How do I initialize POP2 with a spun-up initial condition? <Section-6.19-POP:-How-do-I-initialize-POP2-with-a-spun-up-initial-condition%3F>`_
+- `DRIVER: Is there more information about the coupler/driver implementation? <Section-6.20-DRIVER:-Is-there-more-information-about-the-coupler-driver-implementation%3F>`_
+- `DRIVER: How do I pass in new fields between components? <Section-6.21-DRIVER:-How-do-I-pass-in-new-fields-between-components%3F>`_
+- `EXPERTS: How do I add a new user-defined component set? <Section-6.22-EXPERTS:-How-do-I-add-a-new-user-defined-component-set%3F>`_
+- `EXPERTS: How do I add a new user-defined grid? <Section-6.23-EXPERTS:-How-do-I-add-a-new-user-defined-grid%3F>`_
+- `EXPERTS: How do I carry out data assimilation using CAM and DART? <Section-6.24-EXPERTS:-How-do-I-carry-out-data-assimilation-using-CAM-and-DART%3F>`_
+- `EXPERTS: How do I add a new CESM model component? <Section-6.25-EXPERTS:-How-do-I-add-a-new-CESM-model-component%3F>`_
 
-`Section 7.00 CESM Testing <Section-7.00-CESM-Testing`_
+`Section 7.00 CESM Testing <Section-7.00-CESM-Testing>`_
 --------------------------
-- `Testing overview <Section-7.01-Testing-Overview`_
-- `Using create_production_test <Section-7.02-Using-create_production_test`_
-- `Using query_tests <Section-7.03-Using-query_tests`_
-- `Using create_test <Section-7.04-Using-create_test`_
-- `Debugging Tests That Fail <Section-7.05-Debugging-Test-That-Fail`_
+- `Testing overview <Section-7.01-Testing-Overview>`_
+- `Using create_production_test <Section-7.02-Using-create_production_test>`_
+- `Using query_tests <Section-7.03-Using-query_tests>`_
+- `Using create_test <Section-7.04-Using-create_test>`_
+- `Debugging Tests That Fail <Section-7.05-Debugging-Test-That-Fail>`_
 
-`Section 8.00 Troubleshooting <Section-8.00-Troubleshooting`_
+`Section 8.00 Troubleshooting <Section-8.00-Troubleshooting>`_
 -----------------------------
-- `Troubleshooting create_newcase <Section-8.01-Troubleshooting-create_newcase`_
-- `Troubleshooting job submission problems <Section-8.02-Troubleshooting-job-submission-problems- `Troubleshooting runtime problems `_
-- `Additional Troubleshooting Information <Section-8.04-Additional-Troubleshooting-Information`_
+- `Troubleshooting create_newcase <Section-8.01-Troubleshooting-create_newcase>`_
+- `Troubleshooting job submission problems <Section-8.02-Troubleshooting-job-submission-problems- `Troubleshooting runtime problems>`_
+- `Additional Troubleshooting Information <Section-8.04-Additional-Troubleshooting-Information>`_
 
-`Glossary <Section-9.00-Glossary`_
+`Glossary <Section-9.00-Glossary>`_
 ---------
