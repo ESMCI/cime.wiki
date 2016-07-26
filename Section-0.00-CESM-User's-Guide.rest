@@ -31,7 +31,7 @@ Section 1.00
 - Diagnostics - overview of shared space (TBD)
 - CIME quick start
 
-`Section 2.00 Creating and Setting up a Case <https://github.com/erika72/cime/wiki/Section-2.00-Creating-and-Setting-Up-a-Case>`_
+`Section 2.00 Creating and Setting up a Case <Section-2.00-Creating-and-Setting-Up-a-Case>`_
 ---------------------------------------------
 
 - How to create a new case
