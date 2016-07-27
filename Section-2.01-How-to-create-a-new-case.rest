@@ -64,6 +64,7 @@ Component grids (such as the atmosphere grid or ocean grid above) are denoted by
 
 - "tx[D]v[n]" is a tripole grid where D is the approximate resolution in degrees and n is the grid version.
 
+.. _2.01-3:
 Using create_newcase
 --------------------
 
