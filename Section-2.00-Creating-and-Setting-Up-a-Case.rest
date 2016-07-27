@@ -1,6 +1,5 @@
 How to create a new case
 ------------------------
-.. _section2011:
 - New Component Set Naming Convention
 - New Overall Model Grid Naming Convention
 - Using create_newcase
