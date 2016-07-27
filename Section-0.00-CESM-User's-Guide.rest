@@ -13,6 +13,7 @@ Section 1.00
   - Overview (M​​ariana and Rob will write this)
   - Where is it lo​​cated? 
   - Stand-alone ​​capability and download if not using as part of CESM or ACME download.
+
 - CIME directory​​ structure and overview of contents
 - Style definition​​s
 - CIME version ​​naming
@@ -21,12 +22,15 @@ Section 1.00
 - CIME component sets - what it is and naming convention
 
   - CESM specific compsets (pointer to a table)
+
 - CIME grids - what it is and naming convention
 
   - CESM specific grids (pointer to a table)
+
 - CIME supported machines
 
   - CESM supported machines (pointer to a table)
+
 - Input data - overview of shared space
 - Diagnostics - overview of shared space (TBD)
 - CIME quick start
@@ -52,7 +56,6 @@ Section 1.00
 `Section 3.00 Building CESM <Section-3.00-Building-CESM>`_
 ---------------------------
 - `How do I build my model? <Section-3.01-How-do-I-build-my-model%3F>`_
-
 - `Input data <Section-3.02-Input-Data>`_
 
   - User-created input data
@@ -81,6 +84,7 @@ Section 1.00
   - Data flow during a model run
 
 - `Testing a case <Section-4.04-Testing-a-case>`_
+
 `Section 5.00 Porting and Validating CESM on a new platform <Section-5.00-Porting-and-Validating-CESM-on-a-new-platform>`_
 -----------------------------------------------------------
 - `Porting Overview <Section-5.01-Porting-Overview>`_
