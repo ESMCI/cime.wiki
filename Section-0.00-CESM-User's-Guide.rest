@@ -37,9 +37,9 @@ Section 1.00
 `Section 2.00 Creating and Setting up a Case <Section-2.00-Creating-and-Setting-Up-a-Case>`_
 --------------------------------------------
 
-- How to create a new case :ref:`section2011`
+- How to create a new case
 
-  - `New Component Set Naming Convention <section2011>`_
+  - New Component Set Naming Convention
   - New Overall Model Grid Naming Convention
   - Using create_newcase
 
