@@ -1,6 +1,8 @@
 .. image:: https://github.com/erika72/cime/blob/master/nav-cesm-ug.png?raw=true
    align: left
 
+begin_
+
 CESM User's Guide
 =================
 Detailed technical documentation on CIME CESM and its components.
@@ -132,6 +134,8 @@ Section 1.00
 - `Troubleshooting create_newcase <Section-8.01-Troubleshooting-create_newcase>`_
 - `Troubleshooting job submission problems <Section-8.02-Troubleshooting-job-submission-problems>`_
 - `Additional Troubleshooting Information <Section-8.04-Additional-Troubleshooting-Information>`_
+
+.. _begin:
 
 `Glossary <Section-9.00-Glossary>`_
 ---------
