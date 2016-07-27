@@ -37,7 +37,6 @@ Section 1.00
 
 `Section 2.00 Creating and Setting up a Case <Section-2.00-Creating-and-Setting-Up-a-Case>`_
 ---------------------------------------------
-.. begin_
 
 - How to create a new case <Section-2.01-How-to-create-a-new-case>
 
