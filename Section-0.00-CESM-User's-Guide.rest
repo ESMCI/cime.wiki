@@ -1,7 +1,7 @@
 .. image:: https://github.com/erika72/cime/blob/master/nav-cesm-ug.png?raw=true
    align: left
 
-begin
+top
 =====
 
 CESM User's Guide
@@ -136,7 +136,7 @@ Section 1.00
 - `Troubleshooting job submission problems <Section-8.02-Troubleshooting-job-submission-problems>`_
 - `Additional Troubleshooting Information <Section-8.04-Additional-Troubleshooting-Information>`_
 
-`begin`_
+`top`_
 
 `Glossary <Section-9.00-Glossary>`_
 ---------
