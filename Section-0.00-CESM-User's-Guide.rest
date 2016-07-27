@@ -39,7 +39,7 @@ Section 1.00
 
 - `How to create a new case <Section-2.01-How-to-create-a-new-case>`_
 
-  - `New Component Set Naming Convention <New-Component-Set-Naming-Convention#section2.01-1>`__
+  - `New Component Set Naming Convention <_section2.01-1>`
   - New Overall Model Grid Naming Convention
   - Using create_newcase
 
