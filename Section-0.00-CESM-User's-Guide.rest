@@ -69,21 +69,21 @@ Section 1.00
 --------------------------
 - `Customizing runtime settings <Section-4.01-Customizing-runtime-settings>`_
 
-  - `Controlling starting, stopping and restarting a run <>`_
-  - `Customizing component-specific namelist settings <>`_
-  - `Controlling output data <>`_
+  - `Controlling starting, stopping and restarting a run <https://github.com/erika72/cime/wiki/Section-4.01-Customizing-runtime-settings#controlling-starting-stopping-and-restarting-a-run>`_
+  - `Customizing component-specific namelist settings <https://github.com/erika72/cime/wiki/Section-4.01-Customizing-runtime-settings#customizing-component-specific-namelist-settings>`_
+  - `Controlling output data <https://github.com/erika72/cime/wiki/Section-4.01-Customizing-runtime-settings#controlling-output-data>`_
 
 - `Load balancing a case <Section-4.02-Load-balancing-a-case>`_
 
-  - `Model timing data <>`_
-  - `Using model timing data <>`_
+  - `Model timing data <Section-4.02-Load-balancing-a-case#model-timing-data>`_
+  - `Using model timing data <Section-4.02-Load-balancing-a-case#using-model-timing-data>`_
 
 - `How do I run a case? <Section-4.03-How-do-I-run-a-case>`_
 
-  - `Setting the time limits <>`_
-  - `Submitting the run <>`_
-  - `Restarting a run <>`_
-  - `Data flow during a model run <>`_
+  - `Setting the time limits <Section-4.03-How-do-I-run-a-case%3F#setting-the-time-limits>`_
+  - `Submitting the run <Section-4.03-How-do-I-run-a-case%3F#submitting-the-run>`_
+  - `Restarting a run <Section-4.03-How-do-I-run-a-case%3F#restarting-a-run>`_
+  - `Data flow during a model run <Section-4.03-How-do-I-run-a-case%3F#data-flow-during-a-model-run>`_
 
 - `Testing a case <Section-4.04-Testing-a-case>`_
 
