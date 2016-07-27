@@ -2,7 +2,6 @@ The first step in creating a CESM experiment is to use create_newcase.
 
 CESM supports out of the box component sets, model grids and hardware platforms. Component sets (usually referred to as compsets) define both the specific model components that will be used in a given CESM configuration, *and* any component-specific namelist or configuration settings that are specific to this configuration. In the CESM1.2 release series (starting with CESM1.2.0) component sets and resolutions have been significantly changed to permit addressing the growing model complexity. Both compsets and models grids are now associated with three names: a new longname, a new short name (that is backwards compatible with the older CESM1.1 release series long name) and a new alias name (that is backwards compatible with the older CESM1.1 release series short name).
 
-.. _2.01-1:
 New Component Set Naming Convention
 -----------------------------------
 
@@ -28,7 +27,6 @@ The new component set (compset) longname has the form
 ```
 As an example, the new longname, 20TR_CAM4_CLM40%CN_CICE_POP2_RTM_SGLC_SWAV, refers to running the prognostic components CAM, CLM, RTM, CICE, POP2 with stubs SGLC and SWAV components. The particular configuration will be a transient 1850 to 2000 run using cam5 physics, clm4.0 physics with clm4.0 cn, prognostic cice (default) and pop2 (default). The shortname and alias for this compset are now B_1850-2000_CAM5_CN and B20TRC5CN, which correspond to the CESM1.1 series longname and shortname, respectively. *Any one of the three compset names* (longname, shortname or alias) can be used as input to **create_newcase**. It is now also much easier to create your own custom compset (see How do I create my own compset?). All the out-of-the-box CESM1.2 release series compsets are listed in component sets. Upon clicking on any of the long names a pop up box will appear that provides more details of the component configuration.
 
-.. _2.01-2:
 New Overall Model Grid Naming Convention
 ----------------------------------------
 
@@ -64,7 +62,6 @@ Component grids (such as the atmosphere grid or ocean grid above) are denoted by
 
 - "tx[D]v[n]" is a tripole grid where D is the approximate resolution in degrees and n is the grid version.
 
-.. _2.01-3:
 Using create_newcase
 --------------------
 
