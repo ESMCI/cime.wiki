@@ -60,8 +60,8 @@ Section 1.00
 - `How do I build my model? <Section-3.01-How-do-I-build-my-model%3F>`_
 - `Input data <Section-3.02-Input-Data>`_
 
-  - User-created input data
-  - Using the input data server
+  - `User-created input data <>`_
+  - `Using the input data server <>`_
 
 - `Rebuilding the model <Section-3.03-Rebuilding-the-model>`_
 
@@ -69,21 +69,21 @@ Section 1.00
 --------------------------
 - `Customizing runtime settings <Section-4.01-Customizing-runtime-settings>`_
 
-  - Controlling starting, stopping and restarting a run
-  - Customizing component-specific namelist settings
-  - Controlling output data
+  - `Controlling starting, stopping and restarting a run <>`_
+  - `Customizing component-specific namelist settings <>`_
+  - `Controlling output data <>`_
 
 - `Load balancing a case <Section-4.02-Load-balancing-a-case>`_
 
-  - Model timing data
-  - Using model timing data
+  - `Model timing data <>`_
+  - `Using model timing data <>`_
 
 - `How do I run a case? <Section-4.03-How-do-I-run-a-case>`_
 
-  - Setting the time limits
-  - Submitting the run
-  - Restarting a run
-  - Data flow during a model run
+  - `Setting the time limits <>`_
+  - `Submitting the run <>`_
+  - `Restarting a run <>`_
+  - `Data flow during a model run <>`_
 
 - `Testing a case <Section-4.04-Testing-a-case>`_
 
