@@ -1,8 +1,8 @@
 .. image:: https://github.com/erika72/cime/blob/master/nav-cesm-ug.png?raw=true
    align: left
 
-top
-=====
+.. top
+======
 
 CESM User's Guide
 =================
