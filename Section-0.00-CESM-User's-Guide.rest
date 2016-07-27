@@ -38,14 +38,13 @@ Section 1.00
 - CIME quick start
 
 `Section 2.00 Creating and Setting up a Case <Section-2.00-Creating-and-Setting-Up-a-Case>`_
---------------------------------------------
+============================================
 
 - `How to create a new case <Section-2.01-How-to-create-a-new-case>`_
-
-  - New Component Set Naming Convention
-    -----------------------------------
-  - New Overall Model Grid Naming Convention
-  - Using create_newcase
+New Component Set Naming Convention
+-----------------------------------
+New Overall Model Grid Naming Convention
+Using create_newcase
 
 - `How to set up a case and customize the PE layout <Section-2.02-How-to-set-up-a-case-and-customize-the-PE-layout>`_
 
