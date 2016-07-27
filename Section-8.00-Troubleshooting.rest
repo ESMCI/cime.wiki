@@ -1,8 +1,6 @@
-Troubleshooting create_newcase
-------------------------------
-Troubleshooting job submission problems
+`Troubleshooting create_newcase <Section-8.01-Troubleshooting-create_newcase>`_
+-------------------------------
+`Troubleshooting job submission problems <Section-8.02-Troubleshooting-job-submission-problems>`_
+----------------------------------------
+`Additional Troubleshooting Information <Section-8.04-Additional-Troubleshooting-Information>`_
 ---------------------------------------
-Troubleshooting runtime problems
---------------------------------
-Additional Troubleshooting Information
---------------------------------------
