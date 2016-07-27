@@ -94,7 +94,7 @@ Section 1.00
 
 `Section 6.00 Use Cases and FAQs <Section-6.00-Cases-and-FAQs>`_
 --------------------------------
-- `BASICS: A basic example <Section-6.01-BASICS:-A-basic-example>`_
+- `BASICS: A basic example <https://github.com/erika72/cime/wiki/Section-6.01-BASICS:-A-basic-example>`_
 - `BASICS: How do I set up a branch or hybrid run? <Section-6.02-BASICS:-How-do-I-set-up-a-branch-or-hybrid-run%3F>`_
 - `BASICS: What calendars are supported in CESM? <Section-6.03-BASICS:-What-calendars-are-supported-in-CESM%3F>`_
 - `BASICS: How do I change processor counts and component layouts on processors? <Section-6.04-BASICS:-How-do-I-change-processor-counts-and-component-layouts-on-processors%3F>`_
