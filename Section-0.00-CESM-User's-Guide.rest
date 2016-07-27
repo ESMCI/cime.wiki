@@ -4,7 +4,15 @@
 CESM User's Guide
 =================
 
+.. _positivity:
+
 Detailed technical documentation on CIME CESM and its components.
+
+:ref:`positivity`.
+
+or try this
+
+:ref:`wackjob<positivity>`
 
 Section 1.00
 ------------
