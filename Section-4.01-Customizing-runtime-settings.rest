@@ -10,7 +10,6 @@ Controlling starting, stopping and restarting a run
 The case initialization type is set in ``env_run.xml``. A CESM run can be initialized in one of three ways; startup, branch, or hybrid.
 
 startup
-
   In a startup run (the default), all components are initialized using baseline states. These baseline states are set independently by each component and can include the use of restart files, initial files, external observed data files, or internal initialization (i.e., a "cold start"). In a startup run, the coupler sends the start date to the components at initialization. In addition, the coupler does not need an input data file. In a startup initialization, the ocean model does not start until the second ocean coupling (normally the second day).
 
 branch
