@@ -14,7 +14,7 @@ xmlchange -id <entry id> -val <name> -file <filename>
 
   The intended value of the variable associated with the -id argument. (required)
 
-    **Note**: If you want a single quotation mark ("'", also called an apostrophe) to appear in the string provided by the -val option, you must specify it as "&apos;".
+  **Note**: If you want a single quotation mark ("'", also called an apostrophe) to appear in the string provided by the -val option, you must specify it as "&apos;".
 
 -file
 
