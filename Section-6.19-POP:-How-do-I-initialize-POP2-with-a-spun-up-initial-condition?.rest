@@ -24,9 +24,12 @@ When a startup_spunup case is necessary, use this procedure:
    > cp ${CASE_SP}.pop.r.${date}.hdr $RUNDIR
 ```
 4. Redefine the ocean-model initial-condition dataset by editing user_nl_pop2 and add the following lines at the end of the file (enter the resolved string for ${CASE_SP}).
+
 ```
    set init_ts_suboption = 'spunup'
    init_ts_file = '${CASE_SP}.pop.r.$date
 ```
+
 Note that the model will automatically look for the ${CASE_SP}.pop.r.${date}.hdr file in $RUNDIR.
+
 5. Build and run as usual.
