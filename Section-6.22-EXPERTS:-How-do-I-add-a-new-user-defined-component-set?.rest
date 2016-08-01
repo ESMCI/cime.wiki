@@ -14,7 +14,7 @@ In CESM1.2, the component set definition file, ``$CCSMROOT/scripts/ccsm_utils/Ca
   WAV  = [SWAV, XWAV]
   BGC  = optional BGC scenario
 ```
-The optional %phys attributes specify submodes of the given system ALL the possible %phys choices for each component are listed with the -list command for create_newcase and also summarized below.::
+The optional %phys attributes specify submodes of the given system ALL the possible %phys choices for each component are listed with the -list command for create_newcase and also summarized below.
 ```
   =========================================
   Time period (first four characters)
