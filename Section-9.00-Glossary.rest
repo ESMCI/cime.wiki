@@ -1,11 +1,11 @@
 Branch
-  One of the three ways to initialize CESM runs. CESM runs can be started as startup, hybrid or branch. Branch runs use the BRANCH $RUN_TYPE and the restart files from a previous run. See **setting up a branch run**.
+  One of the three ways to initialize CESM runs. CESM runs can be started as startup, hybrid or branch. Branch runs use the BRANCH $RUN_TYPE and the restart files from a previous run. See `setting up a branch run <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
 
 case
   The name of your job. This can be any string.
 
 $CASE
-  The case name. But when running **create_newcase**, it doubles as the case directory path name where build and run scripts are placed. $CASE is defined when you execute the **create_newcase** command;, and set ``in env_case.xml``. Please see create a new case.
+  The case name. But when running **create_newcase**, it doubles as the case directory path name where build and run scripts are placed. $CASE is defined when you execute the **create_newcase** command;, and set ``in env_case.xml``. Please see `create a new case <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
 
 $CASEROOT
   $CASEROOT - the full pathname of the root directory for case scripts (e.g. /user/$CASE). You define $CASEROOT when you execute the **create_newcase**, and is set in ``env_case.xml``. $CASEROOT must be unique.
@@ -14,7 +14,7 @@ component
   component - Each model can be run with one of several components. Examples of components include CAM, CICE, CLM, and POP. Component names will always be in all caps.
 
 component set (compset)
-  Preset configuration settings for a model run. These are defined in component sets.
+  Preset configuration settings for a model run. These are defined in `component sets <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
 
 $CCSMROOT
   The full pathname of the root directory of the CESM source code. $CCSMROOT is defined when you execute the **create_newcase** command.
@@ -23,10 +23,10 @@ $EXEROOT
   The case executable directory root. $EXEROOT is defined when you execute the **configure** command, and is set in ``env_build.xml``.
 
 hybrid run
-  A type of run. Hybrid runs use the HYBRID $RUN_TYPE and are initialized as an initial run, but use restart datasets from a previous CESM case. Please see **setting up a hybrid run**.
+  A type of run. Hybrid runs use the HYBRID $RUN_TYPE and are initialized as an initial run, but use restart datasets from a previous CESM case. Please see `setting up a hybrid run <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
 
 $MACH
-  The supported machine name, and is defined in ``env_case.xml`` when you run the configure command. Please see hardware platforms for the list of supported machines.
+  The supported machine name, and is defined in ``env_case.xml`` when you run the configure command. Please see `hardware platforms <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_ for the list of supported machines.
 
 model
   CESM is comprised of five models (atm, ice, glc, lnd, ocn) and the coupler, cpl. The word model is loosely used to mean any one of the models or the coupler.
