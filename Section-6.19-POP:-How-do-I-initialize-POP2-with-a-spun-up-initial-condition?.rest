@@ -6,8 +6,8 @@ Because of the complex interactions between the ocean-model parameterizations us
 
 When a startup_spunup case is necessary, use this procedure:
 
-1. Currently, the default RUN_TYPE XML variable is set to "hybrid". User's will need to change the RUN_TYPE to "startup" after running create_newcase using the xmlchange command as follows::
-
+1. Currently, the default RUN_TYPE XML variable is set to "hybrid". User's will need to change the RUN_TYPE to "startup" after running create_newcase using the xmlchange command as follows:
+```
    > create_newcase -case ~/cesm/EXAMPLE_CASEocn \
                     -mach yellowstone \
                     -compset B20TR \ 
@@ -15,19 +15,20 @@ When a startup_spunup case is necessary, use this procedure:
    > cd ~/cesm/EXAMPLE_CASEocn
    > xmlchange -file env_run.xml -id RUN_TYPE -val startup
    > ./cesm_setup
+```
 
 2. The ocean restart filename is of the form ${CASE_SP}.pop.r.$date, where $date is the model date of your spun-up dataset. If the ocean restart files were written in binary format, a companion ascii-formatted restart "header" file will also exist. The companion header file will have the same name as the restart file, except that it will have the suffix ".hdr" appended at the end of the filename. You must copy both the binary restart file and the header file to your data directory.
 
-3. The spun-up ocean restart and restart header files must be available to your new case. Copy them directly into $RUNDIR. It is critically important to copy both the binary restart file and its companion header file to the $RUNDIR.::
-
+3. The spun-up ocean restart and restart header files must be available to your new case. Copy them directly into $RUNDIR. It is critically important to copy both the binary restart file and its companion header file to the $RUNDIR.
+```
    > cp ${CASE_SP}.pop.r.$date       $RUNDIR 
    > cp ${CASE_SP}.pop.r.${date}.hdr $RUNDIR
-
-4. Redefine the ocean-model initial-condition dataset by editing user_nl_pop2 and add the following lines at the end of the file (enter the resolved string for ${CASE_SP}).::
-
+```
+4. Redefine the ocean-model initial-condition dataset by editing user_nl_pop2 and add the following lines at the end of the file (enter the resolved string for ${CASE_SP}).
+```
    set init_ts_suboption = 'spunup'
    init_ts_file = '${CASE_SP}.pop.r.$date
-
-Note that the model will automatically look for the ${CASE_SP}.pop.r.${date}.hdr file in $RUNDIR.
+```
+   Note that the model will automatically look for the ${CASE_SP}.pop.r.${date}.hdr file in $RUNDIR.
 
 5. Build and run as usual.
