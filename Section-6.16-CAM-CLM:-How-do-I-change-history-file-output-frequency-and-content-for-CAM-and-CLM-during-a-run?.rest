@@ -6,24 +6,24 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
 
 1. The first step is to create case b40.20th.1deg and run the case for years 1850 through 1949 with your initial settings for output.
 
-2. Next move your entire case directory, $CASEDIR, somewhere else, because you need to rebuild and rerun the case using the same name.::
-
+2. Next move your entire case directory, $CASEDIR, somewhere else, because you need to rebuild and rerun the case using the same name.
+```
    > cd $CASEDIR 
    > mv b40.20th.1deg b40.20th.1deg.1850-1949
-
-3. Now move your run directory, $RUNDIR, somewhere else as well.::
-
+```
+3. Now move your run directory, $RUNDIR, somewhere else as well.
+```
    > cd $RUNDIR 
    > mv b40.20th.1deg b40.20th.1deg.1850-1949
-
-4. Next create a new case in your case directory with the same name, b40.20th.1deg.::
-
+```
+4. Next create a new case in your case directory with the same name, b40.20th.1deg.
+```
    > cd $CASEDIR/scripts
    > create_newcase -mach yellowstone -compset B_1850-2000_CN -res f09_g16 -case b40.20th.1deg 
    cd $RUNDIR
-
-5. Next invoke the following commands::
-
+```
+5. Next invoke the following commands
+```
    > cd $CASEROOT
    > xmlchange RUN_TYPE='branch'
    > xmlchange RUN_REFCASE='b40.20th.1deg'
@@ -31,18 +31,18 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
    > xmlchange CAM_NML_USE_CASE='1850-2005_cam4'
    > xmlchange BRNCH_RETAIN_CASENAME='TRUE'
    > xmlchange GET_REFCASE='FALSE'
-
+```
 6. Next set up the case and edit the coupler and CAM and CLM namelists.
 
-   a. Set up the case.::
-
+   a. Set up the case.
+```
       > ./cesm_setup
-  
+```  
 
    b. Edit user_nl_cpl. Add the following to the end of the file. brnch_retain_casename = .true.
 
-   c. Edit user_nl_cam. Check that bndtvghg = '$DIN_LOC_ROOT' and add the following to the end of the file::
-
+   c. Edit user_nl_cam. Check that bndtvghg = '$DIN_LOC_ROOT' and add the following to the end of the file
+```
       doisccp = .true.        
       isccpdata = '/fis/cgd/cseg/csm/inputdata/atm/cam/rad/isccp.tautab_invtau.nc'        
       mfilt   = 1,365,30,120,240        
@@ -58,18 +58,18 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
                 'LHFLX','PRECC','PRECL','PRECSC','PRECSL','SHFLX',        
                 'PS:I','QREFHT:I','TREFHT:I','TS:I'        
                  /
-   
-   d. Edit user_nl_clm. This adds four auxilary history files in addition to the standard monthly files. The first two are daily, and the last two are six and three hourly.::
-
+```   
+   d. Edit user_nl_clm. This adds four auxilary history files in addition to the standard monthly files. The first two are daily, and the last two are six and three hourly.
+```
       hist_mfilt   = 1,365,30,120,240        
       hist_nhtfrq  = 0,-24,-24,-6,-3        
       hist_fincl2  = 'TSOI', 'TG',   'TV',   'FIRE',   'FSR', 'FSH', 'EFLX_LH_TOT', 'WT'
       hist_fincl3  = 'FSA'
       hist_fincl4  = 'TSOI', 'TG',   'TV',   'FIRE',   'FSR', 'FSH', 'EFLX_LH_TOT', 'WT'
       hist_fincl5  = 'TSOI', 'TG',   'TV',   'FIRE',   'FSR', 'FSH', 'EFLX_LH_TOT', 'WT'
-    
-
-7. Now build and run the case.::
-
+```    
+7. Now build and run the case.
+```
    > b40.20th.1deg.build
    > bsub < b40.20th.1deg.run
+```
