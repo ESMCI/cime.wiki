@@ -29,5 +29,4 @@ When a startup_spunup case is necessary, use this procedure:
    init_ts_file = '${CASE_SP}.pop.r.$date
 ```
 Note that the model will automatically look for the ${CASE_SP}.pop.r.${date}.hdr file in $RUNDIR.
-
 5. Build and run as usual.
