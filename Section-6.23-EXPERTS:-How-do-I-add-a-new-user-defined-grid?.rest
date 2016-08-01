@@ -22,18 +22,18 @@ CESM provides completely *new support* for you to add your own specific componen
 
    The ``README`` file in the ``gen_mapping_files/`` directory contains details on how to run ``**gen_cesm_maps.sh**``. The basic usage is
 ```
-$ cd $CCSMROOT/mapping/gen_mapping_files
-$ ./gen_cesm_maps.sh \
-    --fileocn  <input SCRIP ocn_grid full pathname>  \
-    --fileatm  <input SCRIP atm grid full pathname>  \
-    --filelnd  <input SCRIP lnd grid full pathname>  \
-    --filertm  <input SCRIP rtm grid full pathname>  \
-    --nameocn  <ocnname in output mapping file> \ 
-    --nameatm  <atmname in output mapping file> \ 
-    --namelnd  <lndname in output mapping file> \ 
-    --namertm  <rtmname in output mapping file> 
+   $ cd $CCSMROOT/mapping/gen_mapping_files
+   $ ./gen_cesm_maps.sh \
+       --fileocn  <input SCRIP ocn_grid full pathname>  \
+       --fileatm  <input SCRIP atm grid full pathname>  \
+       --filelnd  <input SCRIP lnd grid full pathname>  \
+       --filertm  <input SCRIP rtm grid full pathname>  \
+       --nameocn  <ocnname in output mapping file> \ 
+       --nameatm  <atmname in output mapping file> \ 
+       --namelnd  <lndname in output mapping file> \ 
+       --namertm  <rtmname in output mapping file> 
 ```
-This command will generate the following mapping files::
+This command will generate the following mapping files
 ```
 map_atmname_TO_ocnname_aave.yymmdd.nc
 map_atmname_TO_ocnname_blin.yymmdd.nc
