@@ -34,7 +34,7 @@ Some things to note about CESM tests:
 
 - The costs of tests vary widely. Some are short and some are long.
 
-- If a test fails, see the Section called *Debugging Tests That Fail* for debugging assistance.
+- If a test fails, see the `Section called Debugging Tests That Fail <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_ for debugging assistance.
 
 - There are -compare, -generate, and -baselineroot options for the create_test tool that support regression testing. These tools allow one to accomplish several goals:
 
