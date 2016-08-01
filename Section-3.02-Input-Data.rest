@@ -8,7 +8,7 @@ Input data is handled by the build process as follows:
 
 - If any of the required input data sets are not found, the build script will abort and the files that are missing will be listed. At this point, you must obtain the required data from the input data server using check_input_data with the -export option.
 
-The ``env_run.xml`` variables ``DIN_LOC_ROOT`` and ``DIN_LOC_ROOT_CLMFORC`` determine where you should expect input data to reside on local disk. See the input data variables.
+The ``env_run.xml`` variables ``DIN_LOC_ROOT`` and ``DIN_LOC_ROOT_CLMFORC`` determine where you should expect input data to reside on local disk. See the `input data variables <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
 
 User-created input data
 -----------------------
@@ -38,4 +38,4 @@ If input data sets are missing, you must obtain the datasets from the input data
 > cd $CASEROOT
 > check_input_data -inputdata $DIN_LOC_ROOT -export
 ``
-Required data files not on local disk will be downloaded through interaction with the Subversion input data server. These will be placed in the appropriate subdirectory of ``$DIN_LOC_ROOT``. For what to expect when interacting with a Subversion repository, see downloading input data.
+Required data files not on local disk will be downloaded through interaction with the Subversion input data server. These will be placed in the appropriate subdirectory of ``$DIN_LOC_ROOT``. For what to expect when interacting with a Subversion repository, see `downloading input data <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
