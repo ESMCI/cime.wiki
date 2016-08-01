@@ -115,7 +115,7 @@ The attribute vectors store only the "local" data and you basically just need to
 
 5. You must provide/use "expected" scalar information as needed. Each component varies a bit wrt what's provided and used.
    
-  - Provide present/prognostic flags at initialization. The logical flag present means the component provides data. The logical flag prognostic means the component uses data. Stub models set both to false. Data models generally set present to true and prognostic to false, except in cases where a data model needs some coupling data for some internal computations (e.g. DOCN-SOM). Active models generally set both flags to true.
+   - Provide present/prognostic flags at initialization. The logical flag present means the component provides data. The logical flag prognostic means the component uses data. Stub models set both to false. Data models generally set present to true and prognostic to false, except in cases where a data model needs some coupling data for some internal computations (e.g. DOCN-SOM). Active models generally set both flags to true.
 
 ```
      call seq_infodata_PutData(infodata, atm_present=.true.)
