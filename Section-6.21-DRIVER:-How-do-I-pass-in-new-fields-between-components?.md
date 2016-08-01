@@ -1,5 +1,5 @@
 In CESM, coupler code has been improved in order to remove the need to change any coupler code when adding the exchange of new fields between model components. To accomplish this, a new standardized naming convention has been introduced for field names that are exchanged between model components. This is summarized below.
-
+```
 ====================================================================
    New standardized naming convention
 ====================================================================
@@ -120,3 +120,4 @@ In CESM, coupler code has been improved in order to remove the need to change an
  namelist cpl_flds_inparm and are currently triggered by the xml 
  variables CCSM_VOC, CCSM_BGC and GLC_NEC.  
 ====================================================================
+```
