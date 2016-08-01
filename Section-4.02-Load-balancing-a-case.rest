@@ -3,12 +3,12 @@ Load balancing refers to the optimization of the processor layout for a given mo
 
 CESM has significant flexibility with respect to the layout of components across different hardware processors. In general, there are seven unique models (atm, lnd, rof, ocn, ice, glc, cpl) that are managed independently in CESM, each with a unique MPI communicator. In addition, the driver runs on the union of all processors and controls the sequencing and hardware partitioning.
 
-Please see the section on setting the case PE layout for a detailed discussion of how to set processor layouts and the example on changing the PE layout .
+Please see the section on `setting the case PE layout <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_ for a detailed discussion of how to set processor layouts and the example on `changing the PE layout <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
 
 Model timing data
 -----------------
 
-In order to perform a load balancing exercise, you must first be aware of the different types of timing information produced by every CESM run. How this information is used is described in detail in using model timing data.
+In order to perform a load balancing exercise, you must first be aware of the different types of timing information produced by every CESM run. How this information is used is described in detail in `using model timing data <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
 
 A summary timing output file is produced after every CESM run. This file is placed in ``$CASEROOT/timing/ccsm_timing.$CASE.$date``, where $date is a datestamp set by CESM at runtime, and contains a summary of various information. The following provides a description of the most important parts of a timing file.
 
