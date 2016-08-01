@@ -5,7 +5,6 @@ Rebuilding the case and restarting it where you left off, are necessary because 
 The following example shows case B40.20th.1deg which runs from 1850 to 2005, and will generate high frequency output for years 1950 through 2005. CAM will output data every six hours instead of once a day. Also starting at year 1950 additional fields will be output by the model.
 
 1. The first step is to create case b40.20th.1deg and run the case for years 1850 through 1949 with your initial settings for output.
-
 2. Next move your entire case directory, $CASEDIR, somewhere else, because you need to rebuild and rerun the case using the same name.
 ```
    > cd $CASEDIR 
@@ -40,7 +39,6 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
 ```  
 
    b. Edit user_nl_cpl. Add the following to the end of the file. brnch_retain_casename = .true.
-
    c. Edit user_nl_cam. Check that bndtvghg = '$DIN_LOC_ROOT' and add the following to the end of the file
 ```
       doisccp = .true.        
@@ -59,7 +57,9 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
                 'PS:I','QREFHT:I','TREFHT:I','TS:I'        
                  /
 ```   
+
    d. Edit user_nl_clm. This adds four auxilary history files in addition to the standard monthly files. The first two are daily, and the last two are six and three hourly.
+
 ```
       hist_mfilt   = 1,365,30,120,240        
       hist_nhtfrq  = 0,-24,-24,-6,-3        
@@ -68,6 +68,7 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
       hist_fincl4  = 'TSOI', 'TG',   'TV',   'FIRE',   'FSR', 'FSH', 'EFLX_LH_TOT', 'WT'
       hist_fincl5  = 'TSOI', 'TG',   'TV',   'FIRE',   'FSR', 'FSH', 'EFLX_LH_TOT', 'WT'
 ```    
+
 7. Now build and run the case.
 ```
    > b40.20th.1deg.build
