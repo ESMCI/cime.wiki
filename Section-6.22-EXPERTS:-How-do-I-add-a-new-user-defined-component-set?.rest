@@ -1,7 +1,7 @@
-Numerous component sets (i.e. compsets) are provided "out-of-the-box" with CESM release. You can also call create_newcase giving it the -user_compset argument to point to your own customized component set name.
+Numerous `component sets (i.e. compsets) <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_ are provided "out-of-the-box" with CESM release. You can also call **create_newcase** giving it the -user_compset argument to point to your own customized component set name.
 
-In CESM1.2, the component set definition file, $CCSMROOT/scripts/ccsm_utils/Case.template/config_compsets.xml has been redefined to be hierarchical. The following documents the rules involved for generating a compset from the hierarchy. The compononent set longname is given by the following notation::
-
+In CESM1.2, the component set definition file, ``$CCSMROOT/scripts/ccsm_utils/Case.template/config_compsets.xml`` has been redefined to be hierarchical. The following documents the rules involved for generating a compset from the hierarchy. The compononent set longname is given by the following notation:
+```
   TIME_ATM[%phys]_LND[%phys]_ICE[%phys]_OCN[%phys]_ROF[%phys]_GLC[%phys]_WAV[%phys][_BGC%phys]
 
   TIME = Time period (e.g. 2000, 20TR, RCP8...)
@@ -13,9 +13,9 @@ In CESM1.2, the component set definition file, $CCSMROOT/scripts/ccsm_utils/Case
   GLC  = [CISM1, SGLC, XGLC]
   WAV  = [SWAV, XWAV]
   BGC  = optional BGC scenario
-
+```
 The optional %phys attributes specify submodes of the given system ALL the possible %phys choices for each component are listed with the -list command for create_newcase and also summarized below.::
-
+```
   =========================================
   Time period (first four characters)
   =========================================
@@ -140,12 +140,12 @@ The optional %phys attributes specify submodes of the given system ALL the possi
   DOCN%DOM  => docn data mode
   DOCN%US20 => docn us20 mode
   DOCN%COPY => docn copy mode 
-
+```
 There are two ways to create a customized user-defined component set. If the component set you want is not listed in the supported component sets, and you have no new optional %phys definitions for any of the components, then using the above definitions you can create your own component set on the fly by using your own longname definition to create_newcase. As an example, the following will create a compset that is not currently supported out-of-the-box in CESM1.2.::
-
+```
 > ./create_newcase -case mycompset \ 
   -user_compset 1850_CAM5_CLM45%CN_CICE_POP2_RTM_SGLC_SWAV \ 
   -res ne30_g16 \ 
   -mach yellowstone 
-
-If you want to create a component set that has new physics definitions, then the process is a bit more complicated. You will need to first edit $CCSMROOT/scripts/ccsm_utils/Case.template/config_compset.xml and fill in the appropriate sections specified by the string "USER_DEFINED section" as necessary. At that point, you can then call ./create_newcase as above with the -user_compset argument that is now customized to our requirements.
+```
+If you want to create a component set that has new physics definitions, then the process is a bit more complicated. You will need to first edit ``$CCSMROOT/scripts/ccsm_utils/Case.template/config_compset.xml`` and fill in the appropriate sections specified by the string "USER_DEFINED section" as necessary. At that point, you can then call ./create_newcase as above with the -user_compset argument that is now customized to our requirements.
