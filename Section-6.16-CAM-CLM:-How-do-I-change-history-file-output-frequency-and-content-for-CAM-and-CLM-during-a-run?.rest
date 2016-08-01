@@ -3,7 +3,6 @@ If you want to change the frequency of output for CAM or CLM (i.e. generate outp
 Rebuilding the case and restarting it where you left off, are necessary because CAM and CLM only read namelist variables once, at the beginning of a run. This is not the case for POP and CICE, they read the namelist input on every restart, and therefore for POP and CICE, you can change output fields and frequency by modifying the appropriate namelist variables and then doing a restart.
 
 The following example shows case B40.20th.1deg which runs from 1850 to 2005, and will generate high frequency output for years 1950 through 2005. CAM will output data every six hours instead of once a day. Also starting at year 1950 additional fields will be output by the model.
-
 1. The first step is to create case b40.20th.1deg and run the case for years 1850 through 1949 with your initial settings for output.
 2. Next move your entire case directory, $CASEDIR, somewhere else, because you need to rebuild and rerun the case using the same name.
 ```
@@ -31,8 +30,8 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
    > xmlchange BRNCH_RETAIN_CASENAME='TRUE'
    > xmlchange GET_REFCASE='FALSE'
 ```
-6. Next set up the case and edit the coupler and CAM and CLM namelists.
 
+6. Next set up the case and edit the coupler and CAM and CLM namelists.
    a. Set up the case.
 ```
       > ./cesm_setup
@@ -40,6 +39,7 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
 
    b. Edit user_nl_cpl. Add the following to the end of the file. brnch_retain_casename = .true.
    c. Edit user_nl_cam. Check that bndtvghg = '$DIN_LOC_ROOT' and add the following to the end of the file
+
 ```
       doisccp = .true.        
       isccpdata = '/fis/cgd/cseg/csm/inputdata/atm/cam/rad/isccp.tautab_invtau.nc'        
@@ -70,6 +70,7 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
 ```    
 
 7. Now build and run the case.
+
 ```
    > b40.20th.1deg.build
    > bsub < b40.20th.1deg.run
