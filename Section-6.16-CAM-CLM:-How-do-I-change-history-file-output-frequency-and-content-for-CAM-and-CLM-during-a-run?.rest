@@ -3,24 +3,33 @@ If you want to change the frequency of output for CAM or CLM (i.e. generate outp
 Rebuilding the case and restarting it where you left off, are necessary because CAM and CLM only read namelist variables once, at the beginning of a run. This is not the case for POP and CICE, they read the namelist input on every restart, and therefore for POP and CICE, you can change output fields and frequency by modifying the appropriate namelist variables and then doing a restart.
 
 The following example shows case B40.20th.1deg which runs from 1850 to 2005, and will generate high frequency output for years 1950 through 2005. CAM will output data every six hours instead of once a day. Also starting at year 1950 additional fields will be output by the model.
+
 1. The first step is to create case b40.20th.1deg and run the case for years 1850 through 1949 with your initial settings for output.
+
 2. Next move your entire case directory, $CASEDIR, somewhere else, because you need to rebuild and rerun the case using the same name.
+
 ```
    > cd $CASEDIR 
    > mv b40.20th.1deg b40.20th.1deg.1850-1949
 ```
+
 3. Now move your run directory, $RUNDIR, somewhere else as well.
+
 ```
    > cd $RUNDIR 
    > mv b40.20th.1deg b40.20th.1deg.1850-1949
 ```
+
 4. Next create a new case in your case directory with the same name, b40.20th.1deg.
+
 ```
    > cd $CASEDIR/scripts
    > create_newcase -mach yellowstone -compset B_1850-2000_CN -res f09_g16 -case b40.20th.1deg 
    cd $RUNDIR
 ```
+
 5. Next invoke the following commands
+
 ```
    > cd $CASEROOT
    > xmlchange RUN_TYPE='branch'
@@ -33,11 +42,13 @@ The following example shows case B40.20th.1deg which runs from 1850 to 2005, and
 
 6. Next set up the case and edit the coupler and CAM and CLM namelists.
    a. Set up the case.
+
 ```
       > ./cesm_setup
 ```  
 
    b. Edit user_nl_cpl. Add the following to the end of the file. brnch_retain_casename = .true.
+
    c. Edit user_nl_cam. Check that bndtvghg = '$DIN_LOC_ROOT' and add the following to the end of the file
 
 ```
