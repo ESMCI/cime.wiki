@@ -7,7 +7,7 @@ If either ``env_build.xml`` or ``Macros`` has been modified, and/or if code is a
 > ./$CASE.clean_build
 > ./$CASE.build
 ```
-If you have ONLY modified the PE layout in ``env_mach_pes.xml`` (see setting the PE layout) then it's possible that a clean is not required.
+If you have ONLY modified the PE layout in ``env_mach_pes.xml`` (see `setting the PE layout <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_) then it's possible that a clean is not required.
 
 ```
 > cd $CASEROOT
