@@ -11,4 +11,4 @@ Check your test results. A successful test produces "PASS" as
 the first word in the file, $CASE_ERT/TestStatus
 ```
 
-If the test fails, see the `Section called *Debugging Tests That Fail*  <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_for test debugging guidance.
+If the test fails, see the `Section called Debugging Tests That Fail <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_for test debugging guidance.
