@@ -8,10 +8,10 @@ There are several benefits associated with using PIO. First, even with serial ne
 
 CESM uses the serial netcdf implementation of PIO and pnetcdf is turned off in PIO by default. Several components provide namelist inputs that allow use of pnetcdf in PIO. To use pnetcdf, a pnetcdf library (like netcdf) must be available on the local machine and PIO pnetcdf support must be turned on when PIO is built. This is done as follows
 
-#. Locate the local copy of pnetcdf. We recommend version 1.3.1 (1.2.0 or newer is required)
-#. Set PNETCDF_PATH in the Macros file to the directory of the pnetcdf install (ie. /contrib/pnetcdf1.3.1/).
-#. Run the clean_build script if the model has already been built.
-#. Run the build script to rebuilt pio and the full CESM system.
-#. Change component IO namelist settings to pnetcdf and set appropriate IO tasks and layout.
+1. Locate the local copy of pnetcdf. We recommend version 1.3.1 (1.2.0 or newer is required)
+2. Set PNETCDF_PATH in the Macros file to the directory of the pnetcdf install (ie. /contrib/pnetcdf1.3.1/).
+3. Run the clean_build script if the model has already been built.
+4. Run the build script to rebuilt pio and the full CESM system.
+5. Change component IO namelist settings to pnetcdf and set appropriate IO tasks and layout.
 
 There is an ongoing effort between CESM, pio developers, pnetcdf developers and hardware vendors to understand and improve the IO performance in the various library layers. To learn more about pio, see `the pio documentation <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
