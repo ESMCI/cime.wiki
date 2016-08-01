@@ -33,7 +33,7 @@ Once you have configured and built the model, submit $CASE.run to your machine's
 > $CASE.submit 
 ```
 
-You can see a complete example of how to run a case in the basic example.
+You can see a complete example of how to run a case in `the basic example <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
 
 When executed, the run script, ``$CASE.run``:
 
@@ -53,9 +53,9 @@ When executed, the run script, ``$CASE.run``:
 
 If the job runs to completion, you should have "SUCCESSFUL TERMINATION OF CPL7-CCSM" near the end of your STDOUT file. New data should be in the subdirectories under $DOUT_S_ROOT, or if you have long-term archiving turned on, it should be automatically moved to subdirectories under $DOUT_L_MSROOT.
 
-If the job failed, there are several places where you should look for information. Start with the STDOUT and STDERR file(s) in $CASEROOT. If you don't find an obvious error message there, the $RUNDIR/$model.log.$datestamp files will probably give you a hint. First check cpl.log.$datestamp, because it will often tell you when the model failed. Then check the rest of the component log files. Please see troubleshooting runtime errors for more information.
+If the job failed, there are several places where you should look for information. Start with the STDOUT and STDERR file(s) in $CASEROOT. If you don't find an obvious error message there, the $RUNDIR/$model.log.$datestamp files will probably give you a hint. First check cpl.log.$datestamp, because it will often tell you when the model failed. Then check the rest of the component log files. Please see `troubleshooting runtime errors <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_ for more information.
 
-REMINDER: Once you have a successful first run, you must set CONTINUE_RUN to TRUE in ``env_run.xml`` before resubmitting, otherwise the job will not progress. You may also need to modify the STOP_OPTION, STOP_N and/or STOP_DATE, REST_OPTION, REST_N and/or REST_DATE, and RESUBMIT variables in ``env_run.xml`` before resubmitting.
+REMINDER: Once you have a successful first run, you must set CONTINUE_RUN to TRUE in ``env_run.xml`` before resubmitting, otherwise the job will not progress. You may also need to modify the `STOP_OPTION, STOP_N and/or STOP_DATE <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_, `REST_OPTION, REST_N and/or REST_DATE <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_, and `RESUBMIT <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_ variables in ``env_run.xml`` before resubmitting.
 
 Restarting a run
 ----------------
@@ -77,7 +77,7 @@ Whenever a component writes a restart file, it also writes a restart pointer fil
 - rpointer.ocn.restart
 ```
 
-If short-term archiving is turned on, then the model archives the component restart datasets and pointer files into ``$DOUT_S_ROOT/rest/yyyy-mm-dd-sssss``, where yyyy-mm-dd-sssss is the model date at the time of the restart (see below for more details). If long-term archiving these restart then archived in ``$DOUT_L_MSROOT/rest``. ``DOUT_S_ROOT`` and ``DOUT_L_MSROOT`` are set in ``env_run.xml``, and can be changed at any time during the run.
+If short-term archiving is turned on, then the model archives the component restart datasets and pointer files into ``$DOUT_S_ROOT/rest/yyyy-mm-dd-sssss``, where yyyy-mm-dd-sssss is the model date at the time of the restart (see `below for more details <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_). If long-term archiving these restart then archived in ``$DOUT_L_MSROOT/rest``. ``DOUT_S_ROOT`` and ``DOUT_L_MSROOT`` are set in ``env_run.xml``, and can be changed at any time during the run.
 
 Backing up to a previous restart
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -126,12 +126,12 @@ hist/ contains component history output for the run.
 
 logs/ contains component log files created during the run. In addition to ``$LOGDIR``, log files are also copied to the short-term archiving directory and therefore are available for long-term archiving.
 
-rest/ contains a subset of directories that each contain a *consistent* set of restart files, initial files and rpointer files. Each sub-directory has a unique name corresponding to the model year, month, day and seconds into the day where the files were created (e.g. 1852-01-01-00000/). The contents of any restart directory can be used to create a branch run or a hybrid run or back up to a previous restart date.
+rest/ contains a subset of directories that each contain a *consistent* set of restart files, initial files and rpointer files. Each sub-directory has a unique name corresponding to the model year, month, day and seconds into the day where the files were created (e.g. 1852-01-01-00000/). The contents of any restart directory can be used to `create a branch run or a hybrid run <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_ or back up to a previous restart date.
 
 Long-term archiving
 ^^^^^^^^^^^^^^^^^^^
 
 For long production runs that generate many giga-bytes of data, you will normally want to move the output data from local disk to a long-term archival location. Long-term archiving can be activated by setting ``$DOUT_L_MS`` to TRUE in ``env_run.xml``. By default, the value of this variable is FALSE, and long-term archiving is disabled. If the value is set to TRUE, then the following additional variables are: ``$DOUT_L_MSROOT, $DOUT_S_ROOT DOUT_S`` (see 
-variables for output data management ).
+`variables for output data management <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_).
 
 As was mentioned above, if long-term archiving is enabled, files will be moved out of ``$DOUT_S_ROOT`` to ``$DOUT_L_ROOT`` by ``$CASE.l_archive``, which is run as a separate batch job after the successful completion of a model run.
