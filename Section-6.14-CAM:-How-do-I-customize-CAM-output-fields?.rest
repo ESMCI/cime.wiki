@@ -1,45 +1,37 @@
-In this example, we further modify our EXAMPLE_CASEp code to set various CAM output fields. The variables that we set are listed below. See CAM Namelist Variables for a complete list of CAM namelist variables.
+In this example, we further modify our EXAMPLE_CASEp code to set various CAM output fields. The variables that we set are listed below. See `CAM Namelist Variables <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_ for a complete list of CAM namelist variables.
 
 avgflag_pertape
-
-Sets the averaging flag for all variables on a particular history file series. Default is to use default averaging flags for each variable. Average (A), Instantaneous (I), Maximum (X), and Minimum (M).
+  Sets the averaging flag for all variables on a particular history file series. Default is to use default averaging flags for each variable. Average (A), Instantaneous (I), Maximum (X), and Minimum (M).
 
 nhtfrq
+  Array of write frequencies for each history files series.
 
-Array of write frequencies for each history files series.
+  When NHTFRQ(1) = 0, the file will be a monthly average. Only the first file series may be a monthly average.
 
-When NHTFRQ(1) = 0, the file will be a monthly average. Only the first file series may be a monthly average.
+  When NHTFRQ(i) > 0, frequency is input as number of timesteps.
 
-When NHTFRQ(i) > 0, frequency is input as number of timesteps.
-
-When NHTFRQ(i) < 0, frequency is input as number of hours.
+  When NHTFRQ(i) < 0, frequency is input as number of hours.
 
 mfilt
-
-Array of number of time samples to write to each history file series (a time sample is the history output from a given timestep).
+  Array of number of time samples to write to each history file series (a time sample is the history output from a given timestep).
 
 ndens
-
-Array specifying output format for each history file series. Valid values are 1 or 2. '1' implies output real values are 8-byte and '2' implies output real values are 4-byte. Default: 2,2,2,2,2,2
+  Array specifying output format for each history file series. Valid values are 1 or 2. '1' implies output real values are 8-byte and '2' implies output real values are 4-byte. Default: 2,2,2,2,2,2
 
 fincl1 = 'field1', 'field2', ...
-
-List of fields to add to the primary history file.
+  List of fields to add to the primary history file.
 
 fincl[2..6] = 'field1', 'field2', ...
-
-List of fields to add to the auxiliary history file.
+  List of fields to add to the auxiliary history file.
 
 fexcl1 = 'field1', 'field2', ...
-
-List of field names to exclude from the default primary history file (default fields on the Master Field List).
+  List of field names to exclude from the default primary history file (default fields on the Master Field List).
 
 fexcl[2..6] = 'field1', 'field2',...
+  List of the field names to exclude from the auxiliary history files.
 
-List of the field names to exclude from the auxiliary history files.
-
-Edit user_nl_cam and add the following lines at the end of the file::
-
+Edit ``user_nl_cam`` and add the following lines at the end of the file:
+```
   avgflag_pertape = 'A','I'
   nhtfrq = 0 ,-6
   mfilt  = 1 , 30
@@ -48,6 +40,7 @@ Edit user_nl_cam and add the following lines at the end of the file::
            'FLN200C','QFLX','PRECTMX:X','TREFMXAV:X','TREFMNAV:M',
            'TSMN:M','TSMX:X'
   fincl2 = 'T','Z3','U','V','PSL','PS','TS','PHIS'
+```
 
 *avgflag_pertape* specifies how the output data will be averaged. In the first output file, b40.2000p.cam2.h0.yyyy-mm.nc, data will be averaged monthly. In the second output file, b40.2000p.cam2.h1.yyyy-mm-dd.nc, data will be instantaneous.
 
