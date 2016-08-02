@@ -1,4 +1,4 @@
-`Home <https://github.com/bertinia/cime/wiki>`_
+`Home <Home>`_
 
 `CIME User's Guide <CIME-Users-Guide>`_
 
@@ -6,4 +6,5 @@
 
 `Editing this Wiki <Editing-this-Wiki>`_
 
+`Working with Sphinx and ReST <Getting-Started-with-Sphinx-and-reStructuredText>`_
 
