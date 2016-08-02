@@ -74,9 +74,7 @@ map_ne16np4_TO_r05_aave.121105.nc
 map_r05_TO_ne16np4_aave.121105.nc
 ```
 4. Generate atmosphere, land and ocean / ice domain files.
-
    Using the conservative ocean to land and ocean to atmosphere mapping files created in the previous step, you can create domain files for the atmosphere, land, and ocean; these are basically grid files with consistent masks and fractions. You make these files by calling **gen_domain** in ``$CCSMROOT/mapping/gen_domain_files``.
-
    The ``INSTALL`` file in the ``gen_domain_files/`` directory contains details on how to build the **gen_domain** executable. After you have built it, the README in the same directory contains details on how to use the tool. The basic usage is:
 
 ```
