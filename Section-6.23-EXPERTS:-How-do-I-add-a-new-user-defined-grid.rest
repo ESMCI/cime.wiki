@@ -73,13 +73,11 @@ map_ne16np4_TO_g37_patc.121105.nc
 map_ne16np4_TO_r05_aave.121105.nc
 map_r05_TO_ne16np4_aave.121105.nc
 ```
-Generate atmosphere, land and ocean / ice domain files.
+4. Generate atmosphere, land and ocean / ice domain files.
 
+   Using the conservative ocean to land and ocean to atmosphere mapping files created in the previous step, you can create domain files for the atmosphere, land, and ocean; these are basically grid files with consistent masks and fractions. You make these files by calling **gen_domain** in ``$CCSMROOT/mapping/gen_domain_files``.
 
-Using the conservative ocean to land and ocean to atmosphere mapping files created in the previous step, you can create domain files for the atmosphere, land, and ocean; these are basically grid files with consistent masks and fractions. You make these files by calling **gen_domain** in ``$CCSMROOT/mapping/gen_domain_files``.
-
-
-The ``INSTALL`` file in the ``gen_domain_files/`` directory contains details on how to build the **gen_domain** executable. After you have built it, the README in the same directory contains details on how to use the tool. The basic usage is:
+   The ``INSTALL`` file in the ``gen_domain_files/`` directory contains details on how to build the **gen_domain** executable. After you have built it, the README in the same directory contains details on how to use the tool. The basic usage is:
 
 ```
 $ ./gen_domain -m ../gen_mapping_files/map_ocnname_TO_lndname_aave.yymmdd.nc \
@@ -96,26 +94,21 @@ domain.lnd.atmname_ocnname.yymmdd.nc
 domain.ocn.atmname_ocnname.yymmdd.nc
 domain.ocn.ocnname.yymmdd.nc
 ```
-Notes:
+   Notes:
 
+   a. If you are running with the atmosphere and land components on the same grid, you only need to execute **gen_domain** once.
 
-If you are running with the atmosphere and land components on the same grid, you only need to execute **gen_domain** once.
+   b. The input atmosphere grid is assumed to be unmasked (global). Land cells whose fraction is zero will have land mask = 0.
 
+   c. If the ocean and land grids *are identical* then the mapping file will simply be unity and the land fraction will be one minus the ocean fraction.
 
-The input atmosphere grid is assumed to be unmasked (global). Land cells whose fraction is zero will have land mask = 0.
+5. If you are adding a new ocn or rtm grid, create a new rtm->ocn mapping file. (Otherwise you can skip this step.)
 
+   The process for mapping from the runoff grid to the ocean grid is currently undergoing many changes. At this time, if you are running with a new ocean or runoff grid, please contact Michael Levy (mlevy_AT_ucar_DOT_edu) for assistance. If you are running with standard ocean and runoff grids, the mapping file should already exist and you do not need to generate it.
 
-If the ocean and land grids *are identical* then the mapping file will simply be unity and the land fraction will be one minus the ocean fraction.
+6. If you are adding a new new lnd grid, create a new CLM surface dataset. (Otherwise you can skip this step.)
 
-If you are adding a new ocn or rtm grid, create a new rtm->ocn mapping file. (Otherwise you can skip this step.)
-
-
-The process for mapping from the runoff grid to the ocean grid is currently undergoing many changes. At this time, if you are running with a new ocean or runoff grid, please contact Michael Levy (mlevy_AT_ucar_DOT_edu) for assistance. If you are running with standard ocean and runoff grids, the mapping file should already exist and you do not need to generate it.
-
-If you are adding a new new lnd grid, create a new CLM surface dataset. (Otherwise you can skip this step.)
-
-
-Generate mapping files for CLM surface dataset (since this is a non-standard grid).
+   a. Generate mapping files for CLM surface dataset (since this is a non-standard grid).
 
 ```
 $ cd $CCSMROOT/models/lnd/clm/tools/mkmapdata
@@ -123,17 +116,16 @@ $ ./mkmapdata.sh --gridfile <lnd SCRIP grid file> \
                  --res <atm resolution name> \
                  --gridtype global
 ```
-Generate CLM surface dataset. Below is an example for a current day surface dataset (model year 2000).
+   b. Generate CLM surface dataset. Below is an example for a current day surface dataset (model year 2000).
 
 ```   
 $ cd  $CCSMROOT/models/lnd/clm/tools/mksurfdata_map
 $ ./mksurfdata.pl -res usrspec -usr_gname <atm resolution name> \
                   -usr_gdate yymmdd -y 2000
 ```
-Create grid file needed for create_newcase.
+7. Create grid file needed for create_newcase.
 
-
-The next step is to create a file - call it ``mygrid.xml`` - with all the grid and domain information. Assuming the domain files that were generated earlier are in ``$DOMAIN_FILE_LOC``, the contents of this file should be
+   The next step is to create a file - call it ``mygrid.xml`` - with all the grid and domain information. Assuming the domain files that were generated earlier are in ``$DOMAIN_FILE_LOC``, the contents of this file should be
 
 ```
 <?xml version="1.0"?>
