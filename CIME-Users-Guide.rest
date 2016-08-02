@@ -1,8 +1,5 @@
-.. image:: https://github.com/ESMCI/cime/blob/master/nav-cesm-ug.png?raw=true
+.. image:: https://github.com/erika72/cime/blob/master/nav-cesm-ug.png?raw=true
    align: left
-
-top
-===
 
 CIME User's Guide
 =================
