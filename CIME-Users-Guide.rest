@@ -14,6 +14,7 @@ CIME User's Guide
   - `Stand-alone capability and download if not using as part of CESM or ACME download <Section-1.00-Introduction-and-overview#stand-alone-capability>`_
 
 - `CIME directory structure and overview of contents <Section-1.01-Cime-structure>`_
+
   - `Style definitions <Section-1.01-Cime-structure#style>`_
   - `CIME version naming <Section-1.01-Cime-structure#cime-version>`_
   - `Prerequisites​<Section-1.01-Cime-structure#prerequisites>`_
