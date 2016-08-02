@@ -20,7 +20,7 @@ CESM provides completely *new support* for you to add your own specific componen
 
    Using the SCRIP grid files from step one, you must generate a set of conservative (area-averaged) and non-conservative (patch and bilinear) mapping files. You can do this by calling **gen_cesm_maps.sh** in ``$CCSMROOT/tools/mapping/gen_mapping_files/``. This shell script generates all the mapping files needed by CESM (except rtm->ocn, which is discussed below). This script uses the `ESMF offline weight generation utility <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_, which you must build *prior* to running **gen_cesm_maps.sh**.
 
-   The ``README`` file in the ``gen_mapping_files/`` directory contains details on how to run ``**gen_cesm_maps.sh**``. The basic usage is
+   The ``README`` file in the ``gen_mapping_files/`` directory contains details on how to run ``gen_cesm_maps.sh``. The basic usage is
 ```
    $ cd $CCSMROOT/mapping/gen_mapping_files
    $ ./gen_cesm_maps.sh \
