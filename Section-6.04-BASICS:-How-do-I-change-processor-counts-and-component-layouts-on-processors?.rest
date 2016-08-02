@@ -2,12 +2,12 @@ This example modifies the PE layout for our original run, EXAMPLE_CASE. We now t
 
 In our original example, EXAMPLE_CASE, we used 128 pes with each component running sequentially over the entire set of processors.
 
-  .. image:: https://github.com/erika72/cime/blob/master/128pe_layout.jpg?raw=true 
+  .. image:: https://github.com/ESMCI/cime/blob/master/128pe_layout.jpg?raw=true 
 128-pes/128-tasks layout
 
 Now we change the layout to use 1728 processors and run the ice, lnd, and cpl models concurrently on the same processors as the atm model while the ocean model will run on its own set of processors. The atm model will be run on 1664 pes using 832 MPI tasks each threaded 2 ways and starting on global MPI task 0. The ice model is run using 320 MPI tasks starting on global MPI task 0, but not threaded. The lnd model is run on 384 processors using 192 MPI tasks each threaded 2 ways starting at global MPI task 320 and the coupler is run on 320 processors using 320 MPI tasks starting at global MPI task 512. The ocn model uses 64 MPI tasks starting at global MPI task 832.
 
-  .. image:: https://github.com/erika72/cime/blob/master/128pe_layout.jpg?raw=true
+  .. image:: https://github.com/ESMCI/cime/blob/master/128pe_layout.jpg?raw=true
 1728-pes/896-tasks layout
 
 Since we will be modifying env_mach_pes.xml after cesm_setup was called, the following needs to be invoked:
