@@ -10,22 +10,17 @@ CESM provides completely *new support* for you to add your own specific componen
 
 1. Start with SCRIP grid files for atmosphere, land, and ocean.
 
-
   You must first create or obtain SCRIP format grid files for the atmosphere, land and ocean grids. At present there is no supported functionality for creating the SCRIP format file, although that is planned for CESM1.2. (check)
 
 2. Build the ``check_map`` utility.
 
-
   When you add new user-defined grid files, you will also need to generate a set of mapping files so the coupler can send data from a component on one grid to a component on another grid. There is an ESMF tool that tests the mapping file by comparing a mapping of a smooth function to its true value on the destination grid. We have tweaked this utility to test a suite of of smooth functions, as well as ensure conservation (when the map is conservative). Before generating mapping functions it is *highly recommended* that you build this utility.
-
 
   To build this tool, follow the instructions in ``$CCSMROOT/mapping/check_maps/INSTALL``. As with many of the steps in this document, you will need to have the `ESMF <http://www.cesm.ucar.edu/models2.0/external-link-here>`_ toolkit installed. It is installed by default on most NCAR computers.
 
 3. Generate atm<->ocn, atm<->lnd, lnd<->rtm, and ocn->lnd mapping files.
 
-
   Using the SCRIP grid files from step one, you must generate a set of conservative (area-averaged) and non-conservative (patch and bilinear) mapping files. You can do this by calling **gen_cesm_maps.sh** in ``$CCSMROOT/tools/mapping/gen_mapping_files/``. This shell script generates all the mapping files needed by CESM (except rtm->ocn, which is discussed below). This script uses the `ESMF offline weight generation utility<http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_, which you must build *prior* to running **gen_cesm_maps.sh**.
-
 
   The ``README file`` in the ``gen_mapping_files/`` directory contains details on how to run **gen_cesm_maps.sh**. The basic usage is
 
