@@ -165,8 +165,7 @@ $ ./mksurfdata.pl -res usrspec -usr_gname <atm resolution name> \
  ocn2atmFmapname: '/glade/proj3/cseg/inputdata/cpl/cpl6/map_gx1v6_to_fv0.9x1.25_aave_da_090309.nc'
  ocn2atmSmapname: '/glade/proj3/cseg/inputdata/cpl/cpl6/map_gx1v6_to_fv0.9x1.25_aave_da_090309.nc'
 ```
-   This file is created when you build the model namelists, and the default values are based on the grids specified when you created the case. The model only knows what default values to use for the out-of-the-box resolutions, so you must specify what maps you have created by appending them to 
-``$CASE/user_nl_cpl``. If, for example, we've introduced a new atmosphere / land grid with a shortname newatm and created all the necessary mapping files in ``$MAPPING_FILE_LOC``, then to create a newatm_g16 run we would need to add the following to ``$CASE/user_nl_cpl``:
+   This file is created when you build the model namelists, and the default values are based on the grids specified when you created the case. The model only knows what default values to use for the out-of-the-box resolutions, so you must specify what maps you have created by appending them to ``$CASE/user_nl_cpl``. If, for example, we've introduced a new atmosphere / land grid with a shortname newatm and created all the necessary mapping files in ``$MAPPING_FILE_LOC``, then to create a newatm_g16 run we would need to add the following to ``$CASE/user_nl_cpl``:
 
 ```
 atm2ocnFmapname='$MAPPING_FILE_LOC/map_newatm_TO_gx1v6_aave.121105.nc'
@@ -177,7 +176,7 @@ ocn2atmSmapname='$MAPPING_FILE_LOC/map_gx1v6_TO_newatm_aave.121105.nc'
 lnd2rofFmapname='$MAPPING_FILE_LOC/map_newatm_TO_r05_aave.121105.nc'
 rof2lndFmapname='$MAPPING_FILE_LOC/map_r05_TO_newatm_aave.121105.nc'
 ```
-After running ``$CASE/preview_namelists`` these changes will be reflected in ``$RUNDIR/seq_maps.rc``.
+   After running ``$CASE/preview_namelists`` these changes will be reflected in ``$RUNDIR/seq_maps.rc``.
 
 9. Test new grid.
 
