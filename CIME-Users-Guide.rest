@@ -17,26 +17,26 @@ CIME User's Guide
 
   - `Style definitions <Section-1.01-Cime-structure#style>`_
   - `CIME version naming <Section-1.01-Cime-structure#cime-version>`_
-  - `Prerequisites​<Section-1.01-Cime-structure#prerequisites>`_
+  - `Prerequisites  <Section-1.01-Cime-structure#prerequisites>`_
 
 - `CIME components and component sets​<Section-1.02-Cime-components>`_
 
   - CESM specific compsets (pointer to a table)
   - ACME specific compsets (pointer to a table)
 
-- `CIME grids​<Section-1.03-Cime-grids>`_
+- `CIME grids​ <Section-1.03-Cime-grids>`_
 
   - CESM specific grids (pointer to a table)
   - ACME specific grids (pointer to a table)
 
-- `CIME supported machines​<Section-1.03-Cime-supported-machines>`_
+- `CIME supported machines ​<Section-1.03-Cime-supported-machines>`_
 
   - CESM supported machines (pointer to a table)
   - ACME supported machines (pointer to a table)
 
 - `Input data - overview of shared space <Section-1.04-Input-data>`_
 
-- `Diagnostics​<Section-1.05-Diagnostics>`_
+- `Diagnostics​ <Section-1.05-Diagnostics>`_
 
 - `CIME quick start <Section-1.06-Cime-quick-start>`_
 
