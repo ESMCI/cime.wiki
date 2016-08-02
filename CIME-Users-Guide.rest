@@ -13,11 +13,11 @@ CIME User's Guide
   - `Where is CIME located? <Section-1.00-Introduction-and-overview#where-is-cime-located>`_
   - `Stand-alone capability and download if not using as part of CESM or ACME download <Section-1.00-Introduction-and-overview#stand-alone-capability>`_
 
-- `CIME directory structure and overview of contents <Section-1.01-Cime-structure>`_
+- `CIME directory structure and overview of contents <Section-1.01-CIME-structure>`_
 
-  - `Style definitions <Section-1.01-Cime-structure#style>`_
-  - `CIME version naming <Section-1.01-Cime-structure#cime-version>`_
-  - `Prerequisites  <Section-1.01-Cime-structure#prerequisites>`_
+  - `Style definitions <Section-1.01-CIME-structure#style>`_
+  - `CIME version naming <Section-1.01-CIME-structure#cime-version>`_
+  - `Prerequisites  <Section-1.01-CIME-structure#prerequisites>`_
 
 - `CIME components and component sets <Section-1.02-CIME-components>`_
 
@@ -36,7 +36,7 @@ CIME User's Guide
 
 - `Input data <Section-1.05-Input-data>`_
 
-- `Diagnostics <Section-1.05-Diagnostics>`_
+- `Diagnostics <Section-1.06-Diagnostics>`_
 
 - `CIME quick start <Section-1.07-CIME-quick-start>`_
 
