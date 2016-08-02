@@ -91,7 +91,7 @@ These commands will generate the following domain files:
   domain.ocn.atmname_ocnname.yymmdd.nc
   domain.ocn.ocnname.yymmdd.nc
 ```
-Notes:
+  Notes:
 
   a. If you are running with the atmosphere and land components on the same grid, you only need to execute **gen_domain** once.
   b. The input atmosphere grid is assumed to be unmasked (global). Land cells whose fraction is zero will have land mask = 0.
