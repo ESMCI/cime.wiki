@@ -13,26 +13,31 @@ CIME User's Guide
   - `Where is CIME located? <Section-1.00-Introduction-and-overview#where-is-cime-located>`_
   - `Stand-alone capability and download if not using as part of CESM or ACME download <Section-1.00-Introduction-and-overview#stand-alone-capability>`_
 
-- CIME directory structure and overview of contents
-- Style definitions
-- CIME version​naming
-- Prerequisites​(use what Rob already has put in)
-- CIME components (sublist from CESM components)
-- CIME component sets - what it is and naming convention
+- `CIME directory structure and overview of contents <Section-1.01-Cime-structure>`_
+  - `Style definitions <Section-1.01-Cime-structure#style>`_
+  - `CIME version naming <Section-1.01-Cime-structure#cime-version>`_
+  - `Prerequisites​<Section-1.01-Cime-structure#prerequisites>`_
+
+- `CIME components and component sets​<Section-1.02-Cime-components>`_
 
   - CESM specific compsets (pointer to a table)
+  - ACME specific compsets (pointer to a table)
 
-- CIME grids - what it is and naming convention
+- `CIME grids​<Section-1.03-Cime-grids>`_
 
   - CESM specific grids (pointer to a table)
+  - ACME specific grids (pointer to a table)
 
-- CIME supported machines
+- `CIME supported machines​<Section-1.03-Cime-supported-machines>`_
 
   - CESM supported machines (pointer to a table)
+  - ACME supported machines (pointer to a table)
 
-- Input data - overview of shared space
-- Diagnostics - overview of shared space (TBD)
-- CIME quick start
+- `Input data - overview of shared space <Section-1.04-Input-data>`_
+
+- `Diagnostics​<Section-1.05-Diagnostics>`_
+
+- `CIME quick start <Section-1.06-Cime-quick-start>`_
 
 `Section 2.00 Creating and Setting up a Case <Section-2.00-Creating-and-Setting-Up-a-Case>`_
 --------------------------------------------
