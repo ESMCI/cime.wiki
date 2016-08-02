@@ -116,8 +116,6 @@ domain.ocn.ocnname.yymmdd.nc
                     --gridtype global
 ```
    b. Generate CLM surface dataset. Below is an example for a current day surface dataset (model year 2000).
-
-
 ```   
    $ cd  $CCSMROOT/models/lnd/clm/tools/mksurfdata_map
    $ ./mksurfdata.pl -res usrspec -usr_gname <atm resolution name> \
