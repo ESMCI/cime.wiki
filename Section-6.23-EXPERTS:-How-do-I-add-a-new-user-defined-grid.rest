@@ -148,7 +148,7 @@ $ ./mksurfdata.pl -res usrspec -usr_gname <atm resolution name> \
 />
 </config_horiz_grid>
 ```
-        Where you only need the GLOB_GRID information for grids that are not already included in the model. For unstructured grids, nx should be the number of grid cells and ny should be 1; for structured grids, they should be the dimensions of the grid.
+          Where you only need the GLOB_GRID information for grids that are not already included in the model. For unstructured grids, nx should be the number of grid cells and ny should be 1; for structured grids, they should be the dimensions of the grid.
 
 8. Create user_nl_cpl contents for new mapping files.
 
