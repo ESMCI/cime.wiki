@@ -1,0 +1,17 @@
+CIME is controlled by several XML-format configuration files.
+
+If the file starts with "config", those are read-only definitions of XML variables.
+XML files that start with "env" are created for each case and can be changed in the course of working 
+with a case.
+
+In cime/cime_config:
+
+config_headers.xml - Banners that are placed at the beginning of the case "env" files.  This file is shared between all models that use CIME.
+
+In cime/cime_config/"MODEL".  The content of these files can be different for each model.
+
+`config_files.xml <config-files>`_
+
+`config_grids.xml <config-grids>`_
+
+`config_machines.xml <config-machines>`_

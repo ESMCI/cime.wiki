@@ -5,6 +5,8 @@ Contents:
 
 `Introduction <Developers-Introduction>`_
 
+`Configuration Files <Configuration-Files>`_
+
 `Testing <Testing>`_
 
 `Managing externals included in CIME <Managing-externals-included-in-CIME>`_

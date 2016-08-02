@@ -23,6 +23,10 @@ cd to utils/python/tests ::
 
    ./create_test cime_developer   (runs the X and A case system tests)
 
+**Continuous Intgeration Testing**
+
+CIME uses Jenkins to run scripts_regression_tests nightly.  Latest results are on http://my.cdash.org/index.php?project=CIME.
+
 ------------
 Fortran
 ------------
@@ -30,6 +34,5 @@ Fortran
 If any changes have been made to Fortran code in share/ or driver_cpl/, run cime unit tests: 
 
 From the top-level directory in cime, follow the instructions in README.unit_testing (currently only works out-of-the-box on yellowstone).
-
 
 
