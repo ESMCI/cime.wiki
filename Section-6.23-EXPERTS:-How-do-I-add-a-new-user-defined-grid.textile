@@ -106,6 +106,7 @@ domain.ocn.ocnname.yymmdd.nc
 
    The process for mapping from the runoff grid to the ocean grid is currently undergoing many changes. At this time, if you are running with a new ocean or runoff grid, please contact Michael Levy (mlevy_AT_ucar_DOT_edu) for assistance. If you are running with standard ocean and runoff grids, the mapping file should already exist and you do not need to generate it.
 
+
 6. If you are adding a new new lnd grid, create a new CLM surface dataset. (Otherwise you can skip this step.)
 
    a. Generate mapping files for CLM surface dataset (since this is a non-standard grid).
