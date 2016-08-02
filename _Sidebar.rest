@@ -1,8 +1,10 @@
-`Home <https://github.com/ESMCI/cime/wiki>`_
+`Home <https://github.com/bertinia/cime/wiki>`_
 
-`CIME User's Guide <CIME-User-Guide>`_
+`CIME User's Guide <CIME-Users-Guide>`_
 
 `CIME Developer's Guide <CIME-Developers-Guide>`_
 
 `Editing this Wiki <Editing-this-Wiki>`_
+
+`Archived Wiki Pages <archive>`_
 
