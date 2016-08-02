@@ -109,7 +109,6 @@ domain.ocn.ocnname.yymmdd.nc
 6. If you are adding a new new lnd grid, create a new CLM surface dataset. (Otherwise you can skip this step.)
 
    a. Generate mapping files for CLM surface dataset (since this is a non-standard grid).
-
 ```
    $ cd $CCSMROOT/models/lnd/clm/tools/mkmapdata
    $ ./mkmapdata.sh --gridfile <lnd SCRIP grid file> \
