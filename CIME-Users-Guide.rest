@@ -7,10 +7,10 @@ CIME User's Guide
 `Section 1.00 Introduction and Overview <Section-1.00-Introduction-and-overview>`_
 ---------------------------------------
 
-- `What is CIME? <Section-1.00-Introduction-and-overview#what-is-CIME>`_
+- `What is CIME? <Section-1.00-Introduction-and-overview#what-is-cime>`_
 
   - `Overview <Section-1.00-Introduction-and-overview#overview>`_
-  - `Where is CIME located? <Section-1.00-Introduction-and-overview#Where-is-CIME-located>`_
+  - `Where is CIME located? <Section-1.00-Introduction-and-overview#Where-is-cime-located>`_
   - `Stand-alone capability and download if not using as part of CESM or ACME download <Section-1.00-Introduction-and-overview#Stand-alone-capability>`_
 
 - CIME directory structure and overview of contents
