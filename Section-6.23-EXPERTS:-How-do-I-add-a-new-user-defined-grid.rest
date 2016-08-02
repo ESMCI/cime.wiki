@@ -116,6 +116,7 @@ $ ./mkmapdata.sh --gridfile <lnd SCRIP grid file> \
                  --res <atm resolution name> \
                  --gridtype global
 ```
+
    b. Generate CLM surface dataset. Below is an example for a current day surface dataset (model year 2000).
 
 ```   
@@ -123,6 +124,7 @@ $ cd  $CCSMROOT/models/lnd/clm/tools/mksurfdata_map
 $ ./mksurfdata.pl -res usrspec -usr_gname <atm resolution name> \
                   -usr_gdate yymmdd -y 2000
 ```
+
 7. Create grid file needed for create_newcase.
 
    The next step is to create a file - call it ``mygrid.xml`` - with all the grid and domain information. Assuming the domain files that were generated earlier are in ``$DOMAIN_FILE_LOC``, the contents of this file should be
@@ -148,13 +150,13 @@ $ ./mksurfdata.pl -res usrspec -usr_gname <atm resolution name> \
 />
 </config_horiz_grid>
 ```
+
 Where you only need the GLOB_GRID information for grids that are not already included in the model. For unstructured grids, 
 nx should be the number of grid cells and ny should be 1; for structured grids, they should be the dimensions of the grid.
 
-Create user_nl_cpl contents for new mapping files.
+8. Create user_nl_cpl contents for new mapping files.
 
-
-One of the many input files generated for the coupler is ``$RUNDIR/seq_maps.rc``, which contains a list of mapping files. Using an f09_g16 run on yellowstone as an example, the file will contain the following (for brevity, some lines have been cut):
+   One of the many input files generated for the coupler is ``$RUNDIR/seq_maps.rc``, which contains a list of mapping files. Using an f09_g16 run on yellowstone as an example, the file will contain the following (for brevity, some lines have been cut):
 
 ```
  atm2ocnFmapname: '/glade/proj3/cseg/inputdata/cpl/cpl6/map_fv0.9x1.25_to_gx1v6_aave_da_090309.nc'
@@ -181,10 +183,9 @@ rof2lndFmapname='$MAPPING_FILE_LOC/map_r05_TO_newatm_aave.121105.nc'
 ```
 After running ``$CASE/preview_namelists`` these changes will be reflected in ``$RUNDIR/seq_maps.rc``.
 
-Test new grid.
+9. Test new grid.
 
-
-Below assume that the new grid is an atmosphere grid.
+   Below assume that the new grid is an atmosphere grid.
 
 ```
 Test the new grid with all data components.
