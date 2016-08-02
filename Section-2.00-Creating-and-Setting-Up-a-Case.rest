@@ -6,7 +6,7 @@
 
 `How to set up a case and customize the PE layout <Section-2.02-How-to-set-up-a-case-and-customize-the-PE-layout>`_
 -------------------------------------------------
-- `Calling cesm_setup <Section-2.02-How-to-set-up-a-case-and-customize-the-PE-layout#calling-cesm_setup>`_
+- `Calling case.setup <Section-2.02-How-to-set-up-a-case-and-customize-the-PE-layout#calling-cesm_setup>`_
 - `Changing the PE layout <Section-2.02-How-to-set-up-a-case-and-customize-the-PE-layout#changing-the-pe-layout>`_
 
 `Multi-instance component functionality <Section-2.03-Multi-instance-component-functionality>`_
