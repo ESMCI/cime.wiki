@@ -4,8 +4,8 @@
 CIME User's Guide
 =================
 
-Section 1.00 Introduction and Overview <Section-1.00-Introduction-and-overview>`_
---------------------------------------
+`Section 1.00 Introduction and Overview <Section-1.00-Introduction-and-overview>`_
+---------------------------------------
 
 - `What is CIME? <Section-1.00-Introduction-and-overview#what-is-CIME>`_​​
 
