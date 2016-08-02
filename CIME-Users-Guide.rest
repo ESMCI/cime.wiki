@@ -4,8 +4,8 @@
 CIME User's Guide
 =================
 
-`Section 1.00 Introduction and Overview <Section-1.00-Introduction-and-overview>`_
----------------------------------------
+`Introduction and Overview <Section-1.00-Introduction-and-overview>`_
+---------------------------
 
 - `What is CIME? <Section-1.00-Introduction-and-overview#what-is-cime>`_
 
@@ -29,16 +29,16 @@ CIME User's Guide
   - CESM specific grids (pointer to a table)
   - ACME specific grids (pointer to a table)
 
-- `CIME supported machines​<Section-1.03-CIME-supported-machines>`_
+- `CIME supported machines​<Section-1.04-CIME-supported-machines>`_
 
   - CESM supported machines (pointer to a table)
   - ACME supported machines (pointer to a table)
 
-- `Input data <Section-1.04-Input-data>`_
+- `Input data <Section-1.05-Input-data>`_
 
 - `Diagnostics <Section-1.05-Diagnostics>`_
 
-- `CIME quick start <Section-1.06-CIME-quick-start>`_
+- `CIME quick start <Section-1.07-CIME-quick-start>`_
 
 `Section 2.00 Creating and Setting up a Case <Section-2.00-Creating-and-Setting-Up-a-Case>`_
 --------------------------------------------
