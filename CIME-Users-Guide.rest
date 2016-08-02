@@ -3,7 +3,6 @@
 
 CIME User's Guide
 =================
-Detailed technical documentation on CIME CESM and its components.
 
 Section 1.00
 ------------
