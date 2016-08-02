@@ -19,7 +19,7 @@ CIME User's Guide
   - `CIME version naming <Section-1.01-Cime-structure#cime-version>`_
   - `Prerequisites  <Section-1.01-Cime-structure#prerequisites>`_
 
-- `CIME components and component sets​<Section-1.02-Cime-components>`_
+- `CIME components and component sets ​<Section-1.02-Cime-components>`_
 
   - CESM specific compsets (pointer to a table)
   - ACME specific compsets (pointer to a table)
