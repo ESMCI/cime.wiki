@@ -4,8 +4,8 @@
 CIME User's Guide
 =================
 
-`Introduction and Overview <Section-1.00-Introduction-and-overview>`_
----------------------------
+`1. Introduction and Overview <Section-1.00-Introduction-and-overview>`_
+-----------------------------
 
 - `What is CIME? <Section-1.00-Introduction-and-overview#what-is-cime>`_
 
@@ -40,7 +40,7 @@ CIME User's Guide
 
 - `CIME quick start <Section-1.07-CIME-quick-start>`_
 
-`Section 2.00 Creating and Setting up a Case <Section-2.00-Creating-and-Setting-Up-a-Case>`_
+`2. Creating and Setting up a Case <Section-2.00-Creating-and-Setting-Up-a-Case>`_
 --------------------------------------------
 
 - `How to create a new case <Section-2.01-How-to-create-a-new-case>`_
