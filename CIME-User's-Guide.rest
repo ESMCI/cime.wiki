@@ -1,12 +1,8 @@
-.. image:: https://github.com/ESMCI/cime/blob/master/nav-cesm-ug.png?raw=true
+.. image:: https://github.com/erika72/cime/blob/master/nav-cesm-ug.png?raw=true
    align: left
-
-top
-===
 
 CIME User's Guide
 =================
-Detailed technical documentation on CIME CESM and its components.
 
 Section 1.00
 ------------
@@ -139,4 +135,4 @@ Section 1.00
 `Glossary <Section-9.00-Glossary>`_
 ---------
 
-`top`_
+`top <CIME-Users-Guide#cime-users-guide>`_
