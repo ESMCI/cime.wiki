@@ -1,11 +1,15 @@
-* Wiki pages can be edited either on the github wiki page or via a cloned repository   https://github.com/ESMCI/cime.wiki.git
-* For User or Developer documentation:  
-
-  * When creating a new page, be sure to select `reStructuredText` from the `Edit mode:` dropdown
-  * When creating a new page with a text editor in a clone of the repo, use the `.rest` file suffix
-  * To learn more about using reStructuredText and Sphinx, see the `Getting Started <https://github.com/ESMCI/cime/wiki/Getting-Started-with--Sphinx-and-reStructuredText>`_ page.
-
-* New pages created via the wiki editor will be created in the top level but can be moved to a subdirectory using "git mv" in the cloned repository
-* Note that if you change the name of a file in a subdir using the wiki editor, the new file will be moved to the top level directory.
+* Wiki pages can be edited either through the web page (like a wiki) or via a clone of the repository https://github.com/ESMCI/cime.wiki.git (editing source code with your favorite text editor and using git commands to update)
 * Pages should be named with dashes between words.  The page name will be rendered without dashes.
-* If adding a new page which should be at the top level, add it to the sidebar
+* Editing through the web interface  
+  * When creating a new page, be sure to select `reStructuredText` from the `Edit mode:` dropdown.
+
+* Editing with a git clone.
+  * When creating a new page with a text editor, use the `.rest` file suffix
+  * New pages go under the "source" subdirectory of the main subdirectory.  This is for building pdfs with Sphinx.
+  * If someone using the web interface created a new page, it will be in the top level directory.  Please move it.
+  * If someone changed the name of a file with the web interface, it will be in the top level directory.  Please move it.
+
+* If adding a new page which should be at the top level, add it to the sidebar (which must be done via git clone.)
+* To learn more about using reStructuredText and Sphinx, see the `Getting Started <https://github.com/ESMCI/cime/wiki/Getting-Started-with--Sphinx-and-reStructuredText>`_ page.
+
+
