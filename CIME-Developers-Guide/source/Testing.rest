@@ -16,6 +16,13 @@ cd to utils/python/tests ::
 
    > ./scripts_regression_tests --fast   (skips building/running X and A case tests).
 
+** On Yellowstone **
+
+1. Set the CIME_MODEL to cesm in the environment
+2. Make sure you have modules python/2.7.7 and pylint/1.6.4 loaded
+3. Run using execca to get a caldera node, tests will not run on login nodes.  
+
+
 **Recommended**
 
 1. Run "pylint --disable C" on any modified python files.
