@@ -4,6 +4,8 @@
 
 `CIME Developer's Guide <CIME-Developers-Guide>`_
 
+`What's New in CESM2.0 <CESM.2.0-Whats-New>`_
+
 `Editing this Wiki <Editing-this-Wiki>`_
 
 `Working with Sphinx and ReST <Getting-Started-with-Sphinx-and-reStructuredText>`_
