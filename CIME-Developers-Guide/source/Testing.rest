@@ -14,7 +14,7 @@ Run the regression test suite.
 
 cd to utils/python/tests ::
 
-   > ./scripts_regression_tests --fast   (skips building/running X and A case tests).
+   ./scripts_regression_tests.py --fast   (skips building/running X and A case tests).
 
 ** On Yellowstone **
 
@@ -24,7 +24,7 @@ cd to utils/python/tests ::
 
 So, after the appropriate module loads, this can be run with ::
 
-   CIME_MODEL=cesm DAV_CORES=16 execca ./scripts_regression_tests
+   CIME_MODEL=cesm DAV_CORES=16 execca ./scripts_regression_tests.py
 
 **Recommended**
 
