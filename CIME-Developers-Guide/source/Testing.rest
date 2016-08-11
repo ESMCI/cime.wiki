@@ -22,10 +22,6 @@ cd to utils/python/tests ::
 2. Make sure you have modules git/2.3.0, python/2.7.7 and pylint/1.6.4 loaded
 3. Run using execca to get a caldera node, tests will not run on login nodes.  
 
-So, after the appropriate module loads, this can be run with ::
-
-   CIME_MODEL=cesm DAV_CORES=16 execca ./scripts_regression_tests.py
-
 **Recommended**
 
 1. Run "pylint --disable C" on any modified python files.
