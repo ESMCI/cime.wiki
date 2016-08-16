@@ -4,9 +4,9 @@ Testing
 Before making a Pull Request to the ESCMI/CIME github, test your changes.
 
 ----------------
-Python
+Changes to python
 ----------------
-CIME uses doctest for unit testing and unittest for regression tests.
+CIME uses doctest and unittest for unit testing, and unittest for regression tests. All of these tests can be run at once by running scripts_regression_tests.py.
 
 **Required**
 
@@ -14,31 +14,36 @@ Run the regression test suite.
 
 cd to utils/python/tests ::
 
-   ./scripts_regression_tests.py --fast   (skips building/running X and A case tests).
+   ./scripts_regression_tests.py
+
+This will run X and A system tests (the same as what you get from running `./create_test cime_developer`) in addition to the python-specific tests. If you want to skip the system tests, you can add `--fast`, but running the system tests is required prior to making a pull request.
 
 ** On Yellowstone **
 
 1. Set the CIME_MODEL to cesm in the environment
 2. Make sure you have modules git/2.3.0, python/2.7.7 and pylint/1.6.4 loaded
-3. Run using execca to get a caldera node, tests will not run on login nodes.  
+3. Run using execca to get a caldera node, tests will not run on login nodes
+
 
 **Recommended**
 
-1. Run "pylint --disable C" on any modified python files.
-2. Cd to cime/scripts ::
-
-   ./create_test cime_developer   (runs the X and A case system tests)
+Run "pylint --disable C" on any modified python files.
 
 **Continuous Intgeration Testing**
 
 CIME uses Jenkins to run scripts_regression_tests nightly.  Latest results are on http://my.cdash.org/index.php?project=CIME.
 
 ------------
-Fortran
+Changes to Fortran
 ------------
 
-If any changes have been made to Fortran code in share/ or driver_cpl/, run cime unit tests: 
+1. Run the X and A system tests with ::
 
-From the top-level directory in cime, follow the instructions in README.unit_testing (currently only works out-of-the-box on yellowstone).
+    ./create_test cime_developer
 
+Note: The list of cime_developer tests is defined in `cime/utils/python/update_acme_tests.py`
+
+As noted under "Changes to python", the cime_developer system tests are run automatically if you run scripts_regression_tests.py without the `--fast` argument - so if you have already run that, you do not have to separately run the above command.
+
+2. If any changes have been made to Fortran code in share/ or driver_cpl/, then run cime unit tests: From the top-level directory in cime, follow the instructions in README.unit_testing (currently only works out-of-the-box on yellowstone).
 
