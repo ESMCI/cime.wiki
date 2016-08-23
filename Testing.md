@@ -48,3 +48,4 @@ As noted under "Changes to python", the cime_developer system tests are run auto
 2. If any changes have been made to Fortran code in share/ or driver_cpl/, then run cime unit tests: From the top-level directory in cime, follow the instructions in README.unit_testing (currently only works out-of-the-box on yellowstone).
 
 In addition to CIME standalone testing there is testing associated with each of the CIME models - ACME and CESM.  The workflows for each modeling group are a little different and are described below:
+* []
