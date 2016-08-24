@@ -1,4 +1,5 @@
 Steps:
+
 1. If you're on a machine for which baselines are maintained go to step 4
 
 2. Clone ACME / Checkout master and pull
