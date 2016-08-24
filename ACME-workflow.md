@@ -1,12 +1,16 @@
 Steps:
 
-1. If you're on a machine for which baselines are maintained go to step 4
-2. Clone ACME / Checkout master and pull
-3. Update baselines for acme_developer: create_test -g acme_developer
+1. Clone ACME / Checkout master and pull
+2. Determine initial baseline action
+ * Case 1: Short-lived branch, nightly processes for this machine maintain baselines: Goto step 4
+ * Case 2: Short-lived branch, nightly processes for this machine do not maintain baseline: Goto step 3
+ * Case 3: Long-lived branch: Goto step 3
+3. Update baselines for acme_developer: create_test -g acme_developer -b feature_name
 4. Create your feature branch, make commits
-5. Test your feature branch against master baselines: create_test -c -b master acme_developer
- * If
+5. Test your feature branch against master baselines: create_test -c acme_developer
+ * Add -b feature_name to command above if you did not skip step 3
 6. If all PASS, submit pull request
+ * If you skipped step 3 and see unexpected diffs and it's been a few days since your branch was created, you may try rebasing your branch onto latest master and re-running the diffing tests.
 
 Integration:
 
