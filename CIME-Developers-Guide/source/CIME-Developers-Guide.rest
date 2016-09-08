@@ -11,5 +11,5 @@ Contents:
 
 `Managing externals included in CIME <Managing-externals-included-in-CIME>`_
 
-`Test Coverage`_
+`Test Coverage <Test Coverage>`_
 
