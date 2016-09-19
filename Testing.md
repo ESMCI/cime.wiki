@@ -27,7 +27,7 @@ This will run X and A system tests (the same as what you get from running `./cre
 
 **Recommended**
 
-Run "pylint --disable C" on any modified python files.
+Run pylint on files you modified. We have provided a tool to help with this called "code_checker" that lives in scripts/Tools. It supports checking the full code base in parallel and checking individual files. It also encapsulated the pylint settings that the team has agreed upon.
 
 **Continuous Intgeration Testing**
 
