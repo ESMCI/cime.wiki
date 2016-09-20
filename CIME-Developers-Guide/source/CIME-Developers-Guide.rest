@@ -5,6 +5,8 @@ Contents:
 
 `Introduction <Developers-Introduction>`_
 
+`Repository Workflow <Repository Workflow>`_
+
 `Configuration Files <Configuration-Files>`_
 
 `Testing <Testing>`_
