@@ -2,7 +2,7 @@ CIME uses  a simplified version of the branching model described in [gitworkflow
 
 All new features should start as a branch from master. Make sure to start from the most recent version of master that passed the testing.  Each feature is developed in a separate feature branch, allowing the individual features to be merged and improved independently.
 
-When a feature is ready for testing, developers should run tests as described in [[Testing]]. Once it is considered stable, make a "Pull Request" on github to request merging the topic branch to master.  Someone besides the developer must approve, an optionally perform, the merge.  The new master will be tested in the nightly testing. In this model, master should be fairly stable.
+When a feature is ready for testing, developers should run tests as described in [[Testing]]. Once it is considered stable, make a "Pull Request" on github to request merging the topic branch to master.  Someone besides the developer must approve, and optionally perform, the merge.  The new master will be tested in the nightly testing. In this model, master should be fairly stable.
 
 Bug fixes should start from the earliest commit that introduced the bug:  git branch username/component/bug-fix commit-with-bug.
 
