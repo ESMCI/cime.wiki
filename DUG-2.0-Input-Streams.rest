@@ -148,19 +148,18 @@ The ``namelist_definition_datm.xml`` file defines all the namelist variables and
 
 2. Copy the relevant description file from $CASEROOT/CaseDocs to $CASEROOT and pre-pend a "user_" string to the filename. Change the permission of the file to write. For example, assuming you are in $CASEROOT
 
-
-		cp CaseDocs/datm.streams.txt.CLM_QIAN.Solar  user_datm.streams.txt.CLM_QIAN.Solar
-		chmod u+w user_datm.streams.txt.CLM_QIAN.Solar
+   ``cp CaseDocs/datm.streams.txt.CLM_QIAN.Solar  user_datm.streams.txt.CLM_QIAN.Solar
+   chmod u+w user_datm.streams.txt.CLM_QIAN.Solar``
 	      
-Edit user_datm.streams.txt.CLM_QIAN.Solar with your desired changes.
+   - Edit user_datm.streams.txt.CLM_QIAN.Solar with your desired changes.
 
-Be sure not to put any tab characters in the file: use spaces instead.
+   - Be sure not to put any tab characters in the file: use spaces instead.
 
-In contrast to other user_nl_xxx files, be sure to set all relevant data model settings in the xml files, issue the preview_namelist command and THEN edit the user_datm.streams.txt.CLM_QIAN.Solar file.
+   - In contrast to other user_nl_xxx files, be sure to set all relevant data model settings in the xml files, issue the preview_namelist command and THEN edit the user_datm.streams.txt.CLM_QIAN.Solar file.
 
-Once you have created a user_xxx.streams.txt.* file, further modifications to the relevant data model settings in the xml files will be ignored.
+   - Once you have created a user_xxx.streams.txt.* file, further modifications to the relevant data model settings in the xml files will be ignored.
 
-If you later realize that you need to change some settings in an xml file, you should remove the user_xxx.streams.txt.* file(s), make the modifications in the xml file, rerun preview_namelists, and then reintroduce your modifications into a new user_xxx.streams.txt.* stream file(s).
+   - If you later realize that you need to change some settings in an xml file, you should remove the user_xxx.streams.txt.* file(s), make the modifications in the xml file, rerun preview_namelists, and then reintroduce your modifications into a new user_xxx.streams.txt.* stream file(s).
 
 4. Call **preview_namelists**
 
