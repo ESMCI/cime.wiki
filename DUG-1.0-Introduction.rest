@@ -21,6 +21,7 @@ STRDATA Implementation:
   time interpolate lower and upper bound data to model time
   return fields to data model
 ```
+
 ----------------------
 IO Through Data Models
 ----------------------
