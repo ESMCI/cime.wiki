@@ -16,7 +16,7 @@ The driver time loop is hardwired to sequence the component models in a specific
 In addition, the driver is currently configured to couple the atmosphere, land, and sea ice models using the same coupling frequency while the runoff, land ice, and ocean model can be coupled at the same or at a lower frequency. To support this feature, the driver does temporal averaging of coupling inputs to the ocean and runoff, and the driver also computes the surface ocean albedo at the higher coupling frequency. There is no averaging of coupling fields for other component coupling interactions and the land and sea ice models' surface albedos are computed inside those components. Averaging functionality could be added to the driver to support alternative relative coupling schemes in the future if desired with the additional caveat that the interaction between the surface albedo computation in each component and the atmospheric radiation calculation have to be carefully considered. In addition, some other features may need to be extended to support other coupling schemes and still allow model concurrency.
 
 The coupler processors (pes) handle the interaction of data between components, so there are separate tasks associated with deriving fields on the coupler pes, transfering data to and from the coupler pes and other components, and then running the component models on their processors. The driver time loop is basically sequenced as follows,
-
+```
 The driver clock is advanced first and alarms set.
 Input data for ocean, land, sea ice, and runoff is computed.
 Ocean data is rearranged from the coupler to the ocean pes.
@@ -45,6 +45,7 @@ Atmospheric data is rearranged from the atmosphere pes to the coupler pes.
 Ocean data is rearranged from the ocean pes to the coupler pes.
 The loop returns
 Within this loop, as much as possible, coupler work associated with mapping data, merging fields, diagnosing, applying area corrections, and computing fluxes is overlapped with component work.
+```
 
 The land ice model interaction is slightly different. The land ice model is run on the land grid and the coupling in purely one-way in the CESM1.1 implementation. Land model output is passed to the land ice model every land coupling period. The land ice model accumluates this data, interpolates the data to the land ice grid, and then advances the land ice model about once a year.
 
