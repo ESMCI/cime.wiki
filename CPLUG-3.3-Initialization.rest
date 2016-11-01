@@ -1,6 +1,5 @@
 The CESM initialization has been developed over the last two decades to meet the scientific goals, minimize the communication required, and ensure a consistent and well defined climate system. The order of operations is critical. The CESM1 initialization is basically as follows,
-
-
+```
 The ccsm_pes namelist is read and mpi communicators are initialized.
 The seq_infodata namelist is read and configuration settings are established.
 The prof_inparm namelist is read and the timing tool is initialized.
@@ -45,3 +44,4 @@ The new atmosphere initial data is area corrected and rearranged to the
 The budget diagnostics are zeroed out.
 A coupler restart file is read.
 Initialization is complete.
+```
