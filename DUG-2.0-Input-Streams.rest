@@ -23,21 +23,21 @@ The *strdata* (short for "stream data") input is set via a fortran namelist call
 
 The following namelist are available with the strdata namelist.
 
-dataMode - component specific mode
-domainFile- final domain
-streams - input files
-vectors - paired vector field names
-fillalgo - fill algorithm
-fillmask - fill mask
-fillread - fill mapping file to read
-fillwrite - fill mapping file to write
-mapalgo - spatial interpolation algorithm
-mapmask - spatial interpolation mask
-mapread - spatial interpolation mapping file to read
-mapwrite - spatial interpolation mapping file to write
-tintalgo - time interpolation algorithm
-taxMode - time interpolation mode
-dtlimit - delta time axis limit
+- dataMode - component specific mode
+- domainFile- final domain
+- streams - input files
+- vectors - paired vector field names
+- fillalgo - fill algorithm
+- fillmask - fill mask
+- fillread - fill mapping file to read
+- fillwrite - fill mapping file to write
+- mapalgo - spatial interpolation algorithm
+- mapmask - spatial interpolation mask
+- mapread - spatial interpolation mapping file to read
+- mapwrite - spatial interpolation mapping file to write
+- tintalgo - time interpolation algorithm
+- taxMode - time interpolation mode
+- dtlimit - delta time axis limit
 
 The set of shr_strdata_nml namelist keywords are the same for all data models. As a result, any of the data model namelist documentation can be used to view a full description. For example, see stream specific namelist settings.
 
