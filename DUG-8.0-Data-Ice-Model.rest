@@ -11,16 +11,16 @@ Its important to point out that the only currently supported datamode that is no
 Fields
 ------
 The pre-defined internal field names in the data ice model are as follows. In general, the stream input file should translate the input variable names into these names for use within the data ocean model.
-     =========          ==========         =========          ==========         ======== 
-     (/"to              ","s               ","uo              ","vo              ", &
-       "dhdx            ","dhdy            ","q               ","z               ", &
-       "ua              ","va              ","ptem            ","tbot            ", &
-       "shum            ","dens            ","swndr           ","swvdr           ", &
-       "swndf           ","swvdf           ","lwdn            ","rain            ", &
-       "snow            ","t               ","tref            ","qref            ", &
-       "ifrac           ","avsdr           ","anidr           ","avsdf           ", &
-       "anidf           ","tauxa           ","tauya           ","lat             ", &
-       "sen             ","lwup            ","evap            ","swnet           ", &
-       "swpen           ","melth           ","meltw           ","salt            ", &
-       "tauxo           ","tauyo           " /)
-     =========          ==========         =========          ==========         ========
+=========          ==========         =========          ==========         ======== 
+(/"to              ","s               ","uo              ","vo              ", &
+"dhdx              ","dhdy            ","q               ","z               ", &
+"ua                ","va              ","ptem            ","tbot            ", &
+"shum              ","dens            ","swndr           ","swvdr           ", &
+"swndf             ","swvdf           ","lwdn            ","rain            ", &
+"snow              ","t               ","tref            ","qref            ", &
+"ifrac             ","avsdr           ","anidr           ","avsdf           ", &
+"anidf             ","tauxa           ","tauya           ","lat             ", &
+"sen               ","lwup            ","evap            ","swnet           ", &
+"swpen             ","melth           ","meltw           ","salt            ", &
+"tauxo             ","tauyo           " /)
+=========          ==========         =========          ==========         ========
