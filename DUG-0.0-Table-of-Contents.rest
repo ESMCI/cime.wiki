@@ -16,30 +16,9 @@
 - 2.4 Stream Description File
 
 3.0 Data Model Science Modes
-
 4.0 Data Atmosphere Model
-
-- 4.1 Namelists
-- 4.2 Fields
-
 5.0 Data Land Model
-
-- 5.1 Namelists
-- 5.2 Fields
-
 6.0 Data River Runoff Model
-
-- 6.1 Namelists
-- 6.2 Fields
-
 7.0 Data Ocean Model
-
-- 7.1 Namelists
-- 7.2 Fields
-
 8.0 Data Ice Model
-
-- 8.1 Namelists
-- 8.2 Fields
-
 9.0 Data Land-Ice Model
