@@ -9,7 +9,6 @@ The CESM data models have parallel capability and share significant amounts of s
 Design
 ------
 The strdata implementation is hardwired to execute a set of specific operations associated with reading and interpolating data in space and time. The text box below shows the sequencing of the computation of model fields using the strdata methods.
-
 ```
 STRDATA Implementation:
   for the current model time
