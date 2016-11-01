@@ -48,16 +48,14 @@ The data models have a namelist variable that specifies which input streams to u
 
 General format:
 
-``
-&shr_strdata_nml
-streams = 'stream1.txt year_align year_first year_last ',
-'stream2.txt year_align year_first year_last ',
-...
-'streamN.txt year_align year_first year_last '
-/
-``      
+``&shr_strdata_nml``
+``streams = 'stream1.txt year_align year_first year_last ',``
+``'stream2.txt year_align year_first year_last ',``
+``...``
+``'streamN.txt year_align year_first year_last '``
+``/``  
 
-	where:
+where:
 
 streamN.txt
    the stream description file, a plain text file containing details about the input stream (see below)
