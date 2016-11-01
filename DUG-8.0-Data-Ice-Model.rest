@@ -1,5 +1,6 @@
 =========
 Namelists
+=========
 
 DICE namelists can be separated into two groups, stream-independent namelist variables that are specific to the DATM model and stream-specific namelist variables that are contained in share code and whose names are common to all the data models.
 
