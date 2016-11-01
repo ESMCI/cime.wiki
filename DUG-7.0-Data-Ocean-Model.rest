@@ -11,11 +11,12 @@ For stream-dependent input, the namelist input file is docn_ocn_in (or docn_ocn_
 Fields
 ------
 The pre-defined internal field names in the data ocean model are as follows. In general, the stream input file should translate the input variable names into these names for use within the data ocean model.
-     =========       ==========     =========      ==========     ========       =====
-     (/ "ifrac       ","pslv        ","duu10n      ","taux        ","tauy        ", &
-        "swnet       ","lat         ","sen         ","lwup        ","lwdn        ", &
-        "melth       ","salt        ","prec        ","snow        ","rain        ", &
-        "evap        ","meltw       ","roff        ","ioff        ",                &
-        "t           ","u           ","v           ","dhdx        ","dhdy        ", &
-        "s           ","q           ","h           ","qbot        "                 /)
-     =========       ==========     =========      ==========     ========       =====
+
+=========       ==========     =========      ==========     ========       =====
+(/ "ifrac       ","pslv        ","duu10n      ","taux        ","tauy        ", &
+"swnet          ","lat         ","sen         ","lwup        ","lwdn        ", &
+"melth          ","salt        ","prec        ","snow        ","rain        ", &
+"evap           ","meltw       ","roff        ","ioff        ",                &
+"t              ","u           ","v           ","dhdx        ","dhdy        ", &
+"s              ","q           ","h           ","qbot        "                 /)
+=========       ==========     =========      ==========     ========       =====
