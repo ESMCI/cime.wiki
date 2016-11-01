@@ -46,8 +46,7 @@ There are separate stream restart files that only exist for performance reasons.
 Hierarchy
 ---------
 The hierarchy of data models, strdata, and streams also compartmentalize grids and fields. In CESM1.2, data models communicate with the coupler with fields on only the data model model grid (in CESM1.0 the data land model communicated with the coupler on two different grids, a land grid and a runoff grid). *Although for each strdata namelist, data is interpolated to a single model grid, each strdata namelist input can have multiple stream description files and each stream input file can contain data on a different grid*. The strdata module will gracefully read the different streams of input data and interpolate both spatially and temporally to the appropriate final model grid and model time. The text box below provides a schematic of the hierarchy
-
-
+```
   driver     :      call data land model
   data model :         data land model
   data model :           land_data               
@@ -59,22 +58,21 @@ The hierarchy of data models, strdata, and streams also compartmentalize grids a
   stream     :   filea_01   fileb_01  filec_01   
   stream     :     ...                  ...       
   stream     :   filea_04             filec_96   
+```
 
 Users will primarily setup different data model configurations through existing namelist settings. The *strdata and stream input options and format are identical for all data models*. The data model specific namelist has significant overlap between data models, but each data model has a slightly different set of input namelist variables and each model reads that namelist from a unique filename. The detailed namelist options for each data model will be described later, but each model will specify a filename or filenames for strdata namelist input and each strdata namelist will specify a set of stream input files.
 
-
 To continue with the above example, the following inputs would be consistent with the above figure. The data model namelist input file is hardwired to "dlnd_in" and in this case, the namelist would look something like
-
-
+```
 file="dlnd_in":
 &dlnd_nml
   lnd_in = 'dlnd_lnd_in'
   decomp = '1d'
 /
+```
 
 The lnd_in specifies the filenames associated with the strdata namelist input for the land and runoff data separately. The land and runoff strdata namelist would then look like
-
-
+```
 file="dlnd_lnd_in":
 &shr_strdata_nml
   dataMode   = 'CPLHIST'
@@ -86,10 +84,10 @@ file="dlnd_lnd_in":
                'interpb',
                'interpc'
 /
+```
 
 Three stream description files are then expected to be available, streama, streamb and streamc. Those files specify the input data filenames, input data grids, and input fields that are expected among other things. For instance, one of the stream description files might look like
-
-
+```
 <stream>
       <dataSource>
          GENERIC
@@ -129,6 +127,7 @@ Three stream description files are then expected to be available, streama, strea
          </fileNames>
       </domainInfo>
 </stream>
+```
 
 The stream files are not Fortran namelist format. Their format and options will be described later. In general, these examples of input files are not complete, but they do show the general hierarchy and feel of the data model input.
 
