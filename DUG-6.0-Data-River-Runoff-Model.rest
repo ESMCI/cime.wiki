@@ -14,5 +14,5 @@ Fields
 ------
 The pre-defined internal field names in the data river runoff model are as follows. In general, the stream input file should translate the input variable names into these names for use within the data river runoff model.
      =========       ========       =====
-   ``(/ "roff        ","ioff        "/)``
+     (/ "roff        ","ioff        "/)
      =========       ========       =====
