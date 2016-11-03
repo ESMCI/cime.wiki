@@ -146,10 +146,9 @@ The ``namelist_definition_datm.xml`` file defines all the namelist variables and
 1. Call **setup** OR **preview_namelists**.
 
 2. Copy the relevant description file from ``$CASEROOT/CaseDocs`` to ``$CASEROOT`` and pre-pend a "user_" string to the filename. Change the permission of the file to write. For example, assuming you are in **$CASEROOT**
-```
-   cp CaseDocs/datm.streams.txt.CLM_QIAN.Solar  user_datm.streams.txt.CLM_QIAN.Solar
-   chmod u+w user_datm.streams.txt.CLM_QIAN.Solar
-```
+
+  cp CaseDocs/datm.streams.txt.CLM_QIAN.Solar  user_datm.streams.txt.CLM_QIAN.Solar
+  chmod u+w user_datm.streams.txt.CLM_QIAN.Solar
 
 3.	      
    - Edit ``user_datm.streams.txt.CLM_QIAN.Solar`` with your desired changes.
