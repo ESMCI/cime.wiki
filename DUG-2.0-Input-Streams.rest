@@ -39,7 +39,7 @@ The following namelist are available with the strdata namelist.
 - taxMode - time interpolation mode
 - dtlimit - delta time axis limit
 
-The set of shr_strdata_nml namelist keywords are the same for all data models. As a result, any of the data model namelist documentation can be used to view a full description. For example, see stream specific namelist settings.
+The set of shr_strdata_nml namelist keywords are the same for all data models. As a result, any of the data model namelist documentation can be used to view a full description. For example, see `stream specific namelist settings <http://www.cesm.ucar.edu/models/cesm2.0/cesm/doc/modelnl/nl_datm.html#stream>`_.
 
 ------------------------------
 Specifying What Streams to Use
@@ -183,7 +183,7 @@ fileNames
    The list of data files to use. If there is more than one file, the files must be in chronological order, that is, the dates in time axis of the first file are before the dates in the time axis of the second file.
 
 tInterpAlgo
-   The option is obsolete and no longer performs a function. Control of the time interpolation algorithm is in the strdata namelists, tinterp_algo and taxMode .
+   The option is obsolete and no longer performs a function. Control of the time interpolation algorithm is in the strdata namelists, `tinterp_algo and taxMode <http://www.cesm.ucar.edu/models/cesm2.0/data8/cesm/doc/modelnl/nl_datm.html#stream>`_.
 
 offset
    The offset allows a user to shift the time axis of a data stream by a fixed and constant number of seconds. For instance, if a data set contains daily average data with timestamps for the data at the end of the day, it might be appropriate to shift the time axis by 12 hours so the data is taken to be at the middle of the day instead of the end of the day. This feature supports only simple shifts in seconds as a way of correcting input data time axes without having to modify the input data time axis manually. This feature does not support more complex shifts such as end of month to mid-month. But in conjunction with the time interpolation methods in the strdata input, hopefully most user needs can be accommodated with the two settings. Note that a positive offset advances the input data time axis forward by that number of seconds.
