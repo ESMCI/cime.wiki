@@ -150,6 +150,7 @@ The ``namelist_definition_datm.xml`` file defines all the namelist variables and
    cp CaseDocs/datm.streams.txt.CLM_QIAN.Solar  user_datm.streams.txt.CLM_QIAN.Solar
    chmod u+w user_datm.streams.txt.CLM_QIAN.Solar
 ```
+
 3.	      
    - Edit ``user_datm.streams.txt.CLM_QIAN.Solar`` with your desired changes.
 
