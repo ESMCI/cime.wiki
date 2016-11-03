@@ -136,9 +136,9 @@ The *stream description file* is not a Fortran namelist, but a locally built xml
 
 In CESM1.2, each data model's **build-namelist** utility (e.g. models/atm/datm/bld/build-namelist) automatically generates these stream description files. The directory contents of each data model will look like the following (using DATM as an example)
 ```
-models/atm/datm/bld/build-namelist
-models/atm/datm/bld/namelist_files/namelist_definition_datm.xml
-models/atm/datm/bld/namelist_files/namelist_defaults_datm.xml
+models//atm//datm//bld//build-namelist
+models//atm//datm//bld//namelist_files//namelist_definition_datm.xml
+models//atm//datm//bld//namelist_files//namelist_defaults_datm.xml
 ```    
 
 
