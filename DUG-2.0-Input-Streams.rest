@@ -135,11 +135,11 @@ Stream Description File
 The *stream description file* is not a Fortran namelist, but a locally built xml-like parsing implementation. Sometimes it is called a "stream dot-text file" because it has a ".txt." in the filename. Stream description files contain data that specifies the names of the fields in the stream, the names of the input data files, and the file system directory where the data files are located. In addition, a few other options are available such as the time axis offset parameter.
 
 In CESM1.2, each data model's **build-namelist** utility (e.g. models/atm/datm/bld/build-namelist) automatically generates these stream description files. The directory contents of each data model will look like the following (using DATM as an example)
-
+```
 models/atm/datm/bld/build-namelist
 models/atm/datm/bld/namelist_files/namelist_definition_datm.xml
 models/atm/datm/bld/namelist_files/namelist_defaults_datm.xml
-    
+```    
 
 The ``namelist_definition_datm.xml`` file defines all the namelist variables and associated groups. The ``namelist_defaults_datm.xml`` provides the out of the box settings for the target data model and target stream. **build-namelist** utilizes these two files to construct the stream files for the given compset settings. You can modify the generated stream files for your particular needs by doing the following:
 
