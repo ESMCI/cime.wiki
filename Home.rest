@@ -1,2 +1,2 @@
-- CPLUG
-- DUG
+- CPLUG | Coupler 7 User's Guide
+- DUG | Data Models User's Guide
