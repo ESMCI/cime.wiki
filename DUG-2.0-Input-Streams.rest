@@ -17,8 +17,10 @@ There are two main categories of information that the data models need to know a
 - data that describes the stream data -- meta-data about the inherent properties of the data itself -- things that cannot be changed by a user.
 
 Generally, information about what streams a user wants to use and how to use them is input via the strdata ("stream data") Fortran namelist, while meta-data that describes the stream data itself is found in an xml-like text file called a "stream description file."
-Stream Data
 
+-----------
+Stream Data
+-----------
 The *strdata* (short for "stream data") input is set via a fortran namelist called shr_strdata_nml. That namelist, the strdata datatype, and the methods are contained in the share source code file, models/csm_share/shr/shr_strdata_mod.F90. In general, strdata input defines an array of input streams and operations to perform on those streams. Therefore, many namelist inputs are arrays of character strings. Different variable of the same index are associated. For instance, mapalgo(1) spatial interpolation will be performed between streams(1) and the target domain.
 
 The following namelist are available with the strdata namelist.
