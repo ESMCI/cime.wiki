@@ -5,11 +5,11 @@
 - `2.1 General Overview <https://github.com/erika72/cime/wiki/CPLUG-2.1-General-Overview>`_
 - `2.2 Design Discussion <https://github.com/erika72/cime/wiki/CPLUG-2.2-Design-Discussion>`_
 
-   - `2.2.1 Overview <https://github.com/erika72/cime/wiki/CPLUG-2.2-Design-Discussion#overview>`_
-   - `2.2.2 Sequencing and Concurrency <https://github.com/erika72/cime/wiki/CPLUG-2.2-Design-Discussion#sequencing-and-concurrency>`_
-   - `2.2.3 Component Interfaces <>`_
-   - `2.2.4 MCT, The Model Coupling Toolkit <>`_
-   - `2.2.5 Memory, Parallel IO, and Performance <>`_
+  - `2.2.1 Overview <https://github.com/erika72/cime/wiki/CPLUG-2.2-Design-Discussion#overview>`_
+  - `2.2.2 Sequencing and Concurrency <https://github.com/erika72/cime/wiki/CPLUG-2.2-Design-Discussion#sequencing-and-concurrency>`_
+  - `2.2.3 Component Interfaces <>`_
+  - `2.2.4 MCT, The Model Coupling Toolkit <>`_
+  - `2.2.5 Memory, Parallel IO, and Performance <>`_
 
 `3.0 CPLUG Implementation <https://github.com/erika72/cime/wiki/CPLUG-3.0-Implementation>`_
 
