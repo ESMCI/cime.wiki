@@ -1,25 +1,25 @@
-1.0 CPLUG Introduction
+`1.0 CPLUG Introduction <https://github.com/erika72/cime/wiki/CPLUG-1.0-Introduction>`_
 
-2.0 CPLUG User Guide
+`2.0 CPLUG User Guide <https://github.com/erika72/cime/wiki/CPLUG-2.0-User-Guide>`_
 
-- 2.1 General Overview
-- 2.2 Design Discussion
-- 2.3 Overview
-- 2.4 Sequencing and Concurrency
-- 2.5 Component Interfaces
-- 2.6 MCT, The Model Coupling Toolkit
-- 2.7 Memory, Parallel IO, and Performance
+- `2.1 General Overview <https://github.com/erika72/cime/wiki/CPLUG-2.1-General-Overview>`_
+- `2.2 Design Discussion <https://github.com/erika72/cime/wiki/CPLUG-2.2-Design-Discussion>`_
+- `2.3 Overview <https://github.com/erika72/cime/wiki/CPLUG-2.2-Design-Discussion#overview>`_
+- `2.4 Sequencing and Concurrency <https://github.com/erika72/cime/wiki/CPLUG-2.2-Design-Discussion#sequencing-and-concurrency>`_
+- `2.5 Component Interfaces <>`_
+- `2.6 MCT, The Model Coupling Toolkit <>`_
+- `2.7 Memory, Parallel IO, and Performance <>`_
 
-3.0 CPLUG Implementation
+`3.0 CPLUG Implementation <https://github.com/erika72/cime/wiki/CPLUG-3.0-Implementation>`_
 
-- 3.1 Time Management
-- 3.2 Grids
-- 3.3 Initialization
-- 3.4 MCT and ESMF Coupling Interfaces
-- 3.5 Driver Threading Control
-- 3.6 The bit-for-bit (BFB) Flag
-- 3.7 History and Restart Files
-- 3.8 Budget Setup and Computation
-- 3.9 Multi-Instance Implementation
+- `3.1 Time Management <https://github.com/erika72/cime/wiki/CPLUG-3.1-Time-Management>`_
+- `3.2 Grids <https://github.com/erika72/cime/wiki/CPLUG-3.2-Grids>`_
+- `3.3 Initialization <https://github.com/erika72/cime/wiki/CPLUG-3.3-Initialization>`_
+- `3.4 MCT and ESMF Coupling Interfaces <https://github.com/erika72/cime/wiki/CPLUG-3.4-MCT-and-ESMF-Coupling-Interfaces>`_
+- `3.5 Driver Threading Control <https://github.com/erika72/cime/wiki/CPLUG-3.5-Driver-Threading-Control>`_
+- `3.6 The bit-for-bit (BFB) Flag <https://github.com/erika72/cime/wiki/CPLUG-3.6-The-bit-for-bit-(BFB)-Flag>`_
+- `3.7 History and Restart Files <https://github.com/erika72/cime/wiki/CPLUG-3.7-History-and-Restart-Files>`_
+- `3.8 Budget Setup and Computation <https://github.com/erika72/cime/wiki/CPLUG-3.8-Budget-Setup-and-Computation>`_
+- `3.9 Multi-Instance Implementation <https://github.com/erika72/cime/wiki/CPLUG-3.9-Multi-Instance-Implementation>`_
 
-4.0 CPLUG Namelist
+`4.0 CPLUG Namelist <https://github.com/erika72/cime/wiki/CPLUG-4.0-Namelist>`_
