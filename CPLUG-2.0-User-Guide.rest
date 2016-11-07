@@ -1,2 +1,2 @@
-- 2.1 General Overview
-- 2.2 Design Discussion
+- `2.1 General Overview <https://github.com/erika72/cime/wiki/CPLUG-2.1-General-Overview>`_
+- `2.2 Design Discussion <https://github.com/erika72/cime/wiki/CPLUG-2.2-Design-Discussion>`_
