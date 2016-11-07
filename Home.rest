@@ -1,2 +1,2 @@
-- CPLUG | Coupler 7 User's Guide
+- `CPLUG | Coupler 7 User's Guide <https://github.com/erika72/cime/wiki/CPLUG-0.0-Table-of-Contents>`_
 - DUG | Data Models User's Guide
