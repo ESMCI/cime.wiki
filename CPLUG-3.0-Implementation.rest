@@ -8,4 +8,4 @@ Table of Contents
 - `3.6 The bit-for-bit (BFB) Flag <https://github.com/erika72/cime/wiki/CPLUG-3.6-The-bit-for-bit-(BFB)-Flag>`_
 - `3.7 History and Restart Files <https://github.com/erika72/cime/wiki/CPLUG-3.7-History-and-Restart-Files>`_
 - `3.8 Budget Setup and Computation <https://github.com/erika72/cime/wiki/CPLUG-3.8-Budget-Setup-and-Computation>`_
-- `3.9 Multi-Instance Implementation <https://github.com/erika72/cime/wiki/CPLUG-3.9-Multi-Instance-Implementation>`_n
+- `3.9 Multi-Instance Implementation <https://github.com/erika72/cime/wiki/CPLUG-3.9-Multi-Instance-Implementation>`_
