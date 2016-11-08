@@ -1,4 +1,4 @@
-.. image:: nav-cesm-ug.png?raw=true
+.. image:: https://github.com/ESMCI/cime/blob/master/ncar-cesm-ug.png?raw=true
    align: left
 
 CIME User's Guide
