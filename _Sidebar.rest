@@ -4,7 +4,7 @@
 
 `CIME Developer's Guide <CIME-Developers-Guide>`_
 
-`Coupler User's Guide <Coupler-Uesrs-Guide>`_
+`Coupler User's Guide <Coupler-Users-Guide>`_
 
 `Data Models User's Guide <Data-Models-Users-Guide>`_
 
