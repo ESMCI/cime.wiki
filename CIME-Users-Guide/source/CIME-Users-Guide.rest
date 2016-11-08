@@ -1,4 +1,4 @@
-.. image:: /cime/blob/master/nav-cesm-ug.png?raw=true
+.. image:: nav-cesm-ug.png?raw=true
    align: left
 
 CIME User's Guide
