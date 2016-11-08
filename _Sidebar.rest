@@ -4,9 +4,9 @@
 
 `CIME Developer's Guide <CIME-Developers-Guide>`_
 
-`Coupler User's Guide <Coupler-Users-Guide>`_
+`Coupler User's Guide <CPLUG-0.0-Table-of-Contents>`_
 
-`Data Models User's Guide <Data-Models-Users-Guide>`_
+`Data Models User's Guide <DUG-0.0-Table-of-Contents>`_
 
 `What's New in CESM2.0 <CESM.2.0-Whats-New>`_
 

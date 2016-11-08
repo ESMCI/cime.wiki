@@ -1,2 +1,14 @@
-- `CPLUG | Coupler 7 User's Guide <https://github.com/erika72/cime/wiki/CPLUG-0.0-Table-of-Contents>`_
-- `DUG | Data Models User's Guide <https://github.com/erika72/cime/wiki/DUG-0.0-Table-of-Contents>`_
+Welcome to the ESMCI/CIME wiki! 
+
+This Github repository is used for joint development of the Common Infrastructure for Modeling the Earth (CIME).
+
+CIME is pronounced 'seem'.
+
+This wiki contains CIME documentation for Users and Developers.
+
+This also has other pages relevant to CIME development.
+
+Contents are in the sidebar ->
+
+See [Editing this WIki](Editing-this-Wiki)
+
