@@ -1,4 +1,4 @@
-.. image:: https://github.com/ESMCI/cime/blob/master/nav-cesm-ug.png?raw=true
+.. image:: http://www.cesm.ucar.edu/models/cesm2.0/cime/images/nav-cesm-ug.png?raw=true
    align: left
 
 CIME User's Guide
