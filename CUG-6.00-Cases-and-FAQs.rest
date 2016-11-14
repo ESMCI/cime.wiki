@@ -1,6 +1,6 @@
 - `BASICS: A basic example <CUG-6.01-BASICS-A-basic-example>`_
 - `BASICS: How do I set up a branch or hybrid run? <CUG-6.02-BASICS-How-do-I-set-up-a-branch-or-hybrid-run>`_
-- `BASICS: What calendars are supported in CESM? <CUG-6.03-BASICS-What-calendars-are-supported-in-CESM>`_
+- `BASICS: What calendars are supported in CESM? <CUG-6.03-BASICS-What-calendars-are-supported-in-CIME>`_
 - `BASICS: How do I change processor counts and component layouts on processors? <CUG-6.04-BASICS-How-do-I-change-processor-counts-and-component-layouts-on-processors>`_
 - `BASICS: What are CESM xml variables and CESM environment variables? <CUG-6.05-BASICS-What-are-CESM-xml-variables-and-CESM-environment-variables>`_
 - `BASICS: How do I modify the value of CESM xml variables? <CUG-6.06-BASICS-How-do-I-modify-the-value-of-CESM-xml-variables>`_
