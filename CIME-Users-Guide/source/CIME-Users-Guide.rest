@@ -29,7 +29,7 @@ CIME User's Guide
   - CESM specific grids (pointer to a table)
   - ACME specific grids (pointer to a table)
 
-- `CIME supported machines <CUG-1.04-CIME-supported-machines>`_
+- `CIME supported machines <CUG-1.04-supported-machines>`_
 
   - CESM supported machines (pointer to a table)
   - ACME supported machines (pointer to a table)
