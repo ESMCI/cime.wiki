@@ -22,4 +22,4 @@
 - `EXPERTS 6.22: How do I add a new user-defined component set? <CUG-6.22-EXPERTS-How-do-I-add-a-new-user-defined-component-set>`_
 - `EXPERTS 6.23: How do I add a new user-defined grid? <CUG-6.23-EXPERTS-How-do-I-add-a-new-user-defined-grid>`_
 - `EXPERTS 6.24: How do I carry out data assimilation using CAM and DART? <CUG-6.24-EXPERTS-How-do-I-carry-out-data-assimilation-using-CAM-and-DART>`_
-- `EXPERTS 6.25: How do I add a new CESM model component? <CUG-6.25-EXPERTS-How-do-I-add-a-new-CESM-model-component>`_
+- `EXPERTS 6.25: How do I add a new CESM model component? <CUG-6.25-EXPERTS-How-do-I-add-a-new-CIME-model-component>`_
