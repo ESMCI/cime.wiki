@@ -103,13 +103,13 @@ CIME User's Guide
 - `BASICS: How do I set up a branch or hybrid run? <CUG-6.02-BASICS-How-do-I-set-up-a-branch-or-hybrid-run>`_
 - `BASICS: What calendars are supported in CIME? <CUG-6.03-BASICS-What-calendars-are-supported-in-CIME>`_
 - `BASICS: How do I change processor counts and component layouts on processors? <CUG-6.04-BASICS-How-do-I-change-processor-counts-and-component-layouts-on-processors>`_
-- `BASICS: What are CIME xml variables and CIME environment variables? <CUG-6.04-BASICS-How-do-I-change-processor-counts-and-component-layouts-on-processors>`_
-- `BASICS: How do I modify the value of CIME xml variables? <CUG-6.05-BASICS-What-are-CIME-xml-variables-and-CIME-environment-variables>`_
-- `BASICS: Why aren't my $CASEROOT xml variable changes working? <CUG-6.06-BASICS-How-do-I-modify-the-value-of-CIME-xml-variables>`_
-- `BASICS: How do I run multiple cases all using a single executable? <CUG-6.07-BASICS-Why-aren't-my-$CASEROOT-xml-variable-changes-working>`_
-- `BASICS: How do I use the ESMF library and ESMF interfaces? <CUG-6.08-BASICS-How-do-I-run-multiple-cases-all-using-a-single-executable>`_
-- `BASICS: Why is there file locking and how does it work? <CUG-6.09-BASICS-How-do-I-use-the-ESMF-library-and-ESMF-interfaces>`_
-- `BASICS: What are the directories and files in my case directory? <CUG-6.10-BASICS-Why-is-there-file-locking-and-how-does-it-work>`_
+- `BASICS: What are CIME xml variables and CIME environment variables? <CUG-6.05-BASICS-What-are-CIME-xml-variables-and-CIME-environment-variables>`_
+- `BASICS: How do I modify the value of CIME xml variables? <CUG-6.06-BASICS-How-do-I-modify-the-value-of-CIME-xml-variables>`_
+- `BASICS: Why aren't my $CASEROOT xml variable changes working? <CUG-6.07-BASICS-Why-arent-my-CASEROOT-xml-variable-changes-working>`_
+- `BASICS: How do I run multiple cases all using a single executable? <CUG-6.08-BASICS-How-do-I-run-multiple-cases-all-using-a-single-executable>`_
+- `BASICS: How do I use the ESMF library and ESMF interfaces? <CUG-6.09-BASICS-How-do-I-use-the-ESMF-library-and-ESMF-interfaces>`_
+- `BASICS: Why is there file locking and how does it work? <CUG-6.10-BASICS-Why-is-there-file-locking-and-how-does-it-work>`_
+- `BASICS: What are the directories and files in my case directory? <CUG-6.11-BASICS-What-are-the-directories-and-files-in-my-case-directory>`_
 - `IO: What is pio? <CUG-6.12-IO-What-is-pio>`_
 - `IO: How do I use pnetcdf? <CUG-6.13-IO-How-do-I-use-pnetcdf>`_
 - `CAM: How do I customize CAM output fields? <CUG-6.14-CAM-How-do-I-customize-CAM-output-fields>`_
