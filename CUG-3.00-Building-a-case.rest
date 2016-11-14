@@ -1,4 +1,4 @@
-`How do I build my model? <CUG-3.01-How-do-I-build-my-model%3F>`_
+`How do I build my model? <CUG-3.01-How-do-I-build-my-model>`_
 -------------------------
 
 `Input data <CUG-3.02-Input-Data>`_
