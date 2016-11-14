@@ -1,0 +1,17 @@
+`How to create a new case <CUG-2.01-How-to-create-a-new-case>`_
+-------------------------
+- `New Component Set Naming Convention <CUG-2.01-How-to-create-a-new-case#new-component-set-naming-convention>`_
+- `New Overall Model Grid Naming Convention <CUG-2.01-How-to-create-a-new-case#new-overall-model-grid-naming-convention>`_
+- `Using create_newcase <CUG-2.01-How-to-create-a-new-case#using-create_newcase>`_
+
+`How to set up a case and customize the PE layout <CUG-2.02-How-to-set-up-a-case-and-customize-the-PE-layout>`_
+-------------------------------------------------
+- `Calling case.setup <CUG-2.02-How-to-set-up-a-case-and-customize-the-PE-layout#calling-cesm_setup>`_
+- `Changing the PE layout <CUG-2.02-How-to-set-up-a-case-and-customize-the-PE-layout#changing-the-pe-layout>`_
+
+`Multi-instance component functionality <CUG-2.03-Multi-instance-component-functionality>`_
+---------------------------------------
+`Modifying an xml file <CUG-2.04-Modifying-an-xml-file>`_
+----------------------
+`Cloning a case (Experts only) <CUG-2.05-Cloning-a-case-(Experts-only)>`_
+------------------------------
