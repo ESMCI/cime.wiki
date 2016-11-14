@@ -3,7 +3,7 @@
 - `BASICS: What calendars are supported in CESM? <CUG-6.03-BASICS-What-calendars-are-supported-in-CIME>`_
 - `BASICS: How do I change processor counts and component layouts on processors? <CUG-6.04-BASICS-How-do-I-change-processor-counts-and-component-layouts-on-processors>`_
 - `BASICS: What are CESM xml variables and CESM environment variables? <CUG-6.05-BASICS-What-are-CIME-xml-variables-and-CIME-environment-variables>`_
-- `BASICS: How do I modify the value of CESM xml variables? <CUG-6.06-BASICS-How-do-I-modify-the-value-of-CESM-xml-variables>`_
+- `BASICS: How do I modify the value of CESM xml variables? <CUG-6.06-BASICS-How-do-I-modify-the-value-of-CIME-xml-variables>`_
 - `BASICS: Why aren't my $CASEROOT xml variable changes working? <CUG-6.07-BASICS-Why-arent-my-CASEROOT-xml-variable-changes-working>`_
 - `BASICS: How do I run multiple cases all using a single executable?  <CUG-6.08-BASICS-How-do-I-run-multiple-cases-all-using-a-single-executable>`_
 - `BASICS: How do I use the ESMF library and ESMF interfaces? <CUG-6.09-BASICS-How-do-I-use-the-ESMF-library-and-ESMF-interfaces>`_
