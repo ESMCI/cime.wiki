@@ -1,6 +1,6 @@
 `Home <Home>`_
 
-`CIME User's Guide <CIME-Users-Guide>`_
+`CIME User's Guide <CUG-0.0-CIME-Users-Guide>`_
 
 `CIME Developer's Guide <CIME-Developers-Guide>`_
 
