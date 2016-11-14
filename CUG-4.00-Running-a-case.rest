@@ -9,7 +9,7 @@
 - `Model timing data <CUG-4.02-Load-balancing-a-case#model-timing-data>`_
 - `Using model timing data <CUG-4.02-Load-balancing-a-case#using-model-timing-data>`_
 
-`How do I run a case? <CUG-4.03-How-do-I-run-a-case%3F>`_
+`How do I run a case? <CUG-4.03-How-do-I-run-a-case>`_
 ---------------------
 - `Setting the time limits <CUG-4.03-How-do-I-run-a-case%3F#setting-the-time-limits>`_
 - `Submitting the run <CUG-4.03-How-do-I-run-a-case%3F#submitting-the-run>`_
