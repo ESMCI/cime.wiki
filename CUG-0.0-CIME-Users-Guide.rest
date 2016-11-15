@@ -58,37 +58,37 @@ CIME User's Guide
 - `2.4 Modifying an xml file <CUG-2.4-Modifying-an-xml-file>`_
 - `2.5 Cloning a case (Experts only) <CUG-2.5-Cloning-a-case-(Experts-only)>`_
 
-`3. Building a case <CUG-3.00-Building-a-case>`_
+`3. Building a case <CUG-3.0-Building-a-case>`_
 ---------------------------
-- `3.1 How do I build my model? <CUG-3.01-How-do-I-build-my-model>`_
-- `3.2 Input data <CUG-3.02-Input-Data>`_
+- `3.1 How do I build my model? <CUG-3.1-How-do-I-build-my-model>`_
+- `3.2 Input data <CUG-3.2-Input-Data>`_
 
-  - `3.2.1 User-created input data <CUG-3.02-Input-Data#user-created-input-data>`_
-  - `3.2.2 Using the input data server <CUG-3.02-Input-Data#using-the-input-data-server>`_
+  - `3.2.1 User-created input data <CUG-3.2-Input-Data#user-created-input-data>`_
+  - `3.2.2 Using the input data server <CUG-3.2-Input-Data#using-the-input-data-server>`_
 
-- `3.3 Rebuilding the model <CUG-3.03-Rebuilding-the-model>`_
+- `3.3 Rebuilding the model <CUG-3.3-Rebuilding-the-model>`_
 
-`4. Running a case <CUG-4.00-Running-a-case>`_
+`4. Running a case <CUG-4.0-Running-a-case>`_
 --------------------------
-- `4.1 Customizing runtime settings <CUG-4.01-Customizing-runtime-settings>`_
+- `4.1 Customizing runtime settings <CUG-4.1-Customizing-runtime-settings>`_
 
-  - `4.1.1 Controlling starting, stopping and restarting a run <CUG-4.01-Customizing-runtime-settings#controlling-starting-stopping-and-restarting-a-run>`_
-  - `4.1.2 Customizing component-specific namelist settings <CUG-4.01-Customizing-runtime-settings#customizing-component-specific-namelist-settings>`_
-  - `4.1.3 Controlling output data <CUG-4.01-Customizing-runtime-settings#controlling-output-data>`_
+  - `4.1.1 Controlling starting, stopping and restarting a run <CUG-4.1-Customizing-runtime-settings#controlling-starting-stopping-and-restarting-a-run>`_
+  - `4.1.2 Customizing component-specific namelist settings <CUG-4.1-Customizing-runtime-settings#customizing-component-specific-namelist-settings>`_
+  - `4.1.3 Controlling output data <CUG-4.1-Customizing-runtime-settings#controlling-output-data>`_
 
-- `4.2 Load balancing a case <CUG-4.02-Load-balancing-a-case>`_
+- `4.2 Load balancing a case <CUG-4.2-Load-balancing-a-case>`_
 
-  - `4.2.1 Model timing data <CUG-4.02-Load-balancing-a-case#model-timing-data>`_
-  - `4.2.2 Using model timing data <CUG-4.02-Load-balancing-a-case#using-model-timing-data>`_
+  - `4.2.1 Model timing data <CUG-4.2-Load-balancing-a-case#model-timing-data>`_
+  - `4.2.2 Using model timing data <CUG-4.2-Load-balancing-a-case#using-model-timing-data>`_
 
-- `4.3 How do I run a case? <CUG-4.03-How-do-I-run-a-case>`_
+- `4.3 How do I run a case? <CUG-4.0-How-do-I-run-a-case>`_
 
-  - `4.3.1 Setting the time limits <CUG-4.03-How-do-I-run-a-case#setting-the-time-limits>`_
-  - `4.3.2 Submitting the run <CUG-4.03-How-do-I-run-a-case#submitting-the-run>`_
-  - `4.3.3 Restarting a run <CUG-4.03-How-do-I-run-a-case#restarting-a-run>`_
-  - `4.3.4 Data flow during a model run <CUG-4.03-How-do-I-run-a-case#data-flow-during-a-model-run>`_
+  - `4.3.1 Setting the time limits <CUG-4.3-How-do-I-run-a-case#setting-the-time-limits>`_
+  - `4.3.2 Submitting the run <CUG-4.3-How-do-I-run-a-case#submitting-the-run>`_
+  - `4.3.3 Restarting a run <CUG-4.3-How-do-I-run-a-case#restarting-a-run>`_
+  - `4.3.4 Data flow during a model run <CUG-4.3-How-do-I-run-a-case#data-flow-during-a-model-run>`_
 
-- `4.4 Testing a case <CUG-4.04-Testing-a-case>`_
+- `4.4 Testing a case <CUG-4.4-Testing-a-case>`_
 
 `5. Porting and Validating CIME on a new platform <CUG-5.00-Porting-and-Validating-CIME-on-a-new-platform>`_
 -----------------------------------------------------------
