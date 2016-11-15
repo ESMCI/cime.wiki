@@ -1,11 +1,11 @@
-`How do I build my model? <CUG-3.01-How-do-I-build-my-model>`_
+`3.1 How do I build my model? <CUG-3.01-How-do-I-build-my-model>`_
 -------------------------
 
-`Input data <CUG-3.02-Input-Data>`_
+`3.2 Input data <CUG-3.02-Input-Data>`_
 -----------
 
-- `User-created input data <CUG-3.02-Input-Data#user-created-input-data>`_
-- `Using the input data server <CUG-3.02-Input-Data#using-the-input-data-server>`_
+- `3.2.1 User-created input data <CUG-3.02-Input-Data#user-created-input-data>`_
+- `3.2.2 Using the input data server <CUG-3.02-Input-Data#using-the-input-data-server>`_
 
-`Rebuilding the model <CUG-3.03-Rebuilding-the-model>`_
+`3.3 Rebuilding the model <CUG-3.03-Rebuilding-the-model>`_
 ---------------------
