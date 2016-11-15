@@ -1,25 +1,25 @@
-- `BASICS 6.1: A basic example <CUG-6.1-BASICS-A-basic-example>`_
-- `BASICS 6.2: How do I set up a branch or hybrid run? <CUG-6.2-BASICS-How-do-I-set-up-a-branch-or-hybrid-run>`_
-- `BASICS 6.3: What calendars are supported in CESM? <CUG-6.3-BASICS-What-calendars-are-supported-in-CIME>`_
-- `BASICS 6.4: How do I change processor counts and component layouts on processors? <CUG-6.4-BASICS-How-do-I-change-processor-counts-and-component-layouts-on-processors>`_
-- `BASICS 6.5: What are CIME xml variables and CIME environment variables? <CUG-6.5-BASICS-What-are-CIME-xml-variables-and-CIME-environment-variables>`_
-- `BASICS 6.6: How do I modify the value of CIME xml variables? <CUG-6.6-BASICS-How-do-I-modify-the-value-of-CIME-xml-variables>`_
-- `BASICS 6.7: Why aren't my $CASEROOT xml variable changes working? <CUG-6.7-BASICS-Why-arent-my-CASEROOT-xml-variable-changes-working>`_
-- `BASICS 6.8: How do I run multiple cases all using a single executable?  <CUG-6.8-BASICS-How-do-I-run-multiple-cases-all-using-a-single-executable>`_
-- `BASICS 6.9: How do I use the ESMF library and ESMF interfaces? <CUG-6.9-BASICS-How-do-I-use-the-ESMF-library-and-ESMF-interfaces>`_
-- `BASICS 6.10: Why is there file locking and how does it work? <CUG-6.10-BASICS-Why-is-there-file-locking-and-how-does-it-work>`_
-- `BASICS 6.11: What are the directories and files in my case directory? <CUG-6.11-BASICS-What-are-the-directories-and-files-in-my-case-directory>`_
-- `IO 6.12: What is pio? <CUG-6.12-IO-What-is-pio>`_
-- `IO 6.13: How do I use pnetcdf? <CUG-6.13-IO-How-do-I-use-pnetcdf>`_
-- `CAM 6.14: How do I customize CAM output fields? <CUG-6.14-CAM-How-do-I-customize-CAM-output-fields>`_
-- `CAM 6.15: How do I customize CAM forcings? <CUG-6.15-CAM-How-do-I-customize-CAM-forcings>`_
-- `CAM/CLM 6.16: How do I change history file output frequency and content for CAM and CLM during a run? <CUG-6.16-CAM-CLM-How-do-I-change-history-file-output-frequency-and-content-for-CAM-and-CLM-during-a-run>`_
-- `CAM 6.17: How do I use B compset history output to create SST/ICE data files to drive an F compset? <CUG-6.17-CAM-How-do-I-use-B-compset-history-output-to-create-SST-ICE-data-files-to-drive-an-F-compset>`_
-- `POP/CICE 6.18: How are CICE and POP decompositions set and how do I override them? <CUG-6.18-POP-CICE-How-are-CICE-and-POP-decompositions-set-and-how-do-I-override-them>`_
-- `POP 6.19: How do I initialize POP2 with a spun-up initial condition? <CUG-6.19-POP-How-do-I-initialize-POP2-with-a-spun-up-initial-condition>`_
-- `DRIVER 6.20: Is there more information about the coupler/driver implementation? <CUG-6.20-DRIVER-Is-there-more-information-about-the-coupler-driver-implementation>`_
-- `DRIVER 6.21: How do I pass in new fields between components? <CUG-6.21-DRIVER-How-do-I-pass-in-new-fields-between-components>`_
-- `EXPERTS 6.22: How do I add a new user-defined component set? <CUG-6.22-EXPERTS-How-do-I-add-a-new-user-defined-component-set>`_
-- `EXPERTS 6.23: How do I add a new user-defined grid? <CUG-6.23-EXPERTS-How-do-I-add-a-new-user-defined-grid>`_
-- `EXPERTS 6.24: How do I carry out data assimilation using CAM and DART? <CUG-6.24-EXPERTS-How-do-I-carry-out-data-assimilation-using-CAM-and-DART>`_
-- `EXPERTS 6.25: How do I add a new CESM model component? <CUG-6.25-EXPERTS-How-do-I-add-a-new-CIME-model-component>`_
+- `6.1 BASICS: A basic example <CUG-6.1-BASICS-A-basic-example>`_
+- `6.2 BASICS: How do I set up a branch or hybrid run? <CUG-6.2-BASICS-How-do-I-set-up-a-branch-or-hybrid-run>`_
+- `6.3 BASICS: What calendars are supported in CESM? <CUG-6.3-BASICS-What-calendars-are-supported-in-CIME>`_
+- `6.4 BASICS: How do I change processor counts and component layouts on processors? <CUG-6.4-BASICS-How-do-I-change-processor-counts-and-component-layouts-on-processors>`_
+- `6.5 BASICS: What are CIME xml variables and CIME environment variables? <CUG-6.5-BASICS-What-are-CIME-xml-variables-and-CIME-environment-variables>`_
+- `6.6 BASICS: How do I modify the value of CIME xml variables? <CUG-6.6-BASICS-How-do-I-modify-the-value-of-CIME-xml-variables>`_
+- `6.7 BASICS: Why aren't my $CASEROOT xml variable changes working? <CUG-6.7-BASICS-Why-arent-my-CASEROOT-xml-variable-changes-working>`_
+- `6.8 BASICS: How do I run multiple cases all using a single executable?  <CUG-6.8-BASICS-How-do-I-run-multiple-cases-all-using-a-single-executable>`_
+- `6.9 BASICS: How do I use the ESMF library and ESMF interfaces? <CUG-6.9-BASICS-How-do-I-use-the-ESMF-library-and-ESMF-interfaces>`_
+- `6.10BASICS: Why is there file locking and how does it work? <CUG-6.10-BASICS-Why-is-there-file-locking-and-how-does-it-work>`_
+- `6.11 BASICS: What are the directories and files in my case directory? <CUG-6.11-BASICS-What-are-the-directories-and-files-in-my-case-directory>`_
+- `6.12IO: What is pio? <CUG-6.12-IO-What-is-pio>`_
+- `6.13 IO: How do I use pnetcdf? <CUG-6.13-IO-How-do-I-use-pnetcdf>`_
+- `6.14 CAM: How do I customize CAM output fields? <CUG-6.14-CAM-How-do-I-customize-CAM-output-fields>`_
+- `6.15 CAM: How do I customize CAM forcings? <CUG-6.15-CAM-How-do-I-customize-CAM-forcings>`_
+- `6.16 CAM/CLM: How do I change history file output frequency and content for CAM and CLM during a run? <CUG-6.16-CAM-CLM-How-do-I-change-history-file-output-frequency-and-content-for-CAM-and-CLM-during-a-run>`_
+- `6.17 CAM: How do I use B compset history output to create SST/ICE data files to drive an F compset? <CUG-6.17-CAM-How-do-I-use-B-compset-history-output-to-create-SST-ICE-data-files-to-drive-an-F-compset>`_
+- `6.18 POP/CICE: How are CICE and POP decompositions set and how do I override them? <CUG-6.18-POP-CICE-How-are-CICE-and-POP-decompositions-set-and-how-do-I-override-them>`_
+- `6.19 POP: How do I initialize POP2 with a spun-up initial condition? <CUG-6.19-POP-How-do-I-initialize-POP2-with-a-spun-up-initial-condition>`_
+- `6.20 DRIVER: Is there more information about the coupler/driver implementation? <CUG-6.20-DRIVER-Is-there-more-information-about-the-coupler-driver-implementation>`_
+- `6.21 DRIVER: How do I pass in new fields between components? <CUG-6.21-DRIVER-How-do-I-pass-in-new-fields-between-components>`_
+- `6.22EXPERTS: How do I add a new user-defined component set? <CUG-6.22-EXPERTS-How-do-I-add-a-new-user-defined-component-set>`_
+- `6.23 EXPERTS: How do I add a new user-defined grid? <CUG-6.23-EXPERTS-How-do-I-add-a-new-user-defined-grid>`_
+- `6.24 EXPERTS: How do I carry out data assimilation using CAM and DART? <CUG-6.24-EXPERTS-How-do-I-carry-out-data-assimilation-using-CAM-and-DART>`_
+- `6.25 EXPERTS: How do I add a new CESM model component? <CUG-6.25-EXPERTS-How-do-I-add-a-new-CIME-model-component>`_
