@@ -1,12 +1,12 @@
-- `BASICS 6.01: A basic example <CUG-6.01-BASICS-A-basic-example>`_
-- `BASICS 6.02: How do I set up a branch or hybrid run? <CUG-6.02-BASICS-How-do-I-set-up-a-branch-or-hybrid-run>`_
-- `BASICS 6.03: What calendars are supported in CESM? <CUG-6.03-BASICS-What-calendars-are-supported-in-CIME>`_
-- `BASICS 6.04: How do I change processor counts and component layouts on processors? <CUG-6.04-BASICS-How-do-I-change-processor-counts-and-component-layouts-on-processors>`_
-- `BASICS 6.05: What are CIME xml variables and CIME environment variables? <CUG-6.05-BASICS-What-are-CIME-xml-variables-and-CIME-environment-variables>`_
-- `BASICS 6.06: How do I modify the value of CIME xml variables? <CUG-6.06-BASICS-How-do-I-modify-the-value-of-CIME-xml-variables>`_
-- `BASICS 6.07: Why aren't my $CASEROOT xml variable changes working? <CUG-6.07-BASICS-Why-arent-my-CASEROOT-xml-variable-changes-working>`_
-- `BASICS 6.08: How do I run multiple cases all using a single executable?  <CUG-6.08-BASICS-How-do-I-run-multiple-cases-all-using-a-single-executable>`_
-- `BASICS 6.09: How do I use the ESMF library and ESMF interfaces? <CUG-6.09-BASICS-How-do-I-use-the-ESMF-library-and-ESMF-interfaces>`_
+- `BASICS 6.1: A basic example <CUG-6.1-BASICS-A-basic-example>`_
+- `BASICS 6.2: How do I set up a branch or hybrid run? <CUG-6.2-BASICS-How-do-I-set-up-a-branch-or-hybrid-run>`_
+- `BASICS 6.3: What calendars are supported in CESM? <CUG-6.3-BASICS-What-calendars-are-supported-in-CIME>`_
+- `BASICS 6.4: How do I change processor counts and component layouts on processors? <CUG-6.4-BASICS-How-do-I-change-processor-counts-and-component-layouts-on-processors>`_
+- `BASICS 6.5: What are CIME xml variables and CIME environment variables? <CUG-6.5-BASICS-What-are-CIME-xml-variables-and-CIME-environment-variables>`_
+- `BASICS 6.6: How do I modify the value of CIME xml variables? <CUG-6.6-BASICS-How-do-I-modify-the-value-of-CIME-xml-variables>`_
+- `BASICS 6.7: Why aren't my $CASEROOT xml variable changes working? <CUG-6.7-BASICS-Why-arent-my-CASEROOT-xml-variable-changes-working>`_
+- `BASICS 6.8: How do I run multiple cases all using a single executable?  <CUG-6.8-BASICS-How-do-I-run-multiple-cases-all-using-a-single-executable>`_
+- `BASICS 6.9: How do I use the ESMF library and ESMF interfaces? <CUG-6.9-BASICS-How-do-I-use-the-ESMF-library-and-ESMF-interfaces>`_
 - `BASICS 6.10: Why is there file locking and how does it work? <CUG-6.10-BASICS-Why-is-there-file-locking-and-how-does-it-work>`_
 - `BASICS 6.11: What are the directories and files in my case directory? <CUG-6.11-BASICS-What-are-the-directories-and-files-in-my-case-directory>`_
 - `IO 6.12: What is pio? <CUG-6.12-IO-What-is-pio>`_
