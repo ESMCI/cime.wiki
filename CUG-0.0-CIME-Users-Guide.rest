@@ -4,10 +4,10 @@
 CIME User's Guide
 =================
 
-`1. Introduction and Overview <CUG-1.00-Introduction-and-overview>`_
+`1.0 Introduction and Overview <CUG-1.00-Introduction-and-overview>`_
 -----------------------------
 
-- `What is CIME? <CUG-1.00-Introduction-and-overview#what-is-cime>`_
+- `1.0 What is CIME? <CUG-1.00-Introduction-and-overview#what-is-cime>`_
 
   - `Overview <CUG-1.00-Introduction-and-overview#overview>`_
   - `Where is CIME located? <CUG-1.00-Introduction-and-overview#where-is-cime-located>`_
