@@ -1,6 +1,0 @@
-`Troubleshooting create_newcase <CUG-8.01-Troubleshooting-create_newcase>`_
--------------------------------
-`Troubleshooting job submission problems <CUG-8.02-Troubleshooting-job-submission-problems>`_
-----------------------------------------
-`Additional Troubleshooting Information <CUG-8.04-Additional-Troubleshooting-Information>`_
----------------------------------------
