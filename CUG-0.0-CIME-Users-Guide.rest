@@ -137,7 +137,7 @@ CIME User's Guide
 -----------------------------
 - `8.1 Troubleshooting create_newcase <CUG-8.1-Troubleshooting-create_newcase>`_
 - `8.2 Troubleshooting job submission problems <CUG-8.2-Troubleshooting-job-submission-problems>`_
-- `8.3 Additional Troubleshooting Information <CUG-8.4-Additional-Troubleshooting-Information>`_
+- `8.4 Additional Troubleshooting Information <CUG-8.4-Additional-Troubleshooting-Information>`_
 
 `9.0 Glossary <CUG-9.0-Glossary>`_
 ---------
