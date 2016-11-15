@@ -90,24 +90,24 @@ CIME User's Guide
 
 - `4.4 Testing a case <CUG-4.4-Testing-a-case>`_
 
-`5. Porting and Validating CIME on a new platform <CUG-5.00-Porting-and-Validating-CIME-on-a-new-platform>`_
+`5. Porting and Validating CIME on a new platform <CUG-5.0-Porting-and-Validating-CIME-on-a-new-platform>`_
 -----------------------------------------------------------
-- `5.1 Porting Overview <CUG-5.01-Porting-Overview>`_
-- `5.2 Step 1: Use create_newcase with a userdefined machine name <CUG-5.02-Step-1-Use-create_newcase-with-a-userdefined-machine-name>`_
-- `5.3 Step 2: Enabling out-of-the box capability for your machine <CUG-5.03-Step-2-Enabling-out-of-the-box-capability-for-your-machine>`_
-- `5.4 Step 3: Port Validation <CUG-5.04-Step-3-Port-Validation>`_
+- `5.1 Porting Overview <CUG-5.1-Porting-Overview>`_
+- `5.2 Step 1: Use create_newcase with a userdefined machine name <CUG-5.2-Step-1-Use-create_newcase-with-a-userdefined-machine-name>`_
+- `5.3 Step 2: Enabling out-of-the box capability for your machine <CUG-5.3-Step-2-Enabling-out-of-the-box-capability-for-your-machine>`_
+- `5.4 Step 3: Port Validation <CUG-5.4-Step-3-Port-Validation>`_
 
-`6. Use Cases and FAQs <CUG-6.00-Cases-and-FAQs>`_
+`6. Use Cases and FAQs <CUG-6.0-Cases-and-FAQs>`_
 --------------------------------
-- `BASICS 6.1: A basic example <CUG-6.01-BASICS-A-basic-example>`_
-- `BASICS 6.2: How do I set up a branch or hybrid run? <CUG-6.02-BASICS-How-do-I-set-up-a-branch-or-hybrid-run>`_
-- `BASICS 6.3: What calendars are supported in CIME? <CUG-6.03-BASICS-What-calendars-are-supported-in-CIME>`_
-- `BASICS 6.4: How do I change processor counts and component layouts on processors? <CUG-6.04-BASICS-How-do-I-change-processor-counts-and-component-layouts-on-processors>`_
-- `BASICS 6.5: What are CIME xml variables and CIME environment variables? <CUG-6.05-BASICS-What-are-CIME-xml-variables-and-CIME-environment-variables>`_
-- `BASICS 6.6: How do I modify the value of CIME xml variables? <CUG-6.06-BASICS-How-do-I-modify-the-value-of-CIME-xml-variables>`_
-- `BASICS 6.7: Why aren't my $CASEROOT xml variable changes working? <CUG-6.07-BASICS-Why-arent-my-CASEROOT-xml-variable-changes-working>`_
-- `BASICS 6.8: How do I run multiple cases all using a single executable? <CUG-6.08-BASICS-How-do-I-run-multiple-cases-all-using-a-single-executable>`_
-- `BASICS 6.9: How do I use the ESMF library and ESMF interfaces? <CUG-6.09-BASICS-How-do-I-use-the-ESMF-library-and-ESMF-interfaces>`_
+- `BASICS 6.1: A basic example <CUG-6.1-BASICS-A-basic-example>`_
+- `BASICS 6.2: How do I set up a branch or hybrid run? <CUG-6.2-BASICS-How-do-I-set-up-a-branch-or-hybrid-run>`_
+- `BASICS 6.3: What calendars are supported in CIME? <CUG-6.3-BASICS-What-calendars-are-supported-in-CIME>`_
+- `BASICS 6.4: How do I change processor counts and component layouts on processors? <CUG-6.4-BASICS-How-do-I-change-processor-counts-and-component-layouts-on-processors>`_
+- `BASICS 6.5: What are CIME xml variables and CIME environment variables? <CUG-6.5-BASICS-What-are-CIME-xml-variables-and-CIME-environment-variables>`_
+- `BASICS 6.6: How do I modify the value of CIME xml variables? <CUG-6.6-BASICS-How-do-I-modify-the-value-of-CIME-xml-variables>`_
+- `BASICS 6.7: Why aren't my $CASEROOT xml variable changes working? <CUG-6.7-BASICS-Why-arent-my-CASEROOT-xml-variable-changes-working>`_
+- `BASICS 6.8: How do I run multiple cases all using a single executable? <CUG-6.8-BASICS-How-do-I-run-multiple-cases-all-using-a-single-executable>`_
+- `BASICS 6.9: How do I use the ESMF library and ESMF interfaces? <CUG-6.9-BASICS-How-do-I-use-the-ESMF-library-and-ESMF-interfaces>`_
 - `BASICS 6.10: Why is there file locking and how does it work? <CUG-6.10-BASICS-Why-is-there-file-locking-and-how-does-it-work>`_
 - `BASICS 6.11: What are the directories and files in my case directory? <CUG-6.11-BASICS-What-are-the-directories-and-files-in-my-case-directory>`_
 - `IO 6.12: What is pio? <CUG-6.12-IO-What-is-pio>`_
@@ -125,21 +125,21 @@ CIME User's Guide
 - `EXPERTS 6.24: How do I carry out data assimilation using CAM and DART? <CUG-6.24-EXPERTS-How-do-I-carry-out-data-assimilation-using-CAM-and-DART>`_
 - `EXPERTS 6.25: How do I add a new CIME model component? <CUG-6.25-EXPERTS-How-do-I-add-a-new-CIME-model-component>`_
 
-`7. CIME Testing <CUG-7.00-CIME-Testing>`_
+`7. CIME Testing <CUG-7.0-CIME-Testing>`_
 --------------------------
-- `7.1 Testing overview <CUG-7.01-Testing-Overview>`_
-- `7.2 Using create_production_test <CUG-7.02-Using-create_production_test>`_
-- `7.3 Using query_tests <CUG-7.03-Using-query_tests>`_
-- `7.4 Using create_test <CUG-7.04-Using-create_test>`_
-- `7.5 Debugging Tests That Fail <CUG-7.05-Debugging-Test-That-Fail>`_
+- `7.1 Testing overview <CUG-7.1-Testing-Overview>`_
+- `7.2 Using create_production_test <CUG-7.2-Using-create_production_test>`_
+- `7.3 Using query_tests <CUG-7.3-Using-query_tests>`_
+- `7.4 Using create_test <CUG-7.4-Using-create_test>`_
+- `7.5 Debugging Tests That Fail <CUG-7.5-Debugging-Test-That-Fail>`_
 
-`8. Troubleshooting <CUG-8.00-Troubleshooting>`_
+`8. Troubleshooting <CUG-8.0-Troubleshooting>`_
 -----------------------------
-- `8.1 Troubleshooting create_newcase <CUG-8.01-Troubleshooting-create_newcase>`_
-- `8.2 Troubleshooting job submission problems <CUG-8.02-Troubleshooting-job-submission-problems>`_
-- `8.3 Additional Troubleshooting Information <CUG-8.04-Additional-Troubleshooting-Information>`_
+- `8.1 Troubleshooting create_newcase <CUG-8.1-Troubleshooting-create_newcase>`_
+- `8.2 Troubleshooting job submission problems <CUG-8.2-Troubleshooting-job-submission-problems>`_
+- `8.3 Additional Troubleshooting Information <CUG-8.4-Additional-Troubleshooting-Information>`_
 
-`9.0 Glossary <CUG-9.00-Glossary>`_
+`9.0 Glossary <CUG-9.0-Glossary>`_
 ---------
 
 `top <CIME-Users-Guide#cime-users-guide>`_
