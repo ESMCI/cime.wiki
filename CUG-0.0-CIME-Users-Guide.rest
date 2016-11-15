@@ -81,7 +81,7 @@ CIME User's Guide
   - `4.2.1 Model timing data <CUG-4.2-Load-balancing-a-case#model-timing-data>`_
   - `4.2.2 Using model timing data <CUG-4.2-Load-balancing-a-case#using-model-timing-data>`_
 
-- `4.3 How do I run a case? <CUG-4.0-How-do-I-run-a-case>`_
+- `4.3 How do I run a case? <CUG-4.3-How-do-I-run-a-case>`_
 
   - `4.3.1 Setting the time limits <CUG-4.3-How-do-I-run-a-case#setting-the-time-limits>`_
   - `4.3.2 Submitting the run <CUG-4.3-How-do-I-run-a-case#submitting-the-run>`_
