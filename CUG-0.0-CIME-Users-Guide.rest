@@ -4,7 +4,7 @@
 CIME User's Guide
 =================
 
-`1.0 Introduction and Overview <CUG-1.00-Introduction-and-overview>`_
+`1.0 Introduction and Overview <CUG-1.0-Introduction-and-overview>`_
 -----------------------------
 
 - `1.1 What is CIME? <CUG-1.0-Introduction-and-overview#11-what-is-cime>`_
