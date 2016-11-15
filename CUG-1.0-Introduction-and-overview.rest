@@ -1,11 +1,11 @@
-What is CIME?
+1.1 What is CIME?
 -------------
 
 CIME contains the support scripts, data models, essential utility libraries, a “main” and other tools that are needed to build a single-executable coupled Earth System Model.
 CIME is available in a stand-alone package that can be compiled and tested without full prognostic components (by using the included data models)
 CIME does not contain any prognostic components.  In addition, CIME does not contain any intra-component coupling capability (such as CAM physics-dynamics coupling)
 
-Overview
+1.2 Overview
 --------
 
 CIME is comprised of:
@@ -29,12 +29,12 @@ CIME is comprised of:
         iii. Scripts to conduct ensemble-based statistical consistency tests.
         iv. Netcdf file comparison program (for bit-for-bit).
 
-Where is CIME located?
+1.3 Where is CIME located?
 ----------------------
 
 http://github.com/ESMCI/cime
 
-Stand-alone capability
+1.4 Stand-alone capability
 ----------------------
 
 add content here...
