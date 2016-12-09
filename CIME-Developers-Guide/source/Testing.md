@@ -27,9 +27,11 @@ This will run X and A system tests (the same as what you get from running `./cre
 
 **Recommended**
 
-scripts_regression_tests B_CheckCode  will run pylint on all python files with a few exceptions.
+`scripts_regression_tests B_CheckCode ` will run pylint on all python files with a few exceptions.
 
 The above command invokes "code_checker" that lives in scripts/Tools. It supports checking the full code base in parallel and checking individual files. It also encapsulated the pylint settings that the team has agreed upon.
+
+`scripts/Tools/advanced-py-prof `  Will profile your python code.
 
 **Continuous Intgeration Testing**
 
