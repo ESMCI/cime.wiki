@@ -4,14 +4,8 @@
 CIME User's Guide
 =================
 
-`1.0 Introduction and Overview <CUG-1.0-Introduction-and-overview>`_
+`1.0 Introduction and Overview` 
 -----------------------------
-
-- `1.1 What is CIME? <CUG-1.0-Introduction-and-overview#11-what-is-cime>`_
-
-  - `1.1.1 Overview <CUG-1.00-Introduction-and-overview#overview>`_
-  - 1.1.2 Where is CIME located?
-  - 1.1.3 Stand-alone capability and download if not using as part of CESM or ACME download
 
 - `1.2 CIME directory structure and overview of contents <CUG-1.2-CIME-structure#cime-structure>`_
 
