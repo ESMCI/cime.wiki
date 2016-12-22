@@ -1,1 +1,3 @@
-No content yet
+Content to go here:
+
+how to replace an existing cime model with another one, how to integrate your model in to the cime build/configure system and coupler. How to work with the data models (if you don't have those) What to do if you want to add another component to the long name.
