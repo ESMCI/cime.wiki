@@ -10,6 +10,8 @@
 
 `Data Models User's Guide <DUG-0.0-Data-Models-Users-Guide>`_
 
+`Building a Coupled Model with CIME <BLD-0.0-Building-Coupled_Model>`_
+
 `What's New in CESM2.0 <CESM.2.0-Whats-New>`_
 
 `Editing this Wiki <Editing-this-Wiki>`_
