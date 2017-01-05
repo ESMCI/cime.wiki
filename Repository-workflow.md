@@ -4,12 +4,24 @@ Before working on a new feature, or a bug fix, make sure there is an issue relat
 
 All new features should start as a branch from master. Each feature is developed in a separate feature branch, allowing the individual features to be merged and improved independently.
 
-Start a feature branch from the most recent version of master that passed the testing. To find the most recently tested version: Go to the [CIME CDash dashboard](http://my.cdash.org/index.php?project=CIME), then in the row of a chosen machine, click on the number in the Pass column, then click on any test in the table; you should see something like:
+Start a feature branch from the most recent version of master that passed the testing. To find this version:
 
-```
+1. Go to the [CIME CDash dashboard](http://my.cdash.org/index.php?project=CIME)
+
+2. If there are any failed (Red) results, then continually click the "Previous" button until you find a set of tests that are all Green.
+
+3. In the row of a chosen machine, click on the number in the Pass column
+
+4. Click on any test in the table
+
+5. Find the commit in the output that looks like this:
+
+    ```
 Testing commit 421b173d8f42c926a299e5e8e0efe46e699597cb
 Using cime_model = cesm
-```
+    ```
+
+6. Create your branch off of this commit
 
 When a feature is ready for testing, developers should run tests as described in [[Testing]]. Once it is considered stable, make a "Pull Request" on github to request merging the topic branch to master.  Someone besides the developer must approve, and optionally perform, the merge.  The new master will be tested in the nightly testing. In this model, master should be fairly stable.
 
