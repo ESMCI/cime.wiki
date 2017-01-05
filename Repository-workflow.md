@@ -2,7 +2,14 @@ CIME uses  a simplified version of the branching model described in [gitworkflow
 
 Before working on a new feature, or a bug fix, make sure there is an issue related to the work and assign yourself to it. Also, make sure no one is already working on the same issue.
 
-All new features should start as a branch from master. Make sure to start from the most recent version of master that passed the testing.  Each feature is developed in a separate feature branch, allowing the individual features to be merged and improved independently.
+All new features should start as a branch from master. Each feature is developed in a separate feature branch, allowing the individual features to be merged and improved independently.
+
+Start a feature branch from the most recent version of master that passed the testing. To find the most recently tested version: Go to the [CIME CDash dashboard](http://my.cdash.org/index.php?project=CIME), then in the row of a chosen machine, click on the number in the Pass column, then click on any test in the table; you should see something like:
+
+```
+Testing commit 421b173d8f42c926a299e5e8e0efe46e699597cb
+Using cime_model = cesm
+```
 
 When a feature is ready for testing, developers should run tests as described in [[Testing]]. Once it is considered stable, make a "Pull Request" on github to request merging the topic branch to master.  Someone besides the developer must approve, and optionally perform, the merge.  The new master will be tested in the nightly testing. In this model, master should be fairly stable.
 
