@@ -1,0 +1,31 @@
+# Jan 6, 2017
+
+Decision:  keep meeting notes.
+
+Clarify threading tests:  PET will force a run to have 2 threads at least.
+
+ERP:  will halve the tasks and threads.  If your initial number of threads is not >1, threads won't change but tasks will still change.
+
+CESM mostly uses ERP instead of PEM.
+
+CCSM_CO2_PPMV:  The background CO2 concentration.  Any compset that has CAM, has a CO2 coupling scenario.  CAM controls the CO2 concentration and that value should be ignored.  But there was at least one case where CAM would use CCSM_CO2_PPMV.   New CAM version in CESM is always ignoring CESM_CO2_PMV.
+
+There is a set of scenarios for how CO2 is shared.  CO2A - CAM sends it.  CO2B - surface components send it but only used in CAM diagnosticly,  CO2C - surface sends and CAM uses it.
+
+POP and CLM can do scenarios where it ignores CAM's CO2 and uses a different background.  To recognize that, want to get rid of CCSM_CO2_PPMV (and its many values) and replace it with CO2_TYPE_CONSTANT_VALUE.   CAM will always get its value from the namelist.   Latest  CAM completely ignores CCSM_CO2_PPMV.
+
+Starting github issues:  we'll do it for everything except machine fixes. 
+How to set priority?  Can use "size" in waffle board.  Or order them in waffle board.
+
+Discussion of issue #692.
+
+Latest CESM CAM/CLM has script called "buildcpp".  If you have a CPP dependency, buildcpp will be called by buildlib.  Might be called by buildnml if doing a namelist comparison.  Eliminates need to always call preview_namelists during build.  All components need to have that before removing call to preview_namelists. buildlib used to have to call preview_namelist to evaluate cpp and filepaths.  Now buildlib's can call that the cpp part directly.
+
+Need to cleanup the backlog.  Look for issues that are out-of-date.
+
+Overall guidance.  Need to communicate big development pushes.
+Namelist generation:  speeding it up, cleaning up.
+Documentation:  Mariana will write create_newcase,  JimE will write porting,  Rob will clean-up outline.
+We'll use github issues to announce new documentation.
+
+Next week: look at issue tags.
