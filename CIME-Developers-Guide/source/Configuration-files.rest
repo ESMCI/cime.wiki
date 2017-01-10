@@ -10,8 +10,8 @@ config_headers.xml - Banners that are placed at the beginning of the case "env" 
 
 In cime/cime_config/"MODEL".  The content of these files can be different for each model.
 
-`config_files.xml <config-files>`_
+`config_files.xml <config-files>`_  This is a mapping of the location of the various config_ xml files used in CIME.
 
-`config_grids.xml <config-grids>`_
+`config_grids.xml <config-grids>`_ This file describes the grids and combinations of grids supported by CIME for each component. 
 
-`config_machines.xml <config-machines>`_
+`config_archive.xml <config-archive>`_ This file defines the model output that should be archived after a model run has completed. 
