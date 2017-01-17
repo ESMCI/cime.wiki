@@ -45,8 +45,11 @@ Once you are assured that you have a basic functional MPI environment you will n
 * Build tools gmake and cmake 
 * A netcdf library version 4.3 or newer built with the same compiler you will use for CIME and optionally a pnetcdf library.
 
-Begin by reviewing the xml config files in the machines directory: ``config_machines.xml``, ``config_batch.xml`` and ``config_compilers.xml``  these files contain all of the machine specific variables you will need to set for your system.
-You can edit these files in place to add your machine configuration or you can place your custom configuration files in the directory $HOME/.cime/  Files in this directory are appended to the xml objects read into memory.   
+Begin by copying the template file in $CIME/cime_config/xml_schemas/config_machines_template.xml to your $HOME/.cime/config_machines.xml and filling in the details specific to your machine.  The completed file should conform to the schema definition provided, check it using: 
+```
+xmllint --noout --schema $CIME/cime_config/xml_schemas/config_machines.xsd $HOME/.cime/config_machines.xml
+```
+The files ``config_batch.xml`` and ``config_compilers.xml``  may also need specific adjustments for your batch system and compiler.  You can edit these files in place to add your machine configuration or you can place your custom configuration files in the directory $HOME/.cime/  Files in this directory are appended to the xml objects read into memory.   
 
 Once you have a basic configuration for your machine defined in XML you should try the ``scripts_regression_test`` in directory cime/utils/python/tests.   This script will run a number of basic unit tests starting from the simplest issues
 and working toward more complicated ones.  
