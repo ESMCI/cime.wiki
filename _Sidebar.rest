@@ -16,6 +16,8 @@
 
 `New CIME features for CESM2.0 <CESM.2.0-Whats-New>`_
 
+`CIME developers meeting notes <Meeting-Notes>`_
+
 `Editing this Wiki <Editing-this-Wiki>`_
 
 `Working with Sphinx and ReST <Getting-Started-with-Sphinx-and-reStructuredText>`_
