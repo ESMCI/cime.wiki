@@ -1,17 +1,14 @@
-CIME Developer's Guide
-============================================
-
 Contents:
 
-`Introduction <Developers-Introduction>`_
+1. `Introduction <Developers-Introduction>`_
 
-`Repository Workflow <Repository-workflow>`_
+2. `Repository Workflow <Repository-workflow>`_
 
-`Configuration Files <Configuration-Files>`_
+3. `Configuration Files <Configuration-Files>`_
 
-`Testing <Testing>`_
+4. `Testing <Testing>`_
 
-`Managing externals included in CIME <Managing-externals-included-in-CIME>`_
+5. `Managing externals included in CIME <Managing-externals-included-in-CIME>`_
 
-`Test Coverage <Test-Coverage>`_
+6. `Test Coverage <Test-Coverage>`_
 
