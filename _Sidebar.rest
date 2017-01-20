@@ -2,7 +2,7 @@
 
 `What is CIME? <What-is-CIME>`_
 
-`CIME User's Guide <CUG-0.0-CIME-Users-Guide>`_
+`CIME User's Guide <0.0-CIME-Users-Guide>`_
 
 `CIME Developer's Guide <CIME-Developers-Guide>`_
 
