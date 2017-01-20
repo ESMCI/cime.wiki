@@ -1,7 +1,7 @@
-`5.1 Porting Overview <CUG-5.1-Porting-Overview>`_
+`5.1 Porting Overview <5.1-Porting-Overview>`_
 -----------------------------------------------------------
-`5.3 Step 2: Enabling out-of-the box capability for your machine <CUG-5.3-Step-2-Enabling-out-of-the-box-capability-for-your-machine>`_
+`5.3 Step 2: Enabling out-of-the box capability for your machine <5.3-Step-2-Enabling-out-of-the-box-capability-for-your-machine>`_
 -----------------------------------------------------------
-`5.4 Step 3: Port Validation <CUG-5.4-Step-3-Port-Validation>`_
+`5.4 Step 3: Port Validation <5.4-Step-3-Port-Validation>`_
 ------------------------
 
