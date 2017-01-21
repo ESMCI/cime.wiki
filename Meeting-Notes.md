@@ -1,3 +1,15 @@
+The CIME development teams has weekly telecons to coordinate development. Most recent notes are at the top of this page.
+
+# Jan 20, 2017
+
+We looked at the waffle board at made sure it was up-to-date:  https://waffle.io/ESMCI/cime
+
+JimE is focussing on the port to NCAR's new Cheyane system.
+
+Will clean up the github issue tags and make them more relevant to the parts of CIME, then start using them.
+
+We affirmed that documentation on the wiki should be done in .rest format with multiple files.  Need to revisit how to convert this via Sphinx to nicely formatted docs and explore what effect multiple filenames has.  Agreed it was ok to not have section numbers in the wiki if necessary.
+
 # Jan 6, 2017
 
 Decision:  keep meeting notes.
@@ -29,3 +41,8 @@ Documentation:  Mariana will write create_newcase,  JimE will write porting,  Ro
 We'll use github issues to announce new documentation.
 
 Next week: look at issue tags.
+
+
+
+
+
