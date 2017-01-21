@@ -1,4 +1,4 @@
-The CIME development teams has weekly telecons to coordinate development. Most recent notes are at the top of this page.
+The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
 # Jan 20, 2017
 
