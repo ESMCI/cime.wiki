@@ -22,7 +22,16 @@ First, if you are working on a branch in a fork, make sure you have the ESMCI re
 
   git rebase master
 
-The second method is interactive. It allows you the opportunity to combine commits and rewrite your commit
+The second method is interactive. It allows you the opportunity to combine commits and rewrite your commit messages.
+::
+
+git rebase --interactive master
+
+You will be presented with an editor window showing all of your commits (since branching from master). If you want to combine commits, simply skip the first line and then change the ``pick`` at the beginning of each line to ``squash``. Save and exit to allow the rebase to begin. When rebase is finished, it will again open an editor window to allow you to finalize your commit message.
+
+Note that if, in the middle of a rebase (either version), the process runs into a conflict, edit the offending files to remove the conflicts (an easy way to see the files with conflicts is ``git diff --name-only --diff-filter=U``), add in the edited files (``git add <filename>``) and continue the process (``git rebase --continue``).
+
+When you are done, ``git log`` will show your modifications on top of the master branch.
 
 4. Test your rebased repo. When you are satisfied, push it back to your fork or to ESMCI (here just called ``<remote>``). Note that since you have changed your branch's history, you need to force the push since the branch you are pushing no longer agrees with the branch on github.
 ::
