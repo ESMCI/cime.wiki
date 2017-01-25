@@ -12,3 +12,4 @@ Contents:
 
 6. `Test Coverage <Test-Coverage>`_
 
+7. `Rebasing your branch <Rebase>`_
