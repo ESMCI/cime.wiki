@@ -1,0 +1,30 @@
+A brief description of ``git rebase`` could be "rebuild your branch as if it had just been created on top of the current master".
+Follow these instructions to rebase your branch to the head of master. For more information on rebasing, see `Scott Chacon's description <https://git-scm.com/book/en/v2/Git-Branching-Rebasing>`_ or the `git rebase documentation <https://git-scm.com/docs/git-rebase>`_.
+
+First, if you are working on a branch in a fork, make sure you have the ESMCI remote in your repo:
+::
+
+  git remote add ESMCI git@github.com:ESMCI/cime.git
+
+1. Make sure your copy of ESMCI/master is up to date. Note that the 'master' branch may be from your fork or from ESMCI.
+::
+
+  git checkout master
+  git pull ESMCI
+
+2. Check out your branch, you will rebase *onto* your branch.
+::
+
+  git checkout <your_branch>
+
+3. rebase. The first example is an automatic rebase:
+::
+
+  git rebase master
+
+The second method is interactive. It allows you the opportunity to combine commits and rewrite your commit
+
+4. Test your rebased repo. When you are satisfied, push it back to your fork or to ESMCI (here just called ``<remote>``). Note that since you have changed your branch's history, you need to force the push since the branch you are pushing no longer agrees with the branch on github.
+::
+
+  git push <remote> <your_branch>
