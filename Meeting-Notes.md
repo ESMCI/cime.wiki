@@ -1,5 +1,9 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
+# Jan 27, 2017
+
+We went through issue backlog at: https://github.com/ESMCI/cime/issues  and assigned people to work on issues.
+
 # Jan 20, 2017
 
 We looked at the waffle board at made sure it was up-to-date:  https://waffle.io/ESMCI/cime
