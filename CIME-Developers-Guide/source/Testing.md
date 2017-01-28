@@ -38,8 +38,10 @@ The above command invokes "code_checker" that lives in scripts/Tools. It support
 CIME uses Jenkins to run scripts_regression_tests nightly.  Latest results are on http://my.cdash.org/index.php?project=CIME.
 
 ------------
-Changes to Fortran
+Changes to Fortran or to the test scripts in SystemTests
 ------------
+
+If there are changes to Fortran code in CIME or to the scripts in <root>/utils/python/CIME/SystemTests, you _**must**_ run the cime_developer tests.
 
 1. Run the X and A system tests with ::
 
