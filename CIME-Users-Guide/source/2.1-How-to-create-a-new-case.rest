@@ -75,15 +75,28 @@ The model grid longname has the form
   l%  = land grid 
   oi% = ocean/sea-ice grid (must be the same) 
   r%  = river grid 
-  m%  = land mask grid 
+  m%  = ocean mask grid 
   g%  = internal land-ice (CISM) grid
   w%  = wave component grid (not relevant in CESM1.2 series) 
+
+  The ocean mask grid determines land/ocean boundaries in the model. 
+  It is assumed that on the ocean grid, a gridcell is either all ocean or all land. 
+  The land mask on the land grid is then obtained by mapping the ocean mask 
+  (using first order conservative mapping) from the ocean grid to the land grid.
 
   From the point of view of model coupling - the glc (CISM) grid is assumed to
   be identical to the land grid. However, the internal CISM grid can be different, 
   and is specified by the g% value.
 ```
-As an example, the longname, a%ne30np4_l%ne30np4_oi%gx1v6_r%r05_m%gx1v6_g%null_w%null, refers to running an ne30np4 spectral element 1-degree atmosphere and land grids a gx1v6 Greenland pole 1-degree ocean and sea-ice grids a 1/2 degree river routing grid, null wave and internal cism grids and an ocean/land mask that is determined by the gx1v6 ocean mask. The alias for this grid is ne30_g16. *Either of the grid names* (longname or alias) can be used as input to **create_newcase**. It is now simpler for you to introduce new user defined grids (see `Adding a new user-defined grid <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_). All the out-of-the-box CIME5 release series model grids are listed in `grids <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. Upon clicking on any of the long names a pop up box will appear that provides more details of the model grid.
+As an example, the longname, 
+```
+a%ne30np4_l%ne30np4_oi%gx1v6_r%r05_m%gx1v6_g%null_w%null
+```
+refers to a model grid with a ne30np4 spectral element 1-degree atmosphere and land grids, gx1v6 Greenland pole 1-degree ocean and sea-ice grids, a 1/2 degree river routing grid, null wave and internal cism grids and an gx1v6 ocean mask. The alias for this grid is ne30_g16. Either the grid longname or alias can be used as input to **create_newcase**. 
+
+CIME also permits users to introduce their own user defined grids (see `Adding a new user-defined grid <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_). 
+
+All the out-of-the-box CIME5 release series model grids are listed in `grids <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. Upon clicking on any of the long names a pop up box will appear that provides more details of the model grid.  
 
 Component grids (such as the atmosphere grid or ocean grid above) are denoted by the following naming convention:
 
