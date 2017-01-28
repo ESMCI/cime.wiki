@@ -1,6 +1,15 @@
 The first step in creating a CIME based experiment is to use **create_newcase**.
 
-CIME supports out of the box `component sets <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_, `model grids <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_ and `hardware platforms <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. Component sets (usually referred to as compsets) define both the specific model components that will be used in a given CIME configuration, *and* any component-specific namelist or configuration settings that are specific to this configuration.  Out of the box compsets and models grids are associated with two names: a longname, and an alias name.  The alias is used for the test system and for user convenience. Compset aliases are unique - each compset alias is associated with one and only one compset.   However grid aliases are overloaded and the same grid alias may result in a different grid based on the compset it is associated with.    It is recommended that the user always confirm that the compset longname and grid longname are the expected result when using aliases to create a case. 
+CIME supports out of the box `component sets <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_, `model grids <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_ and `hardware platforms <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.  
+
+- Component sets (usually referred to as compsets) define both the specific model components that will be used in a given CIME configuration, *and* any component-specific namelist or configuration settings that are specific to this configuration.  
+
+- Model grids specify the grid for each component making up the model. 
+
+- At a minimum creating a CIME experiment requires specifying a component set and a model grid.
+
+- Out of the box compsets and models grids are associated with two names: a longname, and an alias name.  
+- Aliases are required by the CIME regression test system but can also be used for user convenience. Compset aliases are unique - each compset alias is associated with one and only one compset.   Grid aliases, on the other hand, are overloaded and the same grid alias may result in a different grid based depending on the compset the alias is associated with. We recommend that the user always confirm that the compset longname and grid longname are the expected result when using aliases to create a case. 
 
 Component Set Naming Convention
 -----------------------------------
@@ -28,7 +37,7 @@ The component set (compset) longname has the form
   the calling **create_newcase** with the -list compsets argument. ALL 
   data models now have a %phys option that corresponds to the data model mode 
 ```
-As an example, the longname, 20TR_CAM4_CLM40%CN_CICE_POP2_RTM_SGLC_SWAV, refers to running the prognostic CESM components CAM, CLM, RTM, CICE, POP2 with CIME stub components SGLC and SWAV. Morever, this will be a transient 1850 to 2000 run using cam5 physics, clm4.0 physics with clm4.0 cn, prognostic cice with default physics and pop2 with default physics. The  alias for this compset is B20TRC5CN, which correspond to the CESM1.1 series longname and shortname, respectively. *Any one of the two compset names* (longname or alias) can be used as input to **create_newcase**. It is also possible to create your own custom compset (see `How do I create my own compset? <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_). All the out-of-the-box CESM1.2 release series compsets are listed in `component sets <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. Upon clicking on any of the long names a pop up box will appear that provides more details of the component configuration.
+As an example, the CESM compset longname, 20TR_CAM4_CLM40%CN_CICE_POP2_RTM_SGLC_SWAV, refers to running the prognostic CESM components CAM, CLM, RTM, CICE, POP2 with CIME stub components SGLC and SWAV. Morever, this will be a transient 1850 to 2000 run using cam5 physics, clm4.0 physics with clm4.0 cn, prognostic cice with default physics and pop2 with default physics. The  alias for this compset is B20TRC5CN, which correspond to the CESM1.1 series longname and shortname, respectively. *Any one of the two compset names* (longname or alias) can be used as input to **create_newcase**. It is also possible to create your own custom compset (see `How do I create my own compset? <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_). All the out-of-the-box CESM1.2 release series compsets are listed in `component sets <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. Upon clicking on any of the long names a pop up box will appear that provides more details of the component configuration.
 
 Model Grid Naming Convention
 ----------------------------------------
