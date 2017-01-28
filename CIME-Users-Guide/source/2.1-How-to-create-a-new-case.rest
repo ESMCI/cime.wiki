@@ -115,27 +115,26 @@ Component grids (such as the atmosphere grid or ocean grid above) are denoted by
 Using create_newcase
 --------------------
 
-You should first use the --help option in calling **create_newcase** to document its input options.  **create_newcase** can be called with the following arguments:
-```
-  create_newcase [-h] [-d] [-v] [-s] --case CASE --compset COMPSET --res
-                      RES [--mach MACH] [--compiler COMPILER] [--ninst NINST]
-                      [--mpilib MPILIB] [--project PROJECT]
-                      [--pecount PECOUNT] [--mach-dir MACH_DIR]
-                      [--user-mods-dir USER_MODS_DIR] [--user-compset]
-                      [--pesfile PESFILE] [--user-grid] [--gridfile GRIDFILE]
-                      [--srcroot SRCROOT] [--test] [--walltime WALLTIME]
-                      [-q QUEUE]   
-```
-Required arguments to **create_newcase** are --case, --compset and --res. If you want to use your own pes setup file, specify the full pathname of that file for the optional --pesfile argument. 
+You should first use the --help option in calling **create_newcase** to document its input options.  On CIME supported out of the box machines, the only required arguments to **create_newcase** are:
 
-Following is a simple example of using **create_newcase**: In what follows, ``$CIMEROOT`` is the full pathname of the root directory of the CIME distribution.
+```
+create_newcase --case [CASE] --compset [COMPSET] --res [GRID]
+```
+
+for non-supported machines, users will need to also add the following two arguments
+
+```
+create_newcase --case [CASE] --compset [COMPSET] --res [GRID] --machine [MACH] --compiler [compiler]
+```
+
+Following is a simple example of using **create_newcase**  using aliases for both compset and grid names. In what follows, ``$CIMEROOT`` is the full pathname of the root directory of the CIME distribution. 
 ``` 
 > cd $CIMEROOT/scripts 
-> create_newcase --case ~/cime/example1 \ 
-  --compset B1850 \ 
-  --res 0.9x1.25_gx1v6 
+> create_newcase --case ~/cime/example1 --compset A --res f09_g16_rx1
 ```
-This example creates a ``$CASEROOT directory ~/cime/example1`` where ``$CASE`` is "example1" with a model resolution of 0.9x1.25_gx1v6 (a 1-degree atmosphere/land grid with a nominal 1-degree ocean/ice grid using the gx1v6 ocean mask). The component set B1850 uses fully active components configured to produce a present-day simulation 1850_CAM60_CLM50%BGC_CICE_POP2%ECO_MOSART_CISM1%NOEVOLVE_WW3_BGC%BDRD. The complete example appears in the `basic example <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. ``$CASE`` can include letters, numbers, ".", and "_". Note that **create_newcase** creates the ``$CASEROOT`` directory. If the directory already exists, it prints a warning and aborts.
+This example creates a ``$CASEROOT directory ~/cime/example1`` where ``$CASE`` is ``"example1"``. The model resolution is
+``a%0.9x1.25_l%0.9x1.25_oi%gx1v6_r%r05_m%gx1v6_g%null_w%null``  and and the compset is ``2000_DATM%NYF_SLND_DICE%SSMI_DOCN%DOM_DROF%NYF_SGLC_SWAV``.
+The complete example appears in the `basic example <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. ``$CASE`` can include letters, numbers, ".", and "_". Note that **create_newcase** creates the ``$CASEROOT`` directory. If the directory already exists, it prints a warning and aborts.
 
 As a more general description, **create_newcase** creates the directory ``$CASEROOT``, which is specified by the --case option. In ``$CASEROOT``, **create_newcase** installs files to build and run the model and optionally perform archiving of the case on the target platform. **create_newcase** also creates the directory ``$CASEROOT/Buildconf/``, that in turn contains scripts to generate component namelist and build component libraries. The table below outlines the files and directories created by **create_newcase**
 
