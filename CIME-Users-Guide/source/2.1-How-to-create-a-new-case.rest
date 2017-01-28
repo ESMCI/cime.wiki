@@ -19,25 +19,50 @@ The component set (compset) longname has the form
   TIME_ATM[%phys]_LND[%phys]_ICE[%phys]_OCN[%phys]_ROF[%phys]_GLC[%phys]_WAV[%phys]_ESP[_BGC%phys]::
 
   TIME = model time period (e.g. 2000, 20TR, RCP8...) 
-  
-  For CESM the following values are permitted:
-  ATM  = [CAM40, CAM50, CAM55, CAM60, DATM, SATM, XATM]	   
-  LND  = [CLM45, CLM50, DLND, SLND, XLND]	   
-  ICE  = [CICE, DICE, SICE, SICE]		   
-  OCN  = [POP2, DOCN, SOCN, XOCN,AQUAP]	   
-  ROF  = [RTM, MOSART, DROF, SROF, XROF]		   
-  GLC  = [CISM1, SGLC, XGLC]			   
-  WAV  = [SWAV, XWAV, WW]
+
+  CIME supports the following values for ATM,LND,ICE,OCN,ROF,GLC,WAV and ESP
+  ATM  = [DATM, SATM, XATM]	   
+  LND  = [DLND, SLND, XLND]	   
+  ICE  = [DICE, SICE, SICE]		   
+  OCN  = [DOCN, SOCN, XOCN]	   
+  ROF  = [DROF, SROF, XROF]		   
+  GLC  = [SGLC, XGLC]			   
+  WAV  = [SWAV, XWAV]
   ESP  = [SESP]				   
+
+  If CIME is run with CESM prognostic components, the following additional values are permitted:
+  ATM  = [CAM40, CAM50, CAM55, CAM60]	   
+  LND  = [CLM45, CLM50]	   
+  ICE  = [CICE]		   
+  OCN  = [POP2, AQUAP]	   
+  ROF  = [RTM, MOSART]		   
+  GLC  = [CISM1, CISM2]			   
+  WAV  = [WW]			   
   BGC  = optional BGC scenario                    
 
-  The OPTIONAL %phys attributes specify sub-modes of the given system
-  For example DOCN%DOM is the  DOCN data ocean (rather than slab-ocean) 
-  mode. ALL the possible %phys choices for each component are listed by
-  the calling **create_newcase** with the -list compsets argument. ALL 
-  data models now have a %phys option that corresponds to the data model mode 
+  If CIME is run with ACME prognostic components, the following additional values are permitted:
+  ATM  = []	   
+  LND  = []	   
+  ICE  = []		   
+  OCN  = []	   
+  ROF  = []		   
+  GLC  = []			   
+  WAV  = []			   
+  BGC  = optional BGC scenario                    
+
+ The OPTIONAL %phys attributes specify sub-modes of the given system
+ For example DOCN%DOM is the  DOCN data ocean (rather than slab-ocean) 
+ mode. ALL the possible %phys choices for each component are listed by
+ the calling **create_newcase** with the -list compsets argument. ALL 
+ data models now have a %phys option that corresponds to the data model mode 
 ```
-As an example, the CESM compset longname, 20TR_CAM4_CLM40%CN_CICE_POP2_RTM_SGLC_SWAV, refers to running the prognostic CESM components CAM, CLM, RTM, CICE, POP2 with CIME stub components SGLC and SWAV. Morever, this will be a transient 1850 to 2000 run using cam5 physics, clm4.0 physics with clm4.0 cn, prognostic cice with default physics and pop2 with default physics. The  alias for this compset is B20TRC5CN, which correspond to the CESM1.1 series longname and shortname, respectively. *Any one of the two compset names* (longname or alias) can be used as input to **create_newcase**. It is also possible to create your own custom compset (see `How do I create my own compset? <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_). All the out-of-the-box CESM1.2 release series compsets are listed in `component sets <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. Upon clicking on any of the long names a pop up box will appear that provides more details of the component configuration.
+As an example, the CESM compset longname, 
+```
+1850_CAM60_CLM50%BGC_CICE_POP2%ECO_MOSART_CISM2%NOEVOLVE_WW3_BGC%BDRD
+```
+refers to running a pre-industrial control with prognostic CESM components CAM, CLM, CICE, POP2, MOSART, CISM2 and WW3 a BDRD BGC coupling scenario. The alias for this compset is B1850. Either a compset longname or a compset alias can be used as input to **create_newcase**. It is also possible to create your own custom compset (see `How do I create my own compset? <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_). 
+
+All the out-of-the-box CESM2.0 release series compsets are listed in `component sets <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. Upon clicking on any of the long names a pop up box will appear that provides more details of the component configuration.
 
 Model Grid Naming Convention
 ----------------------------------------
