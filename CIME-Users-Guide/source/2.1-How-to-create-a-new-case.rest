@@ -144,10 +144,6 @@ As a more general description, **create_newcase** creates the directory ``$CASER
 
    "README.case", "File detailing your **create_newcase** usage. This is a good place for you to keep track of runtime problems and changes."
    "CaseStatus", "File containing a list of operations done in the current case."
-   "Buildconf/", "Work directory containing scripts to generate component namelists and component and utility libraries (e.g., PIO, MCT). You should never have to edit the contents of this directory"
-   "SourceMods/", "Directory where you can place modified source code."
-   "LockedFiles/", "Directory that holds copies of files that should not be changed. The xml files are "locked" after its variables have been used by other parts of the system and cannot be changed. The scripts do this by "locking" a file and not permitting you to modify that file unless a 'clean' operation is performend. See the `Section called *BASICS: Why is there file locking and how does it work?* in Chapter 6 <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. You should never edit the contents of this directory."
-   "Tools/", "Directory containing support utility scripts. You should never need to edit the contents of this directory."
    "env_mach_specific.xml",	"File used to set a number of machine-specific environment variables for building and/or running. Although you can edit this at any time, build environment variables should not be edited after a build is invoked."
    "env_case.xml", "Sets case specific variables (e.g. model components, model and case root directories) and cannot be modified after a case has been created. To make changes, your should re-run **create_newcase** with different options."
    "env_build.xml", "Sets model build settings, including component resolutions and component configuration options (e.g. CAM_CONFIG_OTPS) where applicable (see `env_build.xml variables <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_)."
@@ -159,7 +155,11 @@ As a more general description, **create_newcase** creates the directory ``$CASER
    "xmlchange",	"Utility for modifying values in the xml files."
    "preview_namelists",	"Utility to enable users to see their component namelists in ``$CASEROOT/CaseDocs`` before running the model. NOTE: the namelists generated in ``$CASEROOT/CaseDocs`` should not be edited by the user - they are only there to document model behavior."
    "check_input_data", "Utility that checks for various input datasets and moves them into place."
-  
+    "Buildconf/", "Work directory containing scripts to generate component namelists and component and utility libraries (e.g., PIO, MCT). You should never have to edit the contents of this directory"
+   "SourceMods/", "Directory where you can place modified source code."
+   "LockedFiles/", "Directory that holds copies of files that should not be changed. The xml files are "locked" after its variables have been used by other parts of the system and cannot be changed. The scripts do this by "locking" a file and not permitting you to modify that file unless a 'clean' operation is performend. See the `Section called *BASICS: Why is there file locking and how does it work?* in Chapter 6 <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_. You should never edit the contents of this directory."
+   "Tools/", "Directory containing support utility scripts. You should never need to edit the contents of this directory."
+ 
 For more complete information about the files in the case directory, see the `Section called *BASICS: What are the directories and files in my case directory?* in Chapter 6 <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
 
 Complete lists of CESM environment variables in the xml files that appear in ``$CASEROOT`` are provided in `case variables <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_, `pe layout variables <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_, `build-time variables <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_, and `run-time variables <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_.
