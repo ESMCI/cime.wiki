@@ -7,6 +7,7 @@ In the following an F compset will be used as an illustration. Utilizing the mul
    > create_newcase -case Fmulti -compset F -res ne30_g16 
    > cd Fmulti
 ```
+|
 
 2. Lets assume the following out of the box pe-layout 
 ```
@@ -28,7 +29,9 @@ In this F compset, the atm, lnd, rof are full prognostic components, the ocn is 
 ```
 As a result of this, you will have 2 instances of CAM, CLM and CICE (prescribed), RTM, and DOCN,  each running concurrently on 64 MPI tasks  **TODO: put in reference to xmlchange".**
 
-3. Call **.case.setup**
+|
+
+3. Setup the case
 ```
 > ./case.setup
 ```
@@ -55,6 +58,7 @@ and the following ``*_in_*`` files and ``*txt*`` files in $CASEROOT/CaseDocs:
 
 The namelist for each component instance can be modified by changing the corresponding user_nl_xxx_NNNN file for that component instance. Modifying the user_nl_cam_0002 will result in the namelist changes you put in to be active ONLY for instance 2 of CAM. To change the DOCN stream txt file instance 0002, you should place a copy of ``docn.streams.txt.prescribed_0002`` in ``$CASEROOT`` with the name ``user_docn.streams.txt.prescribed_0002`` and modify it accordlingly.
 
+|
 It is also important to stress the following points:
 
 1. **Different component instances can ONLY differ by differences in namelist settings - they are ALL using the same model executable.**
