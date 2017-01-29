@@ -1,13 +1,13 @@
 Calling case.setup
 ------------------
 
-The **case.setup** command does the following:
+After creating a case using **create_newcase**, you call the **case.setup** command from ``$CASEROOT``. To see the options to **case.setup** use the ``--help`` option. Calling ``case.setup`` creates the following **additional** files in ``$CASEROOT``:
 
-- Creates the Macros file if it does not exist. Calling **case.setup -clean** does not remove this file.
+- File ``Macros.make``.  Calling **case.setup -clean** does not remove this file.
 
-- Creates the files, ``user_nl_xxx``, (where xxx denotes the set of components targeted for the specific case). As an example, for a B_ compset, xxx would denote [cam,clm,rtm,cice,pop2,cpl]. *In CESM1.2, these files are where all user component namelist modifications are now made*. **case.setup -clean** does not remove these files
+- Files ``user_nl_xxx``, (where xxx denotes the set of components targeted for the specific case). As an example, for a CESM compset with all active components, xxx would denote ``[cam,clm,rtm,cice,pop2,cism2,ww3,cpl]``. These files are where all user modifications to component namelist namelists made. Calling **case.setup -clean** does not remove these files.
 
-- Creates the file ``$CASEROOT/$CASE.run`` which runs the CESM model and performs short-term archiving of output data (see `running CESM <http://www.cesm.ucar.edu/models/cesm2.0/external-link-here>`_). **case.setup** also contains the necessary batch directives to run the model on the required machine for the requested PE layout. Any user modifications to ``env_mach_pes.xml`` must be done *before* **case.setup** is invoked. In the simplest case, **case.setup** can be run without modifying this file and default settings will be then be used. The **case.setup** command must be run in the ``$CASEROOT`` directory.
+- File ``$CASEROOT/$CASE.run``. This is the case run script and contains the necessary batch directives to run the model on the required machine for the requested PE layout. It runs the model and optionally performs either short-term or long-term archiving of model output data.  Any user modifications to ``env_mach_pes.xml`` must be done *before* **case.setup** is invoked. In the simplest case, **case.setup** can be run without modifying this file and default, out-of-the-box PE layout will be used. Currently, **case.setup** command must be run out of the ``$CASEROOT`` directory.
 
 **case.setup -clean** moves ``$CASEROOT/$CASE.run`` and a copy of ``env_mach_pes.xml`` to a time-stamped directory in ``MachinesHist``. The ``$CASEROOT`` directory will now appear as if **create_newcase** had just been run with the exception that already created Macros and user_nl_xxx files will not be touched and local modifications to the ``env_*.xml`` files will be preserved. After further modifications are made to ``env_mach_pes.xml``, **case.setup** must be rerun before you can build and run the model.
 
