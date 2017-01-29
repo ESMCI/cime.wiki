@@ -77,7 +77,7 @@ The model grid longname has the form
   r%  = river grid 
   m%  = ocean mask grid 
   g%  = internal land-ice (CISM) grid
-  w%  = wave component grid (not relevant in CESM1.2 series) 
+  w%  = wave component grid 
 
   The ocean mask grid determines land/ocean boundaries in the model. 
   It is assumed that on the ocean grid, a gridcell is either all ocean or all land. 
