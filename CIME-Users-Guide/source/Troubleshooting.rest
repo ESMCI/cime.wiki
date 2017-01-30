@@ -1,6 +1,6 @@
-`8.1 Troubleshooting create_newcase <8.1-Troubleshooting-create_newcase>`_
+`8.1 Troubleshooting create_newcase <Troubleshooting-create_newcase>`_
 -------------------------------
-`8.2 Troubleshooting job submission problems <8.2-Troubleshooting-job-submission-problems>`_
+`8.2 Troubleshooting job submission problems <Troubleshooting-job-submission-problems>`_
 ----------------------------------------
-`8.4 Additional Troubleshooting Information <8.4-Additional-Troubleshooting-Information>`_
+`8.4 Additional Troubleshooting Information <Additional-Troubleshooting-Information>`_
 ---------------------------------------

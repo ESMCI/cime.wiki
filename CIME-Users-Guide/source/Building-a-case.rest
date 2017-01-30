@@ -1,11 +1,11 @@
-`3.1 How do I build my model? <3.1-How-do-I-build-my-model>`_
+`3.1 How do I build my model? <How-do-I-build-my-model>`_
 -------------------------
 
-`3.2 Input data <3.2-Input-Data>`_
+`3.2 Input data <Input-Data>`_
 -----------
 
-- `3.2.1 User-created input data <3.2-Input-Data#user-created-input-data>`_
-- `3.2.2 Using the input data server <3.2-Input-Data#using-the-input-data-server>`_
+- `3.2.1 User-created input data <Input-Data#user-created-input-data>`_
+- `3.2.2 Using the input data server <Input-Data#using-the-input-data-server>`_
 
-`3.3 Rebuilding the model <3.3-Rebuilding-the-model>`_
+`3.3 Rebuilding the model <Rebuilding-the-model>`_
 ---------------------

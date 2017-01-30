@@ -1,20 +1,20 @@
-`4.1 Customizing runtime settings <4.1-Customizing-runtime-settings>`_
+`4.1 Customizing runtime settings <Customizing-runtime-settings>`_
 -----------------------------
-- `4.1.1 Controlling starting, stopping and restarting a run <4.1-Customizing-runtime-settings#controlling-starting-stopping-and-restarting-a-run>`_
-- `4.1.2 Customizing component-specific namelist settings <4.1-Customizing-runtime-settings#customizing-component-specific-namelist-settings>`_
-- `4.1.3 Controlling output data <4.1-Customizing-runtime-settings#controlling-output-data>`_
+- `4.1.1 Controlling starting, stopping and restarting a run <Customizing-runtime-settings#controlling-starting-stopping-and-restarting-a-run>`_
+- `4.1.2 Customizing component-specific namelist settings <Customizing-runtime-settings#customizing-component-specific-namelist-settings>`_
+- `4.1.3 Controlling output data <Customizing-runtime-settings#controlling-output-data>`_
 
-`4.2 Load balancing a case <4.2-Load-balancing-a-case>`_
+`4.2 Load balancing a case <Load-balancing-a-case>`_
 ----------------------
-- `4.2.1 Model timing data <4.2-Load-balancing-a-case#model-timing-data>`_
-- `4.2.2 Using model timing data <4.2-Load-balancing-a-case#using-model-timing-data>`_
+- `4.2.1 Model timing data <Load-balancing-a-case#model-timing-data>`_
+- `4.2.2 Using model timing data <Load-balancing-a-case#using-model-timing-data>`_
 
-`4.3 How do I run a case? <4.3-How-do-I-run-a-case>`_
+`4.3 How do I run a case? <How-do-I-run-a-case>`_
 ---------------------
-- `4.3.1 Setting the time limits <4.3-How-do-I-run-a-case#setting-the-time-limits>`_
-- `4.3.2 Submitting the run <4.3-How-do-I-run-a-case#submitting-the-run>`_
-- `4.3.3 Restarting a run <4.3-How-do-I-run-a-case#restarting-a-run>`_
-- `4.3.4 Data flow during a model run <4.3-How-do-I-run-a-case#data-flow-during-a-model-run>`_
+- `4.3.1 Setting the time limits <How-do-I-run-a-case#setting-the-time-limits>`_
+- `4.3.2 Submitting the run <How-do-I-run-a-case#submitting-the-run>`_
+- `4.3.3 Restarting a run <How-do-I-run-a-case#restarting-a-run>`_
+- `4.3.4 Data flow during a model run <How-do-I-run-a-case#data-flow-during-a-model-run>`_
 
-`4.4 Testing a case <4.4-Testing-a-case>`_
+`4.4 Testing a case <Testing-a-case>`_
 ---------------
