@@ -1,5 +1,16 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
+# Feb 3, 2017
+
+We looked at documentation with sphinx.  For now, we will maintain .rst files in a cime/doc directory, build html with sphinx, and push that to github pages.  All done on the gh-pages branch of cime.   wiki content will be deleted.
+For now, push directly to the gh-pages branch.  Don't forget to rebuild the html (you must install sphinx).
+
+We will avoid stepping on each other by communicating what we are working on.
+
+We looked at the waffle board.
+
+Discussion on test coverage.  Not all of the CIME data and stub models are being tested in cime_developer.  Rob will look at coverage.
+
 # Jan 27, 2017
 
 We went through issue backlog at: https://github.com/ESMCI/cime/issues  and assigned people to work on issues.
