@@ -1,5 +1,23 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
+# Feb 15, 2017
+(temporary day/time change)
+
+Build system for CLM and CIME pfunit unit tests didn't use new CIME infrastructure.  Was reading XML in a non-CIME way.
+Changes to config_compilers broke it.  Unit tests weren't be run by developers so missed it for a while.  Now unit tests will read the XML correctly.  Added unit tests to scripts_regression but depends on pfunit being installed.  Currently only yellowstone trys to run pfunit tests.  Will try to expand that list.
+
+ACME update to 5.2:  our component buildnml scripts are still perl.  Logical comparisons with lowercase vs. upper case returned by xmlquery is a problem.
+
+Workflow:  ACME will make changes to cime/cime_config/acme over in the ACME side.  Any other changes will go through ESMCI first.  CESM will point to an "allactive" outside of CIME and make its changes there.
+
+FindNetcdf/FindPnetcdf CMake routines had diverged between PIO2/cmake and externals/cmake.  PIO2 one was chosen and it broke PIO build in a few places.
+
+New cprnc-python will be made part of cime.
+
+Only the PR assignee should integrate a branch to master.
+
+Using Jupiter for CIME tutorials?  Get JimE in touch with CMDV-Software folks.
+
 # Feb 3, 2017
 
 We looked at documentation with sphinx.  For now, we will maintain .rst files in a cime/doc directory, build html with sphinx, and push that to github pages.  All done on the gh-pages branch of cime.   wiki content will be deleted.
