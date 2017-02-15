@@ -18,6 +18,8 @@ Only the PR assignee should integrate a branch to master.
 
 Using Jupiter for CIME tutorials?  Get JimE in touch with CMDV-Software folks.
 
+Next meeting will be 3:30pm MT, 2/22/17
+
 # Feb 3, 2017
 
 We looked at documentation with sphinx.  For now, we will maintain .rst files in a cime/doc directory, build html with sphinx, and push that to github pages.  All done on the gh-pages branch of cime.   wiki content will be deleted.
