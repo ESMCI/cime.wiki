@@ -18,8 +18,8 @@ Here are the steps for working with the ESMCI/cime documentation:
 
 * generate the html pages using sphinx by running make in the ~/cime/doc directory
 Note: you may need to update your PATH environment variable to include the 
-path to the sphinx-build script. On the mac, the default location for this script is 
-python-packages/bin/sphinx-build.
+path to the sphinx-build script. On the mac, the default location for this script is: 
+> python-packages/bin/sphinx-build
 
   > make html
   
@@ -38,5 +38,5 @@ Here are some resources for learning markup with reStructuredText and using Sphi
 * [ReST Syntax] (https://wiki.typo3.org/ReST_Syntax)
 * [Sphinx (including how to get Sphinx)] (http://www.sphinx-doc.org/en/stable/)
 
-For Mac users with Macports (CGD folks, IS will install it for you if you don't already have it), I recommend: ::
-% sudo port install py27-sphinx
+For Mac users with Macports (CGD folks, IS will install it for you if you don't already have it), I recommend:
+> sudo port install py27-sphinx
