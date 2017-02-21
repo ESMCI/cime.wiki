@@ -12,24 +12,27 @@ Here are the steps for working with the ESMCI/cime documentation:
 
 * clone the gh-pages branch to your local machine
 
-  ::git clone -b gh-pages https://github.com/ESMCI/cime.git
+ >  git clone -b gh-pages https://github.com/ESMCI/cime.git
 
 * edit the *.rst pages of interest in the ~/cime/doc/source directory
 
 * generate the html pages using sphinx by running make in the ~/cime/doc directory
-::
-  make html
+
+  > make html
 
 Note: you may need to update your PATH environment variable to include the 
 path to the sphinx-build script. On the mac, the default location for this script is:
-::
-  ~/python-packages/bin/sphinx-build
+
+  > ~/python-packages/bin/sphinx-build
   
 * view your changes in a local browser window using::
-::
-  open ~/cime/doc/build/html/index.html
+
+  > open ~/cime/doc/build/html/index.html
 
 * push just your .rst file changes back to the github gh-pages branch.
+
+
+***
 
 Here are some resources for learning markup with reStructuredText and using Sphinx.
 
