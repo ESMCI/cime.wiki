@@ -17,12 +17,10 @@ Here are the steps for working with the ESMCI/cime documentation:
 * edit the *.rst pages of interest in the ~/cime/doc/source directory
 
 * generate the html pages using sphinx by running make in the ~/cime/doc directory
-
-  > make html
-
 Note: you may need to update your PATH environment variable to include the 
 path to the sphinx-build script. On the mac, the default location for this script is:
 
+  > make html
   > ~/python-packages/bin/sphinx-build
   
 * view your changes in a local browser window using::
