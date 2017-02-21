@@ -37,6 +37,7 @@ Here are some resources for learning markup with reStructuredText and using Sphi
 * [reStructuredText Primer] (http://www.sphinx-doc.org/en/stable/rest.html)
 * [ReST Syntax] (https://wiki.typo3.org/ReST_Syntax)
 * [Sphinx (including how to get Sphinx)] (http://www.sphinx-doc.org/en/stable/)
+* [reStructured syntax] (http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#tables)
 
 For Mac users with Macports (CGD folks, IS will install it for you if you don't already have it), I recommend:
 > sudo port install py27-sphinx
