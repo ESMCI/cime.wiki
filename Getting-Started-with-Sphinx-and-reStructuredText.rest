@@ -1,9 +1,9 @@
 The CIME documentation is written using reStructuredText markup language. 
 ReStructuredText is a markup language, like HTML, markdown or latex. 
 
-Sphinx is a tool for publishing reStructuredText documents in other formats such as HTML and PDF.
+Sphinx is a python tool for publishing reStructuredText documents in other formats such as HTML and PDF.
 
-The CIME documntation is stored in the gh-pages branch of the ESMCI/cime repository. 
+The CIME documentation is stored in the gh-pages branch of the ESMCI/cime repository. 
 The sphinx generated HTML pages are accessible from URL: `http://esmci.github.io/cime/doc/build/html/index.html <http://esmci.github.io/cime/doc/build/html/index.html>`_
 
 Here are the steps for working with the ESMCI/cime documentation:
@@ -20,6 +20,11 @@ Here are the steps for working with the ESMCI/cime documentation:
 
   make html
 
+Note: you may need to update your PATH environment variable to include the 
+path to the sphinx-build script. On the mac, the default location for this script is::
+
+  ~/python-packages/bin/sphinx-build
+  
 * view your changes in a local browser window using::
 
   open ~/cime/doc/build/html/index.html
