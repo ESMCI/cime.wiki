@@ -11,8 +11,8 @@ Here are the steps for working with the ESMCI/cime documentation:
 * make sure sphinx is installed on your local machine. See `Installing sphinx <http://www.sphinx-doc.org/en/stable/install.html>`_ for details.
 
 * clone the gh-pages branch to your local machine
-::
-  git clone -b gh-pages https://github.com/ESMCI/cime.git
+
+  ::git clone -b gh-pages https://github.com/ESMCI/cime.git
 
 * edit the *.rst pages of interest in the ~/cime/doc/source directory
 
