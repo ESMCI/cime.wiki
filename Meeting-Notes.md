@@ -1,6 +1,7 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
-# Mar 1, 2017
+# Mar 3, 2017
+Next meeting. 11am MT.
 
 # Feb 22, 2017
 Agenda:  github labels, CIME directory structure,
