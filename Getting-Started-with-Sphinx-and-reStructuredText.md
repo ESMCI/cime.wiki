@@ -27,9 +27,13 @@ path to the sphinx-build script. On the mac, the default location for this scrip
 
   > open ~/cime/doc/build/html/index.html
 
-* push just your .rst file changes back to the github gh-pages branch.
+* push just changes back to the github gh-pages branch.
 
-* push or generate html pages for URL? How does this step work?
+> git push origin gh-pages
+
+The resulting URL with the html generated pages is:
+
+[https://esmci.github.io/cime/doc/build/html/index.html] (https://esmci.github.io/cime/doc/build/html/index.html)
 
 ***
 
