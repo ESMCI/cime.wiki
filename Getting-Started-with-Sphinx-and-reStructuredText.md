@@ -29,6 +29,7 @@ path to the sphinx-build script. On the mac, the default location for this scrip
 
 * push just your .rst file changes back to the github gh-pages branch.
 
+* push or generate html pages for URL? How does this step work?
 
 ***
 
