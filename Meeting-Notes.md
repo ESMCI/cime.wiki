@@ -1,7 +1,30 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
+# Mar 1, 2017
+
 # Feb 22, 2017
 Agenda:  github labels, CIME directory structure,
+
+We discussed proposal for restructuring CIME source directories.  See https://github.com/ESMCI/cime/issues/1178
+What does "share" mean?   Its used by more then one component which implies it must be built early.
+Issue: some driver-specific code has wound up in files that are in "shr".  Separating that out is more work.
+
+Some whole files can be moved.  Will do that in a second pass after moving directories.
+
+Other proposal:  CIME/utils/python  -> CIME/scripts/lib.   Still need CIME/scripts/lib/CIME without major search/replace.
+CIME/utils/python/tests  -> CIME/scripts/tests/
+
+remove CIME/scripts/Testing
+
+CIME/cime_config/buildlib*.  Andy will move to src/buildscripts/.  Jim is rewriting in python.
+
+Remove cime/tests
+
+later:  CIME/scripts/Tools -> CIME/scripts/case_support or case_tools.   Leave CIME/tools.
+
+Who will do this?  Andy
+
+Documentation:  JimE will write about case.build for User's guide.
 
 # Feb 15, 2017
 (temporary day/time change)
