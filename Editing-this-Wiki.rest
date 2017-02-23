@@ -1,7 +1,7 @@
 This wiki contains the Developers guides as well as other pages related to CIME but not the main documentation.
 
 
-Wiki pages can be edited either through the web page (like a wiki) or via a clone of the repository https://github.com/ESMCI/cime.wiki.git (editing source code with your favorite text editor and using git commands to update)
+Wiki pages can be edited either through the web page or via a clone of the repository https://github.com/ESMCI/cime.wiki.git (editing source code with your favorite text editor and using git commands to update)
 
 
 * Editing with a git clone.
