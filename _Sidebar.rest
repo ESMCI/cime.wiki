@@ -4,10 +4,6 @@
 
 `CIME Developer's Guide <CIME-Developers-Guide>`_
 
-`Building a Coupled Model with CIME <BLD-0.0-Building-Coupled_Model>`_
-
-`Miscellanous Tools <MSC-0.0-Miscellanous-Tools>`_
-
 `New CIME features for CESM2.0 <CESM.2.0-Whats-New>`_
 
 `CIME developers meeting notes <Meeting-Notes>`_
