@@ -2,8 +2,6 @@
 
 `What is CIME? <What-is-CIME>`_
 
-`CIME User's Guide <CIME-Users-Guide>`_
-
 `CIME Developer's Guide <CIME-Developers-Guide>`_
 
 `Building a Coupled Model with CIME <BLD-0.0-Building-Coupled_Model>`_
