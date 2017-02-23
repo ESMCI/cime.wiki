@@ -3,7 +3,7 @@ ReStructuredText is a markup language, like HTML, markdown or latex.
 
 Sphinx is a python tool for publishing reStructuredText documents in other formats such as HTML and PDF.
 
-The CIME documentation is stored in the gh-pages branch of the ESMCI/cime repository. 
+The CIME documentation is stored in the "gh-pages" branch of the ESMCI/cime repository. 
 The sphinx generated HTML pages are accessible from URL [http://esmci.github.io/cime/doc/build/html/index.html](http://esmci.github.io/cime/doc/build/html/index.html)
 
 Here are the steps for working with the ESMCI/cime documentation:
@@ -16,7 +16,7 @@ Here are the steps for working with the ESMCI/cime documentation:
 
 * edit the *.rst pages of interest in the ~/cime/doc/source directory
 
-* generate the html pages using sphinx by running make in the ~/cime/doc directory
+* generate the html pages using sphinx by running "make html" in the ~/cime/doc directory
 Note: you may need to update your PATH environment variable to include the 
 path to the sphinx-build script. On the mac, the default location for this script is: 
 > python-packages/bin/sphinx-build
@@ -27,9 +27,13 @@ path to the sphinx-build script. On the mac, the default location for this scrip
 
   > open ~/cime/doc/build/html/index.html
 
-* push just changes back to the github gh-pages branch.
+* commit your .rst changes to the gh-pages branch.  Keep .rst commits separate from any others.
+
+* _push just those rst changes_ back to the github gh-pages branch.
 
 > git push origin gh-pages
+
+* _when you are done writing docs for the day_, make a single commit for all the changes in doc/build and push that to the gh-pages branch.
 
 The resulting URL with the html generated pages is:
 
