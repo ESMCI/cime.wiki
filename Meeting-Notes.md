@@ -1,7 +1,31 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
+# Mar 10, 2017
+Next meeting.
+
 # Mar 3, 2017
-Next meeting. 11am MT.
+
+How to make changes to documentation.  Make a PR?  Ask in Slack?  Just push directly to gh-pages unless you really want someone to review it.
+
+"full" "active" "prognostic" all mean the same thing.  Lets use just one in documentation.  DECISION:  "active".
+
+The 5.2 series of tags ends with the old directly structure.  Switch to 5.3
+
+JSON vs. XML.  MOM6 developer asked about JSON.  Its similar in concept to XML.  Cleaner.  More python-like.  Has more types.  Doesn't have a native analog to attributes.  At one point, JimF wanted to convert all our XML to JSON.
+
+License for an official release.  Use BSD 3-clause?  Current license is the UCAR one, very permissive and very similar to the MPAS one.  Just need to add a Copyright in the top LICENSE.TXT
+
+Possible banner for every file:
+> ! Copyright and license information can be found in the LICENSE.TXT file
+> ! distributed with this code, or at http://github.com/ESMCI/cime/LICENSE.TXT
+> !
+> !|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+Current big picture for CIME:  Mostly doing documentation, getting models up to latest CIME, hardening.  No big development pushes.
+CMDV is working on CMake build system.  ACME working on ne4 compsets.
+
+Ideas for future development:  All seq_fields_mod fields be set at runtime.  Better naming convention.  Code generation for the fields.
+Better way of specifying pe layouts.  config_pes still to repetitive or not picking up right layout.
 
 # Feb 22, 2017
 Agenda:  github labels, CIME directory structure,
