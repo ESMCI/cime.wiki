@@ -1,7 +1,17 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
 # Mar 10, 2017
-Next meeting.
+Looked at waffle board.  Closed some old issues.
+
+We looked at new tools to make web pages showing all the namelist variables that are in xml for each model.  (Also, all namelist variables for a model should be in xml.)  These tools will be checked in.
+Its a standalone page so can be dropped in anywhere.  Not clear if github pages will make it inherit any of the style.
+We'll just put the driver and data model namelists with the CIME github pages.
+
+We looked at readthedocs.org to host our Sphinx-generated documentation.  It has a different skin, different URL.  But it will do the generation of the html and keep it out of our repo.
+
+Talked about licensing, copyright.  CIME5 will have copyrights for UCAR, Sandia, Argonne.  License will be BSD 3-clause.
+License:  GPTL needs at lest the LGPL.  Would prefer BSD 3-clause.
+
 
 # Mar 3, 2017
 
