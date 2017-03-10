@@ -1,7 +1,5 @@
 `Home <Home>`_
 
-`What is CIME? <What-is-CIME>`_
-
 `CIME Developer's Guide <CIME-Developers-Guide>`_
 
 `New CIME features for CESM2.0 <CESM.2.0-Whats-New>`_
