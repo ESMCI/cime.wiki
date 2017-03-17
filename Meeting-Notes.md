@@ -1,5 +1,23 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
+# Mar 17, 2017
+
+JimE is working on setting array elements in a Fortran namelist.  Had to redo some low-level data structures.
+
+To be added to coupler:  passing ozone from atm to land.  Also nitrogen deposition.
+
+Discussion on adding robustness.  Using st-archiver, can make an "interim restart directory".  For restarts that are created during a run.  To start out from them, need to have a consistent collection.  st-archiver will create directories with consistent sets.
+Situation:  run for 1 years,  write restarts every month.  Say you die in month 6.  Call short-term archiver, it will create restart directories for all 5 complete sets.  Really useful for backing up to a restart prior to the current period.
+
+Can test the recover part without a true fail.  Can test fail detection by just running on Titan.
+
+Archive script can be run at command line.
+
+CESM and CIME updating.  CSEG only makes changes in ESMCI.  Lag between making changes and exposing them to CESM is a couple of days at most.  CESM actually points to fork of ESMCI/cime in CESM-Development.  CESM-Development/cime is a mirror of ESMCI/cime.
+
+Looked at the waffle board and the backlog.
+
+
 # Mar 10, 2017
 Looked at waffle board.  Closed some old issues.
 
