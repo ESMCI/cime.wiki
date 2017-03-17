@@ -33,6 +33,12 @@ The above command invokes "code_checker" that lives in scripts/Tools. It support
 
 `scripts/Tools/advanced-py-prof `  Will profile your python code.
 
+**Useful**
+
+python doctest (https://docs.python.org/2/library/doctest.html) is used in many of the modules and the doctests are run as part of the A_RunUnitTests portion of scripts_regression_tests.py 
+It's also possible to run doctest on an individual file.  To do this you would run
+`PYTHONPATH=$CIMEROOT/scripts/lib python -mdoctest testthis.py ` where testthis.py is the module you are interested in testing.
+
 **Continuous Intgeration Testing**
 
 CIME uses Jenkins to run scripts_regression_tests nightly.  Latest results are on http://my.cdash.org/index.php?project=CIME.
