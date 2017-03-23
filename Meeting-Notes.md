@@ -1,5 +1,9 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
+# Mar 24, 2017
+Agenda:  protecting Titan.  Finding and recovering useful old use modes.  case.run doing to much.
+
+
 # Mar 17, 2017
 
 JimE is working on setting array elements in a Fortran namelist.  Had to redo some low-level data structures.
