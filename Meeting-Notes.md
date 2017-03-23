@@ -1,5 +1,9 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
+"Waffle board" refers to https://waffle.io/ESMCI/cime
+
+Testing dashboard: http://my.cdash.org/index.php?project=CIME
+
 # Mar 24, 2017
 Agenda:  protecting Titan.  Finding and recovering useful old use modes.  case.run doing to much.
 
