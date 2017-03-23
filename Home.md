@@ -8,5 +8,9 @@ See sidebar for additional documentation.
 
 CIME is pronounced 'seem'.
 
-See [Editing this WIki](Editing-this-Wiki)
+Issues:  https://waffle.io/ESMCI/cime
 
+Testing Dashboard:  http://my.cdash.org/index.php?project=CIME
+
+
+CIME is developed by the ACME and CESM projects.
