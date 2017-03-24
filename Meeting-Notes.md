@@ -4,8 +4,26 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Mar 31, 2017
+JimE will be out.
+Agenda: safe ways of running the archiver while another job is running.
+
 # Mar 24, 2017
 Agenda:  protecting Titan.  Finding and recovering useful old use modes.  case.run doing to much.
+
+We are slowly recovering Titan ability with cime5.2.  Multiple compiler support may be broken in 5.2 with the old config_compilers format.  CSEG is using new format AND testing multiple compilers.  ACME doesn't test multiple compilers.  Users noticed.
+
+We can make an X case that mimics the Titan layout.   JimF has a machine-neutral way of testing the aprun format with a doctest.  Will assert the current aprun command.  Now in scripts_regression on the ACME side.
+
+Short term archiving:  Its definitely limiting to always run short-term archive in a separate job.  But there are options for getting it through NERSC queues by using "transfer queue" at NERSC.  We will add back the ability run archiving with the batch run as an option.
+
+We made changes for MPAS.  In the python scripts.   Need another pass through config_archive.xml.  To much of assumed naming convention in the code.  Need to just key off a string that is specified per model.
+
+Short-term archiving with RESUBMIT not working yet with MPAS.  Rob needs to investigate more.
+
+Need to shorten the CIME update time from ESMCI to ACME.   Something to try:  test ACME master against ESMCI master using a temporary clone of ESMCI/cime in place of AMCE/cime.
+
+Calling preview_namelist:  Yes its done twice in a submit.  The first one is to account for changes between building and submitting.  The last one, in case.run, is in case people edit namelists while the job is waiting in the queue.   We can add an option to not do that and just tell CIME the namelists will stay untouched after case.submit.   Can we also check to see if an env file was changed?  Maybe.  Need to understand more about which env files can affect the namelists.
 
 
 # Mar 17, 2017
