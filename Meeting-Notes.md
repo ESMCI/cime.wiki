@@ -4,9 +4,23 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Apr 7, 2017
+Mariana will be out.
+
 # Mar 31, 2017
-JimE will be out.
-Agenda: safe ways of running the archiver while another job is running.
+
+We discussed PR with ACME changes to 5.2.  JimE needs to look at it.  Should go in early next week.
+
+Data models:  lots of hard-wired parameters.  Indexes that had to be lined up.  Easy to mess up and get garbage.  Mariana is fixing.
+
+Mariana added sections to UG about manage_case.  
+
+RESUBMIT and ARCHIVE.   Archiver will copy to archive all restart/history, will copy back last restart even if not resubmitting.  So run directory is always ready to run.   The copy back isn't working for MPAS.
+
+Archiver still has lots of fragility.  It should work in a short 5 day run with no history.  Didn't used to.
+Calling it with a specific year: probably won't work.  Hard to tell which history files are save to move.
+
+Ask Alice:  does CSEG run diagnostics on data in short term archive?
 
 # Mar 24, 2017
 Agenda:  protecting Titan.  Finding and recovering useful old use modes.  case.run doing to much.
