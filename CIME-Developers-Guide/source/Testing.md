@@ -43,6 +43,41 @@ It's also possible to run doctest on an individual file.  To do this you would r
 
 CIME uses Jenkins to run scripts_regression_tests nightly.  Latest results are on http://my.cdash.org/index.php?project=CIME.
 
+**What if something fails?**
+
+scripts_regression_tests.py outputs one line for each test class (some classes include more than one test).  If the test passes that line will look like:
+
+`test_a_createnewcase (__main__.J_TestCreateNewcase) ... ok`
+
+if however the test fails that line will look like:
+
+`test_build_time_base_flags (__main__.H_TestMakeMacros)`
+`Test selection of base flags based on build-time attributes. ... FAIL`
+
+After all tests have completed, more detailed output will be printed for failed tests:
+
+`FAIL: test_build_time_base_flags_same_parent (__main__.I_TestCMakeMacros)`
+
+`Test selection of base flags in the same parent element.`
+
+`----------------------------------------------------------------------`
+
+`Traceback (most recent call last):`
+
+  `File "./scripts_regression_tests.py", line 1800, in test_build_time_base_flags_same_parent`
+
+    `tester.assert_variable_equals("FFLAGS", "-O2")`
+
+  `File "./scripts_regression_tests.py", line 1599, in assert_variable_equals`
+
+    `self.parent.assertEqual(self.query_var(var_name, env, var), value)`
+
+`AssertionError: '-O3' != '-O2'`
+
+If you want to rerun just the failed test you can do it by specifying the test name on the command line:
+
+`scripts_regression_tests.py H_TestMakeMacros`
+
 ------------
 Changes to Fortran or to the test scripts in SystemTests
 ------------
