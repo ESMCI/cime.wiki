@@ -4,8 +4,13 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+Apr 14, 2017
+Agenda:  CIME documentation organization.  "basic" vs. "advanced" use.
+
 # Apr 7, 2017
-Mariana will be out.
+Mariana was absent.
+
+We went through the Waffle board concentrating on old issues that have never been assigned.  Rob will send email asking authors to look at them.
 
 # Mar 31, 2017
 
