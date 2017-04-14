@@ -3,9 +3,18 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Apr 21, 2017
+Meet back at regular time of 11am MT/noon CT.
 
-Apr 14, 2017
-Agenda:  CIME documentation organization.  "basic" vs. "advanced" use.
+# Apr 14, 2017
+Upcoming data model cleanup from Mariana.  Rob will review for ACME.
+
+Proposed --script-root option to create_newcase is fine.  JimF will implement.
+
+Documentation:  we'll combine Parts 2 and 3 using the Part 2 title until we think of a better one.
+
+Github issue cleanup:  everyone needs more time to go through the old issues and see if they're still relevant.
+
 
 # Apr 7, 2017
 Mariana was absent.
