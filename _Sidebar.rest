@@ -6,6 +6,8 @@
 
 `CIME developers meeting notes <Meeting-Notes>`_
 
+`CIME development plans <CIME-Development-Plans>`_
+
 `Editing this Wiki <Editing-this-Wiki>`_
 
 `Working with Sphinx and ReST <Getting-Started-with-Sphinx-and-reStructuredText>`_
