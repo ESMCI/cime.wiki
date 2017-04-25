@@ -1,3 +1,5 @@
+## Getting Started
+
 The CIME documentation is written using reStructuredText markup language. 
 ReStructuredText is a markup language, like HTML, markdown or latex. 
 
@@ -12,14 +14,13 @@ Here are the steps for working with the ESMCI/cime documentation:
 
 * clone the gh-pages branch to your local machine
 
- >  git clone -b gh-pages https://github.com/ESMCI/cime.git
+  > git clone -b gh-pages https://github.com/ESMCI/cime.git
 
 * edit the *.rst pages of interest in the ~/cime/doc/source directory
 
 * generate the html pages using sphinx by running "make html" in the ~/cime/doc directory
 Note: you may need to update your PATH environment variable to include the 
-path to the sphinx-build script. On the mac, the default location for this script is: 
-> python-packages/bin/sphinx-build
+path to the sphinx-build script. On the mac, the default location for this script is python-packages/bin/sphinx-build.
 
   > make html
   
@@ -31,13 +32,31 @@ path to the sphinx-build script. On the mac, the default location for this scrip
 
 * _push just those rst changes_ back to the github gh-pages branch.
 
-> git push origin gh-pages
+  > git push origin gh-pages
 
 * _when you are done writing docs for the day_, make a single commit for all the changes in doc/build and push that to the gh-pages branch.
 
 The resulting URL with the html generated pages is:
 
 [https://esmci.github.io/cime/doc/build/html/index.html] (https://esmci.github.io/cime/doc/build/html/index.html)
+
+## Avoiding Conflicts
+
+* Feel free to generate the html locally as often as you want, but do not commit the regenerated html yet
+
+* When you're finished with your changes, do:
+
+  > git checkout -- doc/build
+
+this resets the generated html to whatever it was on the remote
+
+* Do the following in rapid succession to avoid conflicts:
+
+  > git pull
+
+  > make html
+
+  > git push
 
 ***
 
