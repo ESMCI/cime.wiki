@@ -3,8 +3,13 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# May 5, 2017
+
+# Apr 26, 2017
+(special day/time)
+
 # Apr 21, 2017
-Meet back at regular time of 11am MT/noon CT.
+(cancelled)
 
 # Apr 14, 2017
 Upcoming data model cleanup from Mariana.  Rob will review for ACME.
