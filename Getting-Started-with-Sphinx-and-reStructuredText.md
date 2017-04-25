@@ -38,7 +38,7 @@ path to the sphinx-build script. On the mac, the default location for this scrip
 
 The resulting URL with the html generated pages is:
 
-[https://esmci.github.io/cime/doc/build/html/index.html] (https://esmci.github.io/cime/doc/build/html/index.html)
+(https://esmci.github.io/cime/doc/build/html/index.html)
 
 ## Avoiding Conflicts
 
