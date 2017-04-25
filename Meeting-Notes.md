@@ -3,10 +3,12 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+
 # May 5, 2017
 
 # Apr 26, 2017
 (special day/time)
+Agenda:  where to put unit_testing.
 
 # Apr 21, 2017
 (cancelled)
