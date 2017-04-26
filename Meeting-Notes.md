@@ -4,11 +4,27 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
-# May 5, 2017
+# May 3, 2017
 
 # Apr 26, 2017
-(special day/time)
-Agenda:  where to put unit_testing.
+(new day/time)
+
+GLC changes PR.  CESM needs this for next alpha tag.  Time critical.  Rob will review.
+
+Upcoming PR from John Truesdell:  Fixes bug in coupler diagnostics.  When sea-ice melts, water flux needs to be added.
+Were seeing inconsistency in water conservation between POP and CPL.  POP was right, CPL was missing this term.  John will add issue describing problem.
+
+Also coming up:  Aquaplanet functionality moving to DOCN.  Should be backwards compatible.  Will simplify use of aquaplanet.  Currently CAM-based aquaplanet uses CAM decomp, CAM datatypes.  Will also bring in a slab ocean capability.  aquaplanet currently used analytic function SSTs.
+
+Unit_testing:  we'll move it and clean it up.
+
+Long-term archiving:  should we support it?   A long-lived branch is adding tons of complexity.  External tools can do better.   Current lt-archive is in bash and only recognizes 2 layers of directories in short-term.  Short-term is adding more.  queue dependency issue:  depends on success of short.  Can't restart.  Might run at same time as short-term.
+
+decision: we will remove bash lt_archive.sh script.  Can't pythonize/test/support it.
+
+user_nl files.  Long term: need to better define what these files do. What are the rules? Possibly convert to a different language.  Short term: need it working "good enough" for release.  People have written scripts on top of current user_nl.  usermods also alter these.  user_nl should allow fortran namelist standard at a minimum.  We can add if we support it.
+
+We will move our meeting times to Wednesday 1pm MT/ 2pm CT.
 
 # Apr 21, 2017
 (cancelled)
