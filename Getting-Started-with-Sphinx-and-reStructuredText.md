@@ -58,6 +58,36 @@ this resets the generated html to whatever it was on the remote
 
   > git push
 
+## Generating PDF
+
+The conf.py file in the gh-pages can generate a PDF version of the documentation using a sphinx module add-on as follows:
+
+1. Install rst2pdf
+ - use your package manager (or)
+ - pip install rst2pdf (or)
+ - easy_install rst2pdf
+
+2. Add rst2pdf to the list of extensions in conf.py
+
+   extensions = ['rst2pdf.pdfbuilder']
+
+This list will be empty if you accepted the defaults when the project was setup. If not, just append 'rst2pdf.pdfbuilder' to the list.
+
+3. Add a pdf_documents variable to conf.py
+
+   pdf_documents = [(master_doc, u'CIME_Users_Guide', u'CIME Users Guide (PDF)', u'list-of-authors'),]
+
+For all supported options, please check the manual The Rst2pdf Handbook
+ There is also a Sphinx related section towards the end of the manual.
+
+4. Generate pdf
+
+   > sphinx-build -b pdf source build/pdf
+
+The generated pdf will be in the build/pdf directory.
+
+For convenience, you can add this command to Makefile/make.bat (Windows)
+
 ***
 
 Here are some resources for learning markup with reStructuredText and using Sphinx.
