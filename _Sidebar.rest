@@ -8,6 +8,8 @@
 
 `CIME development plans <CIME-Development-Plans>`_
 
+`History <History>`_
+
 `Editing this Wiki <Editing-this-Wiki>`_
 
 `Working with Sphinx and ReST <Getting-Started-with-Sphinx-and-reStructuredText>`_
