@@ -5,6 +5,7 @@ The joint CIME development team has weekly telecons to coordinate development. M
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 # May 3, 2017
+Agenda:  version numbering.
 
 # Apr 26, 2017
 (new day/time)
