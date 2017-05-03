@@ -3,9 +3,30 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# May 10, 2017
+Agenda: version numbering, cime adjective.
 
 # May 3, 2017
 Agenda:  version numbering.  Cime adjective, development priorities.
+
+New science requirements for CIME: why now?   Example: no one realized that nitrogen deposition required changes to CIME (more fields being passed).  Example 2:  scientists didn't communicate that they wanted aquaplanet in data ocn.
+"customer" not clearly defining requirements.
+
+Why is the backlog staying high?   More users means more issues.   Both added (Jason, Erich) and lost (Michael) developer time.  JimF: focus on velocity of fixing issues.  "velocity" = issues closed per week.  But we're not really doing scrum.
+Some issues are harder then others but no extra credit for closing those.
+
+Are we changing to fast?  Maybe.  Testing still can't catch everything. Also still "old" parts of CIME in the component models doing things like single instead of double dash.  Redo single dash as warning instead of error.
+
+Can't break scientists workflow anymore.  ACME now has run_acme script on master with CIME itself.  Branch that updates cime could also update run_acme.  Need to test run_acme on same machines scientists use.
+
+Long term archiving completely removed. No DOUT_L, no lt-archive batch job.  See last weeks notes.
+
+ERP test:  was broken on ESMCI (but not in the ACME master).  Still trying to confirm its fixed.
+
+CESM and ACME will do more testing of CIME within fully coupled cases.
+
+No decision yet on which adjective to use in documentation.
+
 
 # Apr 26, 2017
 (new day/time)
