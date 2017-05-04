@@ -16,9 +16,9 @@ Here are the steps for working with the ESMCI/cime documentation:
 
   > git clone -b gh-pages git@github.com:ESMCI/cime.git gh-pages
 
-* edit the *.rst pages of interest in the ~/cime/doc/source directory
+* edit the *.rst pages of interest in the gh-pages/doc/source directory
 
-* generate the html pages using sphinx by running "make html" in the ~/cime/doc directory
+* generate the html pages using sphinx by running "make html" in the gh-pages/doc directory
 Note: you may need to update your PATH environment variable to include the 
 path to the sphinx-build script. On the mac, the default location for this script is python-packages/bin/sphinx-build.
 
@@ -26,7 +26,7 @@ path to the sphinx-build script. On the mac, the default location for this scrip
   
 * view your changes in a local browser window using::
 
-  > open ~/cime/doc/build/html/index.html
+  > open gh-pages/doc/build/html/index.html
 
 * commit your .rst changes to the gh-pages branch.  Keep .rst commits separate from any others.
 
