@@ -14,7 +14,7 @@ Here are the steps for working with the ESMCI/cime documentation:
 
 * clone the gh-pages branch to your local machine
 
-  > git clone -b gh-pages https://github.com/ESMCI/cime.git
+  > git clone -b gh-pages git@github.com:ESMCI/cime.git gh-pages
 
 * edit the *.rst pages of interest in the ~/cime/doc/source directory
 
