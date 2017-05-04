@@ -10,7 +10,7 @@ The sphinx generated HTML pages are accessible from URL [http://esmci.github.io/
 
 Here are the steps for working with the ESMCI/cime documentation:
 
-* make sure sphinx is installed on your local machine. See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details. If you use homebrew, you can run 'brew install sphinx'.
+* make sure sphinx is installed on your local machine. See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details.
 
 * clone the gh-pages branch to your local machine
 
