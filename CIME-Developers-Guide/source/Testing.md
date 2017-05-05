@@ -31,6 +31,8 @@ This will run X and A system tests (the same as what you get from running `./cre
 
 The above command invokes "code_checker" that lives in scripts/Tools. It supports checking the full code base in parallel and checking individual files. It also encapsulated the pylint settings that the team has agreed upon.
 
+For more information on using scripts_regression_tests, see the [CIME manual](http://esmci.github.io/cime/doc/build/html/users_guide/testing.html#scripts-regression-tests)
+
 `scripts/Tools/advanced-py-prof `  Will profile your python code.
 
 **Useful**
