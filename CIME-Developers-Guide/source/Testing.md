@@ -12,11 +12,16 @@ CIME uses doctest and unittest for unit testing, and unittest for regression tes
 
 Run the regression test suite.
 
-cd to utils/python/tests ::
+cd to scripts/tests ::
 
-   ./scripts_regression_tests.py
+   ./scripts_regression_tests.py > scripts_regression_tests.out 2>&1
 
-This will run X and A system tests (the same as what you get from running `./create_test cime_developer`) in addition to the python-specific tests. If you want to skip the system tests, you can add `--fast`, but running the system tests is required prior to making a pull request.
+This will run X and A system tests (the same as what you get from running `./create_test cime_developer`) in addition to the python-specific tests. If you want to skip the system tests, you can add `--fast`, but running the system tests is required prior to making a pull request. Capturing the output as shown above allows you to either verify that all tests pass or track down a problem.
+
+The indication that all tests passed is from the last line of the captured output:
+`All pass, removing directory: <scratch>/scripts_regression_test.date_time`
+
+If errors are indicated, see the **What if something fails?** section below.
 
 ** On Yellowstone **
 
