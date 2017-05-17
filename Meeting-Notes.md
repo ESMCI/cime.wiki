@@ -5,7 +5,40 @@ The joint CIME development team has weekly telecons to coordinate development. M
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 # May 17, 2017
-Agenda:  version numbering, CESM2 freeze.
+Agenda:  version numbering, CESM2 freeze, multiple couplers.
+
+CESM2 freeze has been pushed by 2 weeks.
+
+Latest tag is cime3.5.0-alpha15.
+We'll stay in alpha.  Start beta when we have all the features we think we need.
+
+cime 5.3.0 will be the the version in the CESM2 release.
+
+Things still needed by CESM:  In their config:  grids, mapping files.
+Data models:  fixes for spinup.  Multi-coupler.  A performance gain for multi-instance which is used in data assimilation.
+Rafaelle had a way of doing it with minimum changes.
+
+New user mods:  you can user mod directories that change behavior for many compsets or just one.  Very powerful.  Allows setting up dependencies across components.
+
+github issue labels:  go back to something like CESM-development had.
+Need more "types"
+Can get rid of "fixed in python"
+machine -> machine specifc
+driver_cpl -> mct driver
+scripts -> userinterface
+share -> src_share
+
+tests -> SystemTests
+new:  UnitTests
+tools:  keep for cime/tools
+
+python:
+User-interface:
+CIMElib:
+auxtools:
+
+A technical writer is working on CIME User's Guide.  Part 1 and 2.
+Will spend about 2 weeks (40 hours).  We will then review.
 
 
 # May 10, 2017
