@@ -95,7 +95,7 @@ If there are changes to Fortran code in CIME or to the scripts in <root>/utils/p
 
     ./create_test cime_developer
 
-Note: The list of cime_developer tests is defined in `cime/utils/python/update_acme_tests.py`
+Note: The list of cime_developer tests is defined in `cime/scripts/lib/update_acme_tests.py`
 
 As noted under "Changes to python", the cime_developer system tests are run automatically if you run scripts_regression_tests.py without the `--fast` argument - so if you have already run that, you do not have to separately run the above command.
 
