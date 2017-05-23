@@ -1,9 +1,11 @@
 CIME uses  a simplified version of the branching model described in [gitworkflows(7)](https://www.kernel.org/pub/software/scm/git/docs/gitworkflows.html), minus the pu (proposed updates), next and single maint branches described there.
 
-Before working on a new feature, or a bug fix, make sure there is an issue related to the work and assign yourself to it. Also, make sure no one is already working on the same issue.
-
 All new features should start as a branch from master. Each feature is developed in a separate feature branch, allowing the individual features to be merged and improved independently.
 
+# Creating Issues
+Before working on a new feature, or a bug fix, make sure there is an issue related to the work and assign yourself to it. Also, make sure no one is already working on the same issue.
+
+# Creating a Feature Branch
 Start a feature branch from the most recent version of master that passed the testing. To find this version:
 
 1. Go to the [CIME CDash dashboard](http://my.cdash.org/index.php?project=CIME)
@@ -16,14 +18,15 @@ Start a feature branch from the most recent version of master that passed the te
 
 5. Find the commit in the output that looks like this:
 
-    ```
-Testing commit 421b173d8f42c926a299e5e8e0efe46e699597cb
+    ```  Testing commit 421b173d8f42c926a299e5e8e0efe46e699597cb
 Using cime_model = cesm
     ```
 
 6. Create your branch off of this commit
 
 When a feature is ready for testing, developers should run tests as described in [[Testing]]. Once it is considered stable, make a "Pull Request" on github to request merging the topic branch to master.  Someone besides the developer must approve, and optionally perform, the merge.  The new master will be tested in the nightly testing. In this model, master should be fairly stable.
+
+# Bug Fix Branches
 
 Bug fixes should start from the earliest commit that introduced the bug:  git branch username/component/bug-fix commit-with-bug.
 
