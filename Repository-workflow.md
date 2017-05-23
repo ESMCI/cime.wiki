@@ -6,7 +6,7 @@ All new features should start as a branch from master. Each feature is developed
 Before working on a new feature, or a bug fix, make sure there is an issue related to the work and assign yourself to it. Also, make sure no one is already working on the same issue.
 
 # Adding Labels
-Every issue should have on or more labels from https://github.com/ESMCI/cime/labels as described below.   
+Every issue should have one or more labels from https://github.com/ESMCI/cime/labels as described below.   
 
 "may" means adding that label is optional
 
