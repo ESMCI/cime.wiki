@@ -5,6 +5,58 @@ All new features should start as a branch from master. Each feature is developed
 # Creating Issues
 Before working on a new feature, or a bug fix, make sure there is an issue related to the work and assign yourself to it. Also, make sure no one is already working on the same issue.
 
+# Adding Lables
+Every issue should have on or more labels as described below.
+
+"may" means adding that label is optional
+"must" means one label from that category must be on every issue.
+
+topic = "tp".  PR or issue.  Area of CIME it concerns.  An issue/PR **must** have one of these.  Add more if the PR touches code in multiple areas of CIME.
+```
+tp: data models
+tp: dead models
+tp: stub models
+tp: documentation - gh-pages or READMEs or other in-code docs
+tp: drv mct
+tp: src shr
+tp: user interface (scripts in cime/scripts or ones created by create_newcase)
+tp: sys test 
+tp: unit test
+tp: CIMElib (anything in cime/scripts/lib not part of user int or tests)
+tp: script tools  (things in cime/scripts/Tools)
+tp: tools  (things in cime/tools
+tp: config (things in cime/config but not the model-specific dirs)
+```
+type = "ty".  issue or PR.  **Must** have one
+```
+ty: Bug   - issue that is a bug report
+ty: Bug fix  - PR that fixes a bug.
+ty: Enhancement  - use on issue that requests the Enchancement and PR that implements it)
+ty: Discussion  - for issues that are just to discuss something
+ty: Question - issues that ask a question
+```
+
+impact = "imp".  PR-only.  A PR **may** have at least one of these labels.
+```
+imp: non-BFB
+imp: Climate Changing      (implies non-BFB)
+imp: backwards incompat
+If there is no imp label, the PR is assumed to be BFB and preserves backwards compatibility.
+```
+status = "st".   A _closed_ issue **may** have one of these labels.
+```
+st: dup   - issue is a duplicate of a previous issue.
+st: invalid - not a real issue or not one that involves CIME.
+st: wontfix - a real issue but won't fix/resolve it.
+Closed issues without an st label were fixed/resolved by a PR or otherwise completed.
+```
+others labels without a prefix:
+```
+Critical - add to any issue or PR that needs immediate attention.
+acme-only - add to any issue or PR for code in cime/config/acme
+cesm-only - add to any issue or PR for code in cime/config/cesm
+```
+
 # Creating Branches
 
 ## Feature Branch
