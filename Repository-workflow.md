@@ -58,6 +58,7 @@ Closed issues without an st label were fixed/resolved by a PR or otherwise compl
 others labels without a prefix:
 ```
 Critical - add to any issue or PR that needs immediate attention.
+Low Priority - add to any issue or PR that does not need to be addressed soon
 acme-only - add to any issue or PR for code in cime/config/acme
 cesm-only - add to any issue or PR for code in cime/config/cesm
 ```
