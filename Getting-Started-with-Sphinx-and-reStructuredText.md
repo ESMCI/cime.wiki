@@ -1,101 +1,138 @@
 ## Getting Started
 
-The CIME documentation is written using reStructuredText markup language. 
-ReStructuredText is a markup language, like HTML, markdown or latex. 
+The CIME documentation is written in
+[reStructuredText](http://www.sphinx-doc.org/en/stable/rest.html) (a markup language, like HTML,
+markdown or latex; see the bottom for some helpful resources) and is converted to publishable website by
+[Sphinx](http://www.sphinx-doc.org/en/stable/index.html). Sphinx can also generate the
+documentation in many other formats, such as PDF and LaTeX. 
 
-Sphinx is a python tool for publishing reStructuredText documents in other formats such as HTML and PDF.
+The CIME documentation is stored in the `doc/source` directory of the
+[ESMCI/cime](https://github.com/ESMCI/cime) repository, and Sphinx will generate the documentation
+into the `doc/build` directory. 
 
-The CIME documentation is stored in the "gh-pages" branch of the ESMCI/cime repository. 
-The sphinx generated HTML pages are accessible from URL [http://esmci.github.io/cime/doc/build/html/index.html](http://esmci.github.io/cime/doc/build/html/index.html)
+*Note: the `build` directory is ignored and nothing below it should be committed to the repository.*
 
-Here are the steps for working with the ESMCI/cime documentation:
+When the documentation is published to <http://esmci.github.io/cime/>, the Sphinx generated HTML
+website (in `doc/build/html`) will be copied into the *orphaned* `gh-pages` CIME branch. 
 
-* make sure sphinx is installed on your local machine. See [Installing sphinx] (http://www.sphinx-doc.org/en/stable/install.html) for details. The easiest way to install is 'pip install sphinx'.
+The next two sections describe how to work with and publish the documentation. 
 
-* clone the gh-pages branch to your local machine
 
-  > git clone -b gh-pages git@github.com:ESMCI/cime.git gh-pages
+### Working with the docs
 
-* edit the *.rst pages of interest in the gh-pages/doc/source directory
+*Note: for the purposes of these instructions, we will refer to the local directory containing your
+developmental clone (or fork) of CIME as `$CIME`.*
 
-* generate the html pages using sphinx by running "make html" in the gh-pages/doc directory
-Note: you may need to update your PATH environment variable to include the 
-path to the sphinx-build script. On the mac, the default location for this script is python-packages/bin/sphinx-build.
+The CIME documentation is contained within the `$CIME/doc/source` directory. When developing a
+feature, the documentation can be updated accordingly (if needed) by editing the reStructuredText
+files in `$CIME/doc/source`, and an updated version of the documentation should be built to verify
+your changes.
 
-  > make html
-  
-* view your changes in a local browser window using::
+To build the documentation, you will need to have sphinx installed on your local machine (see
+[Installing sphinx](http://www.sphinx-doc.org/en/stable/install.html) for details). The easiest way
+to install sphinx is by using `pip`:
 
-  > open gh-pages/doc/build/html/index.html
+```sh
+pip install sphinx
+```
 
-* commit your .rst changes to the gh-pages branch.  Keep .rst commits separate from any others.
+*Note: you may need to update your PATH environment variable to include the 
+path to the sphinx-build script. On a mac, the default location for this script is
+`python-packages/bin/sphinx-build`.*
 
-* _push just those rst changes_ back to the github gh-pages branch.
+*Note: For Mac users with Macports (CGD folks, IS will install it for you if you don't already have
+it), I recommend: `sudo port install py27-sphinx`*
 
-  > git push origin gh-pages
+Then you can build the documentation by navigating to `$CIME/doc` and issuing this command:
 
-* _when you are done writing docs for the day_, make a single commit for all the changes in doc/build and push that to the gh-pages branch.
+```sh
+make html
+```
 
-The resulting URL with the html generated pages is:
+which will generate an HTML version of the website in `$CIME/doc/build/html`. You can view
+the documentation locally in your favorite web browser. 
 
-(https://esmci.github.io/cime/doc/build/html/index.html)
 
-## Avoiding Conflicts
+### Publishing the docs
 
-* Feel free to generate the html locally as often as you want, but do not commit the regenerated html yet
+When a feature is complete and merged into master, the updated documentation will need to be
+published. 
 
-* When you're finished with your changes, from the doc subdirectory:
+Because the published documentation lives in an orphaned `gh-pages` branch, it is best to
+have a separate clone of just the `gh-pages` branch outside of your CIME development clone (or
+fork). First navigate out of your CIME clone to where you'd like to keep a copy of the published
+documentation and issue these commands:
 
-      git checkout -- doc/build
+```sh
+git clone -b gh-pages git@github.com:ESMCI/cime.git cime-gh-pages
+export CIMEDOCS=$PWD/cime-gh-pages
+```
 
-this resets the generated html to whatever it was on the remote
+*Note: If you're working in a fork, make sure to check out the `gh-pages` branch from your fork, NOT
+ESMCI/cime.*
 
-* Do the following in rapid succession to avoid conflicts:
+Then, you can navigate back into your development clone, and build a clean version of the
+documentation:
 
-      git pull
-      make html
-      git add ...
-      git commit -m "Update html"
-      git push
+```sh
+cd $CIME/doc
+make clean
+make html
+```
+
+Now, copy the generated website to your `gh-pages` clone, and commit the new website:
+
+```sh
+cp -r build/html/* $CIMEDOCS/
+cd $CIMEDOCS
+git add .
+git commit
+```
+
+Once those changes are pushed to github, <http://esmci.github.io/cime/> will be automatically
+updated (it may take a few moments for any cached versions to clear). 
+
+*Note: if you're working in a fork, make sure to push to your fork and the docs will be hosted at
+`http://UNAME.github.io/cime/`, where `UNAME` is your github user name. Additionally, when you issue
+a PR for your feature, you can similarly issue a PR for the documentation. To do so, create a new
+pull request form your fork and set *base fork* to `ESMCI/cime`, *base* to `gh-pages`, *head fork*
+to `UNAME/cime`, and the *compare* to `gh-pages`.* 
+
 
 ## Generating PDF
 
-The conf.py file in the gh-pages can generate a PDF version of the documentation using a sphinx module add-on as follows:
+Sphinx can generate a PDF version of the documentation using a module add-on as follows:
 
-1. Install rst2pdf
+1. Install `rst2pdf`
  - use your package manager (or)
- - pip install rst2pdf (or)
- - easy_install rst2pdf
+ - `pip install rst2pdf` (or)
+ - `easy_install rst2pdf`
 
-2. Add rst2pdf to the list of extensions in conf.py
 
-   extensions = ['rst2pdf.pdfbuilder']
+2. Edit `$CIME/doc/source/conf.py` to add `rst2pdf` to the list of extensions:
+ - `extensions = ['rst2pdf.pdfbuilder']`
+   - This list will be empty if you accepted the defaults when the project was setup. If not, just
+   append `rst2pdf.pdfbuilder` to the list.
 
-This list will be empty if you accepted the defaults when the project was setup. If not, just append 'rst2pdf.pdfbuilder' to the list.
+3. Add a `pdf_documents` variable to `conf.py`
+ - `pdf_documents = [(master_doc, u'CIME_Users_Guide', u'CIME Users Guide (PDF)', u'list-of-authors'),]`
+   - For all supported options, please check [The Rst2pdf Handbook](http://rst2pdf.ralsina.me/handbook.html). There is also a Sphinx
+related section towards the end of the manual.
 
-3. Add a pdf_documents variable to conf.py
+4. Generate the PDF
+ - `cd $CIME/doc`
+ - `sphinx-build -b pdf source build/pdf`
 
-   pdf_documents = [(master_doc, u'CIME_Users_Guide', u'CIME Users Guide (PDF)', u'list-of-authors'),]
+The generated PDF will be in the `$CIME/doc/build/pdf` directory.
 
-For all supported options, please check the manual The Rst2pdf Handbook
- There is also a Sphinx related section towards the end of the manual.
+*Note: for convenience, you can add this command to the `$CIME/doc/Makefile` (or `make.bat` on
+Windows)*
 
-4. Generate pdf
 
-   > sphinx-build -b pdf source build/pdf
-
-The generated pdf will be in the build/pdf directory.
-
-For convenience, you can add this command to Makefile/make.bat (Windows)
-
-***
-
-Here are some resources for learning markup with reStructuredText and using Sphinx.
+## Some resources for learning markup with reStructuredText and using Sphinx.
 
 * [reStructuredText Primer] (http://www.sphinx-doc.org/en/stable/rest.html)
 * [ReST Syntax] (https://wiki.typo3.org/ReST_Syntax)
 * [Sphinx (including how to get Sphinx)] (http://www.sphinx-doc.org/en/stable/)
 * [reStructured syntax] (http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html#tables)
 
-For Mac users with Macports (CGD folks, IS will install it for you if you don't already have it), I recommend:
-> sudo port install py27-sphinx
