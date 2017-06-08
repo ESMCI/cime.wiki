@@ -28,6 +28,7 @@ tp: CIMElib (anything in cime/scripts/lib not part of user int or tests)
 tp: script tools  (things in cime/scripts/Tools)
 tp: tools  (things in cime/tools
 tp: config (things in cime/config but not the model-specific dirs)
+tp: unknown (issues for which you don't know the location of the bug)
 ```
 ## Type
 type = "ty".  issue or PR.  **Must** have one
