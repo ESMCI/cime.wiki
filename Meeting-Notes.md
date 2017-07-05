@@ -6,6 +6,7 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 # Jul 5, 2017
 (June 21 meeting cancelled (CESM workshop), June 28 cancelled (conflicts))
+
 Looked at waffle board.
 
 Discussed how to add a new driver.  Extend compset longname.   Add an argument to create_newcase.
