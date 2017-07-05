@@ -4,8 +4,18 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Jul 5, 2017
+(June 21 meeting cancelled (CESM workshop), June 28 cancelled (conflicts))
+Looked at waffle board.
+
+Discussed how to add a new driver.  Extend compset longname.   Add an argument to create_newcase.
+Very hard to change compset naming convention.  This will continue to bite us.
+
+For now:  we'll add an argument to create_newcase and an extra line in config_files.xml
+
+
 # Jun 14, 2017
-May 31 and Jun 7 were cancelled.
+(May 31 and Jun 7 (ACME) were cancelled.)
 
 Looked at Waffle board.
 
