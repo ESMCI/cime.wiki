@@ -6,6 +6,25 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 # Jul 12, 2017
 agenda:  PESetupHist, finidat
 
+Mariana had added PESetupHist, was confusing and not used (to her knowledge) so removed it.
+
+PFS test will keep a copy of env_mach_pes.xml with a rundate on it.
+
+Any setting for CLM namelist in CAM are because CAM needed it for its standalone testing and scripts.
+When sea ice namelist was pythonized, CAM had to go through Case Control System so couldn't do that anymore.
+CAM went to aquaplanet for its standalone testing/scripts.   Still sets some driver namelists.
+CSEG is not supporting CAM test/script system.
+
+skip preview namelists:  when done on case.submit, still calls it once.   We should change it so that it indeed never calls it.   Some components were depending on preview_namelists being called at certain time.
+JimF:  we struggled with this for 2 years.   We don't know the assumptions in all the components about when its called.
+
+Looked at waffle board.
+
+When you create a Single Column Model, code in cime_comp_mod.F90 checks to see if column is over ocean, so don't need to initalize land.  Would rather have a utility in python that does same thing.  Pre-configure model.  Would need python to start reading init data in netcdf to figure things out.
+Michael and python cprnc:  unidata's netcdf library for python has everything (for netcdf4).
+
+Documentation:  Working on testing documentation.   Adding compsets, grids needs to be completely rewritten.
+
 # Jul 5, 2017
 (June 21 meeting cancelled (CESM workshop), June 28 cancelled (conflicts))
 
