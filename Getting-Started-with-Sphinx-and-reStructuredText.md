@@ -83,6 +83,7 @@ make html
 Now, copy the generated website to your `gh-pages` clone, and commit the new website:
 
 ```sh
+rm -rf $CIMEDOCS/*
 cp -r build/html/* $CIMEDOCS/
 cd $CIMEDOCS
 git add .
