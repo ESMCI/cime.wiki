@@ -3,6 +3,20 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Aug 02, 2017
+agenda:  update our long term plans
+
+
+# Jul 26, 2017
+Looked at waffle board.
+
+Along with an optional coupler, ACME wants an optional economic model (GCAM).  We'll also do that with an option to create_newcase instead of modifying the compset longname.
+
+# Jul 19, 2017
+Talked about how an optional coupler is being enabled in CIME.  Its an option to create_newcase in a branch Mariana is working on.  That NUOPC branch won't be merged for a while.  Want to add the the optional coupler code earlier.
+
+Looked at waffle board.
+
 # Jul 12, 2017
 agenda:  PESetupHist, finidat
 
