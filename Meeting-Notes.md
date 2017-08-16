@@ -3,9 +3,12 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
-# Aug 02, 2017
+# Aug 16, 2017
 agenda:  update our long term plans
 
+SOM:  slab ocean has been put in docn.  If you want to run with POP grid, can't do it because that grid has a hole in it (Greenland).   "f09_f09" type grid aliases are going away because they say nothing about mask.   So CESM will, for CAM grids, now specify mask in alias  "f09_f09_mg17" uses the POP gx1v7 mask mapped to f09.  Upcoming PR will allow you to create "f09_f09" with aquaplanet docn.
+
+Gnu debugging mode.  Bill has been trying to trap nans.  Recent versions of CESM have nan checks in the code and this is not playing well with gnu debugging.  See https://github.com/ESMCI/cime/issues/1763.  ACME has nan checks but maybe hasn't run that code with gnu debugging.
 
 # Jul 26, 2017
 Looked at waffle board.
