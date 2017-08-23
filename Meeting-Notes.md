@@ -3,6 +3,16 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Aug 23, 2017
+What to do when a PR requires careful review and everyone is busy?
+Good to get PRs done quickly.
+
+If there's no one available to review, PR just stays open.  Anyone who must review can add themselves and put hold on it until they have time.
+
+To avoid working on a PR that might not get reviewed, we'll check the "Ready" tasks each weeks.
+Went over "Ready" tasks on waffle board.
+
+
 # Aug 16, 2017
 agenda:  update our long term plans
 
