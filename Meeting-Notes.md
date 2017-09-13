@@ -5,7 +5,7 @@ The joint CIME development team has weekly telecons to coordinate development. M
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 # Sep 13, 2017
-Python3 conversion:  won't be easy.  Have to import the right std libraries which have changed their name.  To support both, have to detect you're in python3 and change names. There's a library (python6) that helps but that then becomes a dependency.
+Python3 conversion:  won't be easy.  Have to import the right std libraries which have changed their name.  To support both, have to detect you're in python3 and change names. There's a library ("six") that helps but that then becomes a dependency.
 
 JimF:  Once we decide to convert, we just go to Python3 and not support Python2.   When Googling for python help, its always python2.  Only a few things are better in 3.
 
