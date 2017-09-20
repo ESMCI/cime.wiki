@@ -4,6 +4,18 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Sep 20, 2017
+
+Without case name in filename, test comparisons with baselines won't work.
+Its possible that comparisons within a test (like restarts) won't work.
+
+CESM has case name conventions for production runs.
+
+We looked at waffle board.
+
+CIME version naming.  Since v1,v2,v3 and v4 were never in a released model or versions we want to support, we should renumber our versions with 1.0 starting in the first version of CIME released with the model.  To keep the existing tags, add "rel".  so cimerel1.0.0, CIMErel1.0.0, cimeREL1.0.0, and then we'll stop the old tag naming scheme and start with that one.
+
+
 # Sep 13, 2017
 Python3 conversion:  won't be easy.  Have to import the right std libraries which have changed their name.  To support both, have to detect you're in python3 and change names. There's a library ("six") that helps but that then becomes a dependency.
 
