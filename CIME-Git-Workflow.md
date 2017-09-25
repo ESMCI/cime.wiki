@@ -496,11 +496,14 @@ Create and switch to a branch in which to conduct the work as described in Gener
 
 **Add external git repo to as a remote in your local repository copy:** 
 
-`$ git remote add -f <external_name> <external_url>`
+```
+$ git remote add <external_name> <external_url>
+$ git fetch --no-tags <external_name>
+```
  
 **Merge  from external git repo to local CIME:**
   
-`$ git subtree pull --squash --prefix=externals/<external_subdir> <external_name> <external_commit>`
+`$ git subtree pull --squash --prefix=src/externals/<external_subdir> <external_name> <external_commit>`
 
 **Commit the change:**
  
@@ -510,7 +513,7 @@ Test and submit a pull request as described in the General Workflow and tag the 
 
 ### Push changes from a CIME subtree upstream to an external repo
 
-This workflow is to be used any time changes to a CIME subtree should be pushed to the upstream external repository. For example, consider a bug fix made in the CIME MCT code. This workflow would allow contributing that fix upstream to MCT. Note that this workflow should not be used for the case where the CIME subdirectory was not brought into CIME as a subtree. That workflow is beyond the scope of this document.
+This workflow is to be used anytime changes to a CIME subtree should be pushed to the upstream external repository. For example, consider a bug fix made in the CIME MCT code. This workflow would allow contributing that fix upstream to MCT. Note that this workflow should not be used for the case where the CIME subdirectory was not brought into CIME as a subtree. That workflow is beyond the scope of this document.
 
 **If necessary, add remote for updated external:**
 
@@ -518,11 +521,14 @@ This workflow is to be used any time changes to a CIME subtree should be pushed 
 
 **If your remote is not listed, add it with:**
  
-`$ git remote add -f <external_name> <external_url>`
+```
+$ git remote add <external_name> <external_url>
+$ git fetch --no-tags <external_name>
+```
 
 **Push to the upstream external repository:**
  
-`$ git subtree push --prefix externals/<external_subdir> <external_name> <external_mergebranch>`
+`$ git subtree push --prefix src/externals/<external_subdir> <external_name> <external_mergebranch>`
 
 Follow other procedures for updating the external. These rules may differ depending on the particular external workflow.
 
@@ -538,13 +544,16 @@ Create and switch to a branch in which to conduct the work.
 
 **Add external git repo to as a remote in your local repository copy:**
 
-`$ git remote add -f --tags <external_name> <external_url>`
+```
+$ git remote add <external_name> <external_url>
+$ git remote fetch --no-tags <external_name>
+```
 
 **Add code from external git repo to CIME:**
  
-`$ git subtree add --squash --prefix=externals/<external_subdir> <external_name> <external_commit>`
+`$ git subtree add --squash --prefix=src/externals/<external_subdir> <external_name> <external_commit>`
 
-**Commit the change:**
+**Check to make sure the subtree was added. If everything is successful, the command should have committed the change:**
 
 `$ git commit`
 
@@ -568,15 +577,24 @@ Create and switch to a branch in which to conduct the work.
 
 **Add external git repo as a remote in your local repository copy:**
 
-`$ git remote add -f --tags <external_name> <external_url>`
+```
+$ git remote add <external_name> <external_url>
+$ git remote fetch --no-tags <external_name>
+```
 
 **Example:**
 
-`$ git remote add -f --tags MCTorigin https://github.com/MCSclimate/MCT`
+```
+$ git remote add MCTorigin https://github.com/MCSclimate/MCT
+$ git remote fetch --no-tags MCTorigin
+```
 
 **Remove the code from your working copy:**
- 
-`$ git rm -r <external-subdir>`
+
+```
+$ git rm -r <external-subdir>
+$ git commit -a -m 'Removed <external-subdir> in preparation to replace code as a subtree from <external_url>'
+```
 
 Do step **'Insert new external subtree'** above.
 
