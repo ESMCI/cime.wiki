@@ -3,6 +3,18 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Oct 11, 2017
+
+Python 3 update:  We will develop in 2.7 and run extra tests to maintain this py3 compatibility. 
+We'll keep python 2.7 compatibility for another year.
+Developers can mostly work as before.  Tests will catch if we break python3 compatibility.
+
+Other things coming up:  reorg of dead models for better connection with NUOPC driver.   Multiple glc models - Allowing antarctica AND greenland in one run.   Paleo cases may need more then 2.  How to introduce this in to coupler?   ideas:  a uniform grid and one master glc model, 
+
+We looked at E3SM advisory panel slide on CIME v2-v3 plans.  Will update our long-term plans on this wiki.
+
+Looked briefly at PRs and waffle boar
+
 
 # Sep 20, 2017
 
