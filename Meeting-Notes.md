@@ -3,6 +3,16 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Oct 18, 2017
+
+Discussed the PR for merging E3SM cime changes back to ESMCI.  Most of the conflicts are the short term archiver.  Will do that as a separate PR.
+
+The data model share code:  Mariana will make a new src/share/streams dir to hold shared data model code used by other models.
+
+Documentation of model-specific testing and other model-specific CIME things within CIME users's guide:  do it as an Appendix to CIME User's guide instead of pointers to external web pages.
+
+We looked at waffle board.
+
 # Oct 11, 2017
 
 Python 3 update:  We will develop in 2.7 and run extra tests to maintain this py3 compatibility. 
