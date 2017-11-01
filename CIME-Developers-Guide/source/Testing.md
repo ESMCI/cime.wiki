@@ -36,7 +36,7 @@ If errors are indicated, see the **What if something fails?** section below.
 
 The above command invokes "code_checker" that lives in scripts/Tools. It supports checking the full code base in parallel and checking individual files. It also encapsulated the pylint settings that the team has agreed upon.
 
-For more information on using scripts_regression_tests, see the [CIME manual](http://esmci.github.io/cime/doc/build/html/users_guide/testing.html#scripts-regression-tests)
+For more information on using scripts_regression_tests, see the [CIME manual](http://esmci.github.io/cime/users_guide/testing.html#scripts-regression-tests)
 
 `scripts/Tools/advanced-py-prof `  Will profile your python code.
 
