@@ -12,5 +12,5 @@
 
 `Editing this Wiki <Editing-this-Wiki>`_
 
-`Working with Sphinx and ReST <Getting-Started-with-Sphinx-and-reStructuredText>`_
+`Working with Sphinx and ReST <Working-with-Sphinx-and-reStructuredText>`_
 
