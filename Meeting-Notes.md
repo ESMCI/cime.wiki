@@ -3,6 +3,15 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+
+# Nov 8, 2017
+(no call on Nov 1, 2017)
+We looked at the latest update from ACME.  Still lots of changes.  We should be more careful to have any non-config changes hit ESMCI first.
+
+# Oct 25, 2017
+
+(need to add notes)
+
 # Oct 18, 2017
 
 Discussed the PR for merging E3SM cime changes back to ESMCI.  Most of the conflicts are the short term archiver.  Will do that as a separate PR.
