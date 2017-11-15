@@ -4,6 +4,16 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Nov 15, 2017
+
+Tests now documented in 2 places: docs and config_tests.xml.  Put pointer to docs in config_tests.xml and remove duplicate documentation.
+
+Looked at waffle board.
+
+Commits have slowed down.
+
+E3SM is still planning for an April, 2018 release.
+
 # Nov 8, 2017
 (no call on Nov 1, 2017)
 We looked at the latest update from ACME.  Still lots of changes.  We should be more careful to have any non-config changes hit ESMCI first.
