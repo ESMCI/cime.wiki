@@ -4,6 +4,24 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Nov 29, 2017
+
+Todo: does E3SM have any hardcoded aerosol concentrations in component models being sent to coupler.
+
+Todo: document .cime/config
+
+Open source standard documents:
+
+Codes of conduct:
+https://www.contributor-covenant.org/version/1/4/code-of-conduct.html
+http://citizencodeofconduct.org/
+
+We looked at the waffle board.  Not a lot of "in-progress" activity.
+
+Issues with CESM2 milestones.  Many still needed.  Only a couple already done/removed.
+
+Build system:  JimF will document how it works.  Need this for CMake.  E3SM is still using "v1" of build system.  Meaning E3SM is using v1 schema and the python code to interpret it.
+
 # Nov 15, 2017
 
 Tests now documented in 2 places: docs and config_tests.xml.  Put pointer to docs in config_tests.xml and remove duplicate documentation.
