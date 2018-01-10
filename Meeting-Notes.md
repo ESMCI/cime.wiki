@@ -3,10 +3,19 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Jan 10, 2018
+
+Lots of changes to CIME recently.  XML optimization, Fortran clean-up.
+
+A py3 error prevented the E3SM-latest CIME test from passing.  That has been fixed but needs to be merged.
+
+Looking at timing, lots of time being spent loading modules.
+
+We went through the waffle board and looked at recently opened issues.
 
 # Nov 29, 2017
 
-Todo: does E3SM have any hardcoded aerosol concentrations in component models being sent to coupler.
+Todo: does E3SM have any hardcoded aerosol concentrations in component models being sent to coupler?
 
 Todo: document .cime/config
 
