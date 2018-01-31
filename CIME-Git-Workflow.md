@@ -49,49 +49,6 @@ Git needs to be configured once locally on each machine for each developer. The 
 
 The “push.default simple” configuration ensures that only the currently checked out local branch will be pushed to the remote repository (i.e. your fork on GitHub). This setting is unnecessary for Git 2.0 or later, but it helps when using a slightly older version. If there is a problem with this setting, it may be because your version of Git is very out-of-date, and you need to find or acquire a new version on your system.
 
-All CIME commits are required to use the following commit template:
-
-***
-
-    [ 50 character, one line summary ]
-
-    [ Description of the changes in this commit. It should be enough
-    information for someone not following this development to understand. 
-    Lines should be wrapped at about 72 characters. ]
-
-    Test suite: 
-    Test baseline: 
-    Test namelist changes: 
-    Test status: [bit for bit, roundoff, climate changing]
-
-    Fixes: [CIME Github issue #]
-
-    User interface changes?: [Yes (describe what changes), No]
-
-    Code review: 
-
-***
-
-You can configure git to use this template automatically:
-
-    # save the template to ~/.cime-commit-template.txt
-
-    # onetime setup for all repos you use on this machine
-    git config --global commit.template $HOME/.cime-commit-template.txt
-
-    # per sandbox setup if you have different templates for different projects
-    cd /path/to/sandbox
-    git config commit.template $HOME/.cime-commit-template.txt
-
-    # configure the default editor
-    git config --global core.editor [editor of your choice: emacs, vi, vim, etc]
-
-Note that this template is only used when you type `git commit`. If you use `git commit -m` the template is ignored.
-
-If you use the github web interface to issue a pull request, please remember to cut-n-paste the contents of
-the commit template into the comment field of the pull request web form.
-
-
 **Convenient (but not required) settings:**
 
 `$ git config --global color.ui true # note - true is the default`
