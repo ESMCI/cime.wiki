@@ -10,7 +10,7 @@ First, if you are working on a branch in a fork, make sure you have the ESMCI re
 ::
 
   git checkout master
-  git pull ESMCI
+  git pull --ff-only ESMCI
 
 2. Check out your branch, you will rebase *onto* your branch.
 ::
