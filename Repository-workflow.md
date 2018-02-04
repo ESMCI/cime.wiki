@@ -99,6 +99,20 @@ To fix a bug or add a feature only in a release, start the branch from the relev
 
 When a feature is ready for testing, developers should run tests as described in [[Testing]]. Once it is considered stable, make a "Pull Request" on github to request merging the topic branch to master.  Someone besides the developer must approve, and optionally perform, the merge.  The new master will be tested in the nightly testing. In this model, master should be fairly stable.
 
+Before creating the pull request, make sure the branch to be merged is up-to-date on github (i.e., make sure you have pushed the branch back to your fork).
+Use the `New pull request` button to create a pull request. There are four pull-down menus which specify the details of the merge:
+* `base fork` should be set to **ESMCI/CIME**
+* `base`should be set to **master**
+* `head fork` should be set to the location of your fork (e.g., **\<GITUSER\>/cime**)
+* `compare` should be set to the branch you want merged with the CIME master (i.e., your development branch)
+
+At this point, you should see the text: "Able to merge. These branches can be automatically merged."
+If you see a conflict message, you must fix the conflicts in your branch. This is usually done by [rebasing your branch with master](https://github.com/ESMCI/cime/wiki/Rebase).
+
+Just below the pull-down menus, enter a subject for the pull request. The subject should be specific and describe the change being made (e.g., "Fixed \<named\> bug in driver", "Added new \<named\> feature").
+
+Below the subject, fill in the template. Text in square brackets must be replaced with descriptive text.
+
 When making a pull request, assign one 'Assignee' to manage the pull request.  The Assignee will also review the code.  Optionally, assign as 'Reviewers' everyone else you think should review the code. The Assignee should allow time for the reviewers to provide feedback and (eventually) approve the pull request. If the pull request is urgent, make that known in a comment just after creating the pull request. If a Reviewer is not available, remove them after a reasonable amount of time (which may be short for urgent PRs). When all the Reviewers have approved the PR, the Assignee can perform the merge.
 
 Note that the Assignee is automatically considered a Reviewer and any CIME developer can add themselves as a Reviewer.
