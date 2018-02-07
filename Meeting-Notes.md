@@ -8,6 +8,16 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 Agenda:  answer changes in recent merge to E3SM?   Freezing for release.  version numbering.  PR for 1850 components.
 
+Release tag:   All agree, tag number will be higher then 5.4.  Figure out rules for going back to semantic versioning via github issue discussion.
+
+Freezing for release.  Probably after next week.  Need to look at xml caching again.
+
+Have one release or maint branch that both CESM and E3SM pull from.
+
+Both E3SM and CESM are looking at a spring release.
+
+Currently, last chance to merge CIME to E3SM for its release is March 19.
+
 
 # Jan 10, 2018
 
