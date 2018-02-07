@@ -10,6 +10,8 @@ Agenda:  answer changes in recent merge to E3SM?   Freezing for release.  versio
 
 Release tag:   All agree, tag number will be higher then 5.4.  Figure out rules for going back to semantic versioning via github issue discussion.
 
+Request that CESM stop relying on tags so heavily, so we don't need to make so many arbitrary cime alpha tags just because that's what CESM is using in one of its tags. With CESM's move to git, this is possible: CESM can point to a cime sha-1 rather than a tag.
+
 Freezing for release.  Probably after next week.  Need to look at xml caching again.
 
 Have one release or maint branch that both CESM and E3SM pull from.
