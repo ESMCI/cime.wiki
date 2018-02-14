@@ -8,16 +8,17 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 Tagging and releases.
 Use tags like 
-cime6.0  -> start a maint branch
 
-(continuing on master)
-cime6.1.0  (What is this?)
-cesm/cime6.1.0-alpha01
-ctsm/cime6.1.0
-cesm/cime6.1.0-alpha02
-cime6.2.0
-cesm/cime6.2.0
-cesm/cime6.2.1
+`cime6.0  -> start a maint branch`
+
+`(continuing on master)`
+`cime6.1.0  (What is this?)`
+`cesm/cime6.1.0-alpha01`
+`ctsm/cime6.1.0`
+`cesm/cime6.1.0-alpha02`
+`cime6.2.0`
+`cesm/cime6.2.0`
+`cesm/cime6.2.1`
 
 ctsm/cime6.1.
 cesm/cime6.2
