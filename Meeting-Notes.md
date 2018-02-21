@@ -3,8 +3,23 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Feb 21, 2018
+Went over new issues in Waffle board
+
+Compsets and backwards compatibility:   Can only be done at the individual compset level.
+
+There is no requirements for backwards compatibility for master going forward.
+
+CESM has moved to making "B1850" a compset that is always latest physics and latest settings.
+
+
+
+Compset has physics and forcing in one thing.   Need to separate that to support lots of different initial conditions.
+
+Don't always have to specify stub components.  Assumed if you don't specify.
 
 # Feb 14, 2018
+
 
 Tagging and releases.
 Use tags like 
