@@ -14,15 +14,13 @@ This workflow assumes that you already have your own personal GitHub account, an
 
 `$ git --version`
 
-On some systems, you may need to load a module. On yellowstone, the command is
+On some systems, you may need to load a module. On cheyenne, the command is
 
 `$ module load git`
 
-(Note that on yellowstone as of May 2015, version 1.7.1 seems to be the default version at login, but “module load git” switches this to version 2.3.0). 
-
 Figure 1 below graphically illustrates some of the transactions that take place when interacting with local and remote repositories. Terms referenced in the figure are also referred to throughout this document as follows:
 
-* upstream - CESM-Development/CIME github or remote repository
+* upstream - ESMCI/CIME github or remote repository
 * origin - Personal fork of the upstream repository
 * local - The local repository on a particular machine
 
@@ -75,7 +73,7 @@ See also: Pro Git, section 1.6
 
 Fork a copy on GitHub from the upstream repo by going to 
 
-https://github.com/CESM-Development/cime
+https://github.com/ESMCI/cime
 
 and clicking on the “Fork” button in the upper right corner of the repository’s main page. Choose your personal GitHub user account when creating a new fork.
 
@@ -265,9 +263,9 @@ See also: Pro Git, section 2.2
 
 To update your local repo with the latest changes from the CESM development repo, you should add a remote on the command line.
 
-`$ git remote add upstream https://github.com/CESM-Development/cime`
+`$ git remote add upstream https://github.com/ESMCI/cime`
 
-This adds “upstream” as an alias for the URL “https://github.com/CESM-Development/cime”.
+This adds “upstream” as an alias for the URL “https://github.com/ESMCI/cime”.
 
 **To get the latest data from the GitHub remote:**
 
@@ -406,7 +404,7 @@ In local repo, make a new annotated tag [probably of the form cimeX.Y.Z]
 
 This will bring up whatever is set as core.editor so you can write a brief commit log
 
-Push your new tag back to CESM-Development/cime
+Push your new tag back to ESMCI/cime
 
 `$ git push upstream <tagname>`
 
@@ -422,7 +420,7 @@ Contributors from outside of the CSEG group should enlist a CSEG sponsor for the
 
 Use the widget on the right side of GitHub web interface to view the Subversion URL for the repository (in this case, “https://github.com/CESM-Development/cime”). You have to add “tags/[tag-name]” to this URL to get a reference to this particular tag for use in the database. For example, the Subversion URL for CIME 1.0.0 is:
 
-https://github.com/CESM-Development/cime/tags/cime1.0.0
+https://github.com/ESMCI/cime/tags/cime1.0.0
 
 You cannot use the URL in your browser address line, as this is not correct for integration with Subversion where CIME is treated as a GitHub external. 
 
