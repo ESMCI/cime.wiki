@@ -34,6 +34,7 @@ to install sphinx is by using `pip`:
 
 ```sh
 pip install sphinx
+pip install sphinxcontrib-programoutput
 ```
 
 *Note: you may need to update your PATH environment variable to include the 
