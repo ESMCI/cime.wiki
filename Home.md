@@ -13,4 +13,4 @@ Issues:  https://waffle.io/ESMCI/cime
 Testing Dashboard:  http://my.cdash.org/index.php?project=CIME
 
 
-CIME is developed by the ACME and CESM projects.
+CIME is developed by the E3SM and CESM projects.
