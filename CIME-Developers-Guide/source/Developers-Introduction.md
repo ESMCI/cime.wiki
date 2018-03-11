@@ -1,4 +1,7 @@
-  
+CIME Development typically occurs in one of 3 areas:  the Case Control System, the data models and the coupler/driver.  
+
+## Case Control System development
+
 The Case class is the heart of the CIME Case Control system.  All
 interactions with a Case take part through this class.  All of the
 variables used to create and manipulate a case are defined in xml
@@ -18,6 +21,9 @@ The Case Class includes an array of the Case env classes, in the
 configure function and it's supporting functions defined below
 the case object creates and manipulates the Case env classes
 by reading and interpreting the CIME config classes. 
-    
+
+## Data Model Development
+
+## Coupler/Driver Development.
 
    
