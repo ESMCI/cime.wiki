@@ -26,14 +26,16 @@ Use tags like
 
 `cime6.0  -> start a maint branch`
 
-`(continuing on master)`
-`cime6.1.0  (What is this?)`
-`cesm/cime6.1.0-alpha01`
-`ctsm/cime6.1.0`
-`cesm/cime6.1.0-alpha02`
-`cime6.2.0`
-`cesm/cime6.2.0`
-`cesm/cime6.2.1`
+```
+(continuing on master)
+cime6.1.0  (What is this?)
+cesm/cime6.1.0-alpha01
+ctsm/cime6.1.0
+cesm/cime6.1.0-alpha02
+cime6.2.0
+cesm/cime6.2.0
+cesm/cime6.2.1
+```
 
 ```
 ctsm/cime6.1.
@@ -41,6 +43,7 @@ cesm/cime6.2
 ```
 
 OR, just increment the minor number.
+```
 cime6.0.0  ->  main branch (cime 6.0.1, 6.0.2, 6.0.3)
 cime6.1
 cime6.2
@@ -48,6 +51,7 @@ cime6.3
 cima6.4
 cime6.5 -> maint branch.   6.5.1, 6.5.2
 cime6.28
+```
 
 Clean up branches.
 Move to a fork-only development model?  
