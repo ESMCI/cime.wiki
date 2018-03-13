@@ -35,8 +35,10 @@ Use tags like
 `cesm/cime6.2.0`
 `cesm/cime6.2.1`
 
+```
 ctsm/cime6.1.
 cesm/cime6.2
+```
 
 OR, just increment the minor number.
 cime6.0.0  ->  main branch (cime 6.0.1, 6.0.2, 6.0.3)
