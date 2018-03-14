@@ -3,6 +3,20 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+
+# Mar 14, 2018
+Decided to not advance to CIME 6.0 just because its included in a CESM/E3SM release.  Will just update the minor version number.
+
+Decided that E3SM will add a template that generates a bash-based submit script.  Emphasize that it won't work with the rest of CIME.
+
+Looked at documentation and how to organize it a little better.
+
+# Mar 7, 2018
+Wrote documentation.
+
+# Feb 28, 2018
+Cancelled because same week as SEWG meeting.
+
 # Feb 21, 2018
 Went over new issues in Waffle board
 
