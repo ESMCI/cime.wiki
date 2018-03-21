@@ -44,9 +44,11 @@ path to the sphinx-build script. On a mac, the default location for this script 
 *Note: For Mac users with Macports (CGD folks, IS will install it for you if you don't already have
 it), I recommend: `sudo port install py27-sphinx`*
 
-Then you can build the documentation by navigating to `$CIME/doc` and issuing this command:
+Then you can build the documentation by navigating to `$CIME/doc` and issuing these commands:
 
 ```sh
+make clean
+make api
 make html
 ```
 
@@ -78,6 +80,7 @@ documentation:
 ```sh
 cd $CIME/doc
 make clean
+make api
 make html
 ```
 
