@@ -3,6 +3,19 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# May 2,  2018
+
+E3SM released with CIME 5.5.0 on April 23rd.
+CESM2 will freeze on May 11 and use a 5.6.x tag.
+
+See CESM2 milestone for issues that need to be addressed.
+
+E3SM's next big development is to convert main model buildnml scripts to python.
+Jim will see if CLM/CTSM can collab on the giant CLMBuildNamelist.pm
+
+We looked at issue 2521 about more testing.  All agree that we need more.  Hard to test batch config changes with a batch system to interact with.
+
+
 
 # Mar 14, 2018
 Decided to not advance to CIME 6.0 just because its included in a CESM/E3SM release.  Will just update the minor version number.
