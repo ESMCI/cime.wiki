@@ -78,10 +78,10 @@ Start a feature branch from the most recent version of master that passed the te
 4. Click on any test in the table
 
 5. Find the commit in the output that looks like this:
-
-    ```  Testing commit 421b173d8f42c926a299e5e8e0efe46e699597cb
+```  
+Testing commit 421b173d8f42c926a299e5e8e0efe46e699597cb
 Using cime_model = cesm
-    ```
+```
 
 6. Create your branch off of this commit
 
