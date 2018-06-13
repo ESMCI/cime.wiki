@@ -3,6 +3,21 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# June 13, 2018
+First meeting in a while.  Skipped several while working on CESM2 release.
+
+What development is coming next?  Cmake.  Any way to do it incrementally?
+Component-by-component?  each one built with Cmake. Top level stays as-is.
+Good first step would be to build an A or X case. Entirely CIME-contained.
+
+Other development this summer: CMEPS driver/coupler.  CMEPS doesn't need stub models.
+May need to change compset naming scheme or how CIME handles it.
+Separate out forcing part of compset: the year.
+
+New sequential fields mod to handle merging.  New datatypes for mapping type.
+
+Unified atmospheric modeling:  forecast capability in CIME.
+
 # May 2,  2018
 
 E3SM released with CIME 5.5.0 on April 23rd.
