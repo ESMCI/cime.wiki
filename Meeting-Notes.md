@@ -3,6 +3,29 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+
+# Aug 18, 2018
+
+Namelists are generated and regenerated a few times.
+- create_newcase
+- no nmls
+- case.setup
+- nmls-1
+- case.build
+- nmls-2
+- case.submit
+- nmls-3
+
+When a baseline creating is requested as part of create_test, nmls-1 is what is saved in the baseline.
+When blessing a diff with baselines, its usually enough to just copy over the new history/restart files to the baseline.  But you can't copy the namelist because what's left in the RUNDIR of the test is nmls-3.  Have to actually run create_newcase and case.setup to get nmls-1.
+
+Build process for CICE and POP might change namelist during build.
+
+Some test types WILL modify nmls-3 compared to nmls-2.
+
+Conclusion: we could look at tests making a CaseDoc.postsetup directory to save the results we want to bless.  Or leave as is.
+
+
 # June 13, 2018
 First meeting in a while.  Skipped several while working on CESM2 release.
 
