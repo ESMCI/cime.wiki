@@ -12,7 +12,7 @@ We could continue to do all work on forks but CIME Case Control System on master
 
 E3SM will go ahead with adding drivers/moab, mostly a copy of drivers/mct.   Further PRs/issues will appear in E3SM.  CIME will only see it when JimF does a subtree split.  Similarly, daily nuopc development occurs on the cmeps-nuopc "fork".
 
-In course of making NUOPC driver, several big changes have been made to data and dead models.  A lot of duplicated code was cleaned up.  There were also some changes to mct driver.  Should all be BFB.
+In course of making NUOPC driver, several big changes have been made to data and dead models.  A lot of duplicated code was cleaned up.  There were also some changes to mct driver.  Should all be BFB.   Also made interfaces to define fields at runtime.
 
 # Aug 18, 2018
 
