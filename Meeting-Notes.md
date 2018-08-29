@@ -4,6 +4,16 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Aug 29, 2018
+
+Need to think about bringing in new drivers.  drivers/moab,  drivers/nuopc.  Some changes needed to CCS to make the multi-driver selection actually work.
+
+We could continue to do all work on forks but CIME Case Control System on master needs to be fixed to actually work with multiple drivers and then stay fixed (tested).  Can best do that by actually putting a second or third driver on master.
+
+E3SM will go ahead with adding drivers/moab, mostly a copy of drivers/mct.   Further PRs/issues will appear in E3SM.  CIME will only see it when JimF does a subtree split.  Similarly, daily nuopc development occurs on the cmeps-nuopc "fork".
+
+In course of making NUOPC driver, several big changes have been made to data and dead models.  A lot of duplicated code was cleaned up.  There were also some changes to mct driver.  Should all be BFB.
+
 # Aug 18, 2018
 
 Namelists are generated and regenerated a few times.
