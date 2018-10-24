@@ -12,6 +12,10 @@ For CLM, in config_component.xml, can define CLM_USER_MODS block.   Can set rege
 
 CESM compset for ocean has two "%" modifiers  POP2%ECO%ABIO
 
+CIME now supports multiple ways to modify a base compset string.  Multiple ways to achieve the same total set of mods.  Some of these pre-date CIME (like CAM use_cases).
+
+For future consideration:  do we want to support all of these?
+
 # Aug 29, 2018
 
 Need to think about bringing in new drivers.  drivers/moab,  drivers/nuopc.  Some changes needed to CCS to make the multi-driver selection actually work.
