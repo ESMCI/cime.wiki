@@ -4,6 +4,14 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Oct 23, 2018
+
+Looking at new capability for user-mods in a compset
+
+For CLM, in config_component.xml, can define CLM_USER_MODS block.   Can set regexp for what compsets should have a usermods dir added to the compset.   
+
+CESM compset for ocean has two "%" modifiers  POP2%ECO%ABIO
+
 # Aug 29, 2018
 
 Need to think about bringing in new drivers.  drivers/moab,  drivers/nuopc.  Some changes needed to CCS to make the multi-driver selection actually work.
