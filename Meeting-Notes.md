@@ -4,6 +4,15 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Nov 28, 2018
+
+Wanted to add DEBUG as a cpp variable but some Fortran files have it as a fortran variable.  Will need to change the Fortran.
+
+"-DDEBUG" used to be in Makefile a while ago.   Went away at some point.
+
+Need to do a merge of maint-5.6 to master.
+
+
 # Oct 23, 2018
 
 Looking at new capability for user-mods in a compset
