@@ -4,6 +4,21 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Apr 3, 2019
+
+## Agenda
+
+- Gautam's proposed change to compsets
+
+- Process for non-backwards-compatible changes
+  - Bill Sacks suggestions:
+    - Try hard to avoid these
+    - Try to stage / combine these so that we rarely have
+      backwards-incompatible changes more often than X (where X is
+      something like 3 or 6 months?)
+
+- Branch tag naming convention
+
 # Nov 28, 2018
 
 Wanted to add DEBUG as a cpp variable but some Fortran files have it as a fortran variable.  Will need to change the Fortran.
