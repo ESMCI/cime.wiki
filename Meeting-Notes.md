@@ -8,7 +8,17 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 ## Agenda
 
-- Gautam's proposed change to compsets
+- Gautam's proposed change to compsets to support an IAC component.
+
+WIth current CIME, every single compset would have to be changed to at least add SIAC.
+Steve will provide updated case.py to instead fill in missing stub components.  
+CIME will specify that a compset now must have an IAC component.  If none is specified in the compset name, assume stub (SIAC). 
+ That way existing compsets don't have to be modified unless they want to specifically test the stub IAC or add the real IAC (GCAM). 
+Most of existing SIAC PR can remain.
+compclass of every item is parsed, stubs is pushed in for ones that are missing.
+Still need a stub libiac in all builds for building the shared coupler.
+Might need to change on E3SM config_files.xml is done.
+
 
 - Process for non-backwards-compatible changes
   - Bill Sacks suggestions:
@@ -17,7 +27,17 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
       backwards-incompatible changes more often than X (where X is
       something like 3 or 6 months?)
 
+cime 5.8 was a non-backwards compatible change.  What was before that?
+Its all about communication.  As soon as a backwards incompatable change is contemplated, communicate that along with development schedule.  Then we can plan when/how to add.
+
 - Branch tag naming convention
+Everyone look at the issue and comment.  https://github.com/ESMCI/cime/issues/3056
+
+Do we have to many branches in ESMCI/cime?  No.
+
+- Revived CMake effort.
+JimF will be starting to work on this at 50%. Will include replace all the perl in the E3SM versions of cam and clm.
+We will start a "cam build school" to go through the perl and figure out what to throw out/reimplement.  Will focus on E3SM's version of the perl.
 
 # Nov 28, 2018
 
