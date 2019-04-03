@@ -13,7 +13,7 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 WIth current CIME, every single compset would have to be changed to at least add SIAC.
 Steve will provide updated case.py to instead fill in missing stub components.  
 CIME will specify that a compset now must have an IAC component.  If none is specified in the compset name, assume stub (SIAC). 
- That way existing compsets don't have to be modified unless they want to specifically test the stub IAC or add the real IAC (GCAM). 
+ That way existing compsets don't have to be modified unless they want to specifically test the ability to process "SIAC" in the compset name or add the real IAC (GCAM). 
 Most of existing SIAC PR can remain.
 compclass of every item is parsed, stubs is pushed in for ones that are missing.
 Still need a stub libiac in all builds for building the shared coupler.
