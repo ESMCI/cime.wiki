@@ -4,6 +4,35 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Apr 10, 2019
+
+Adding a python netcdf library to CIME  https://github.com/ESMCI/cime/issues/2935
+Instead of adding python modules to CIME, require it in the python environment you are using.
+
+Normal default python environments, you can't count on scipy being there.
+If you activate a python environment as part of your workflow in running CIME, you can have anything you want.
+Normally for running python programs:  activate your python env, run your python.
+CIME hasn't had to do that because it only requires bare-bones python.
+
+Current workflow:  add module commands to get "python" in your path, run create_newcase
+New (optional) Workflow: activate python environment, run create_newcase.
+
+Catch exception if "import scipy" doesn't work and give clear error message to user pointing them to docs on how to set their environment.
+
+Can ordinary users get the right python environment on their laptops/workstations?  They are going to have to learn eventually.  We can help with documentation.
+
+https://github.com/E3SM-Project/e3sm-unified  - the conda package for the python environment for e3sm diagnostics tools
+
+The netcdf.io python file FATES needs is just one file.
+Joe and Xylar will help build a CIME python enviornment.
+
+The SIAC PR
+"present" in CIME is true for a component if a data OR full model is in-use.  Its false for a stub.
+JimE is doing testing for CESM.   Gautum needs a better platform to run scripts_regression_tests for E3SM.  Rob will help.
+
+"git log" for CIME files on the E3SM side are kind of a mess because of squash merges.
+Need to look at history from within a ESMCI/cime clone.
+
 # Apr 3, 2019
 
 ## Agenda
