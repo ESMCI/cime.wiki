@@ -8,6 +8,8 @@
 
 `CIME Git Workflow <CIME-Git-Workflow>`_
 
+`CIME tag naming conventions <CIME-Tag-Naming-Conventions>`_
+
 `History <History>`_
 
 `Editing this Wiki <Editing-this-Wiki>`_

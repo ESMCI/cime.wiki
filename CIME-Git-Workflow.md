@@ -227,7 +227,9 @@ Note: do not use git commit -m. Always allow git to open an editor and use the c
 
 `$ git tag -d [tagname]`
 
-Local tag naming conventions can be whatever is most helpful to your development workflow. Production release tagging should follow semantic versioning conventions. See Semantic Versioning 2.0.0 for details.
+Local tag naming conventions can be whatever is most helpful to your
+development workflow. Production release tagging should follow the
+conventions laid out in [CIME tag naming conventions](https://github.com/ESMCI/cime/wiki/CIME-Tag-Naming-Conventions).
 
 ### Determining what has changed using diff
 
