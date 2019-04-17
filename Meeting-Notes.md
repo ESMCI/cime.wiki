@@ -4,6 +4,23 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Apr 17, 2019
+
+CIME and CMake.
+We are building PIO with Cmake right now.
+
+JimF:  First iteration for atmosphere will be CMake but still use the perl.  As long as perl is fast, can use it as a library.  We want to eventually remove the perl.
+
+Why not build an A-case in CIME with all CMake first?   Some times its good to do the hardest case first.  CAM/EAM is hardest.  Build EAM like PIO is built.  It just uses CMake.
+
+We want to make sure a Cmake build, like our Makefile build, can work without knowing details of the prognostic models.
+
+We will need to support both build system for a while to do this incrementally.
+build.py could be altered to support both build systems.
+
+Get an Aquaplanet case building first.
+
+
 # Apr 10, 2019
 
 Adding a python netcdf library to CIME  https://github.com/ESMCI/cime/issues/2935
