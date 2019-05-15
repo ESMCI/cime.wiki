@@ -3,6 +3,13 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# May 16, 2019
+
+Need a waffle replacement.
+
+github projects doesn't have as much automation.  Won't add every new issue.  waffle would move an issue to "in-progress" if you pushed a branch with the issue number in it.
+
+went over issues in waffle for last time :(
 
 # Apr 17, 2019
 
