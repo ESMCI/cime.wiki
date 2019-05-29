@@ -3,7 +3,31 @@ The joint CIME development team has weekly telecons to coordinate development. M
 "Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
-# May 16, 2019
+# May 29, 2019
+
+In config_batch and env_batch there was a section that listed jobs to run.  Currently its just case.run, case.test, case.st_archive.  Jim is expanding that list to add pre and post-processing jobs.   Doesn't really fit in to "config_batch.xml".  So putting that in new file "config_workflow.xml".  
+
+Some postprocessing scripts have complicated prereq.  Add a function call as an option in prereq?
+Or you always put a job in the queue, will determine if it could run.
+
+The postprocessing job won't block other jobs (unless they depend on it).
+
+
+Ninja is a new thing from Google that is a backend to Cmake.  Much faster then Make, better at exposing parallelism.
+
+CMake vs. Make.   Cmake is a Makefile generator.  Can also call shell commands.   You can call Make from CMake but then its clunky.   Can we have Cmake in all of CIME?   Yes but if active components are still calling Make, lose benefits.
+
+Making parts of CIME available: some people want to use the check_input_data download feature and nothing else.
+Mariana:  NUOPC mediator users want to use just that part of CIME.  So will probably pull that out to a separate repo and bring it in with CESM's  "manage_externals".
+People also want to use aspects of the case control system.  With enhancements for initialization.
+
+But splitting up the python parts of CIME will be hard and then hard to keep it all in sync.  Could instead make it a python package.  Need to find out more about what exactly people do/don't want from CIME.   Could make CIME/scripts a python package.
+
+Testing GPTL:  it should be possible to replace the code in src/util/timing with latest GPTL (and Pat's changes) and just build.
+
+special functions:  For now, E3SM can just define HAVE_INTRINSICS in its config files.  Will wait to add it to all intel compilers.
+
+# May 15, 2019
 
 Need a waffle replacement.
 
