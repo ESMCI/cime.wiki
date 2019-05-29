@@ -1,6 +1,5 @@
 The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
-"Waffle board" refers to https://waffle.io/ESMCI/cime.  This is our github issues displayed in a Kanban-like board.
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 # May 29, 2019
@@ -8,7 +7,7 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 In config_batch and env_batch there was a section that listed jobs to run.  Currently its just case.run, case.test, case.st_archive.  Jim is expanding that list to add pre and post-processing jobs.   Doesn't really fit in to "config_batch.xml".  So putting that in new file "config_workflow.xml".  
 
 Some postprocessing scripts have complicated prereq.  Add a function call as an option in prereq?
-Or you always put a job in the queue, will determine if it could run.
+Or you always put a job in the queue, will determine if it could run.  Second option is better.  The preproc script will have all of python and all of case info to determine if it can run.
 
 The postprocessing job won't block other jobs (unless they depend on it).
 
