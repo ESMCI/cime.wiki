@@ -2,6 +2,59 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# July 17, 2019
+
+## CMake build
+
+https://github.com/E3SM-Project/E3SM/pull/3043
+
+Some notes from telecon:
+
+It's not a standard use of cmake: still use perl for lots of stuff. Not
+sure if that will ever change: CMake would be an awkward "language" for
+doing a lot of that (e.g., components' configure step).
+
+Each component just has a single line in its CMakeLists.txt. Even that
+wouldn't be needed, but Jim F wanted the build for each component to
+appear in its own subdirectory of the build directory, and it seems like
+this requires an add_subdirectory call in cmake.
+
+Many of the benefits (listed in the top PR comment) come from having a
+single cmake invocation (e.g., the build speedup via exposing more build
+parallelism, and being able to invoke cmake & make directly - though
+note that the cmake command is huge, so you need to copy & paste that).
+
+For CESM, we have slightly different requirements - particularly, can't
+rely on all components having a CMake based build. And we may want to
+add CMake to our components incrementally, too, as opposed to needing to
+do it all at once. To address these two needs, Jim E may look into what
+it would take to allow a mix of CMake and non-CMake-based builds. One
+approach would be to go back to what Jim F had initially, when he was
+incrementally moving the e3sm components to CMake (i.e., still invoking
+each component's buildlib separately, and that component would then call
+either make or cmake). But a better approach (allowing keeping the
+benefits of an all-cmake-based system, and allowing the cesm and e3sm
+builds to use essentially the same system) may be to keep the idea of
+having a single CMake call drive the whole build, and use CMake's
+ExternalProject functionality where we need to support non-cmake-based
+builds of components.
+
+## Replacement for waffle
+
+Bill looked a bit into ZenHub. It looks like this would be a good
+replacement for waffle: seems to do everything we did in waffle (and
+more, if we want more).
+
+Another option would be GitHub projects. The problem with that is that,
+if we want a project that encompasses all of our issues, new issues
+would NOT get added automatically to that project. Workarounds could be:
+- When we do our weekly meetings, we have a link to a search for open
+  issues not in the main project, and then we add each of those issues
+  to the project
+- Bill came across https://github.com/philschatz/project-bot, which is a
+  bot using the GitHub api that lets you automatically add new issues to
+  a project board, and then do some other neat automation tricks.
+
 # May 29, 2019
 
 In config_batch and env_batch there was a section that listed jobs to run.  Currently its just case.run, case.test, case.st_archive.  Jim is expanding that list to add pre and post-processing jobs.   Doesn't really fit in to "config_batch.xml".  So putting that in new file "config_workflow.xml".  
