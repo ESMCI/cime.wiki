@@ -2,6 +2,22 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Aug 7, 2019
+
+We installed "stale" which will, if activated, automatically mark old issues as stale and then later close them.
+Need to add a yaml file to turn on.
+
+Still need a replacement for Waffle.  Bill found a tool https://github.com/philschatz/project-bot that will automatically add new issues to a project.  This is missing from default Github projects.  Zenhub is free but has lots of features we probably won't use.
+
+We discussed https://github.com/ESMCI/cime/issues/3175.  Aside from breaking backwards incompatibility, that particular change fails quietly if you still have the wrong case for FALSE.  Need to check that code is checking schema.
+
+Other work: JimE is working on workflow.  Adding to maint-5.6 and then  master.
+CIME has a workflow driver that uses queue dependency mechanisms.  Can now use cylc instead.   Some features:  can manage ensemble with one cylc GUI interface.  GUI is almost impossible to install on HPC systems.  CLI works.
+
+Other tools:  Easyflow, one that sounds-like "roku".
+
+JimF:  Continuing CMake.
+
 # July 17, 2019
 
 ## CMake build
