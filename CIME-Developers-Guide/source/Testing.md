@@ -23,12 +23,13 @@ The indication that all tests passed is from the last line of the captured outpu
 
 If errors are indicated, see the **What if something fails?** section below.
 
-** On Yellowstone **
+** On Cheyenne **
 
-1. Set the CIME_MODEL to cesm in the environment
-2. Make sure you have modules git/2.3.0, python/2.7.7 and pylint/1.6.4 loaded
-3. Run using execca to get a caldera node, tests will not run on login nodes
-
+1. Set the CIME_MODEL environment variable to cesm
+2. Load the python environment:
+   * Run either `module load python/2.7.16` or `module load python/3.6.8`
+   * Run `ncar_pylib`
+3. Run using qcmd, tests will not run on login nodes
 
 **Recommended**
 
