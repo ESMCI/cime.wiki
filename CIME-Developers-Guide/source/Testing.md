@@ -1,7 +1,5 @@
-Testing
-========
-
-Before making a Pull Request to the ESCMI/CIME github, test your changes.
+----------------
+**Before making a Pull Request to the ESCMI/CIME repository on GitHub, test your changes.**
 
 ----------------
 Changes to python
