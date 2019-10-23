@@ -2,6 +2,20 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Oct 23, 2019
+First meeting in a while.
+
+More testing.   Its very easy for us to break each other.
+We need to run some test coverage tools to make sure we are testing all our functions.  Add more tests.
+
+TODO:  JimE will redo the build names on the dashboard to help identify compilers/queue systems/ e3sm/cesm.
+
+JimF wants to be able to test machine configs without being on those machines:  Need a more sophisticated test environment?  A mock filesystem?   Some way to output the result of case.setup on summit and compare against a baseline to make sure we don't break things.
+
+New guy at Sandia will be helping JimF out with CIME.
+
+Meeting schedule:  we will switch to ever-other-week but will have a meeting next week (Oct 30th).  Switch after that.
+
 # Aug 7, 2019
 
 We installed "stale" which will, if activated, automatically mark old issues as stale and then later close them.
