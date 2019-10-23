@@ -14,6 +14,8 @@ JimF wants to be able to test machine configs without being on those machines:  
 
 New guy at Sandia will be helping JimF out with CIME.
 
+Issues for development:  Whenever someone plans new development in CIME, open an issue describing it.   We will ask all CIME developers to check the issues before they start development so they don't conflict or duplicate effort.  This will hopefully help prevent things like the recent overlap on DOCN development.
+
 Meeting schedule:  we will switch to ever-other-week but will have a meeting next week (Oct 30th).  Switch after that.
 
 # Aug 7, 2019
