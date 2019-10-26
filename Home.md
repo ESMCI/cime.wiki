@@ -8,8 +8,6 @@ See sidebar for additional documentation.
 
 CIME is pronounced 'seem'.
 
-Issues:  https://waffle.io/ESMCI/cime
-
 Testing Dashboard:  http://my.cdash.org/index.php?project=CIME
 
 
