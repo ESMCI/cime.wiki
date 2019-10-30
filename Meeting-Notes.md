@@ -2,6 +2,25 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+
+# Oct 30, 2019
+Welcome new Sandia developer Wesley 
+
+We went through some issues.
+single submit:  has been partially implemented.
+
+need a different term then "namelist generation" since that machinery is for more then Fortran namelists.   "input generation".
+
+Can we build less?
+
+Can we move to having not all branches in main CIME repo?  Use forks.
+
+CIME repo is taking a long time to download for some people.  (Need more data;  we deleted some branches but that must not have been it).
+
+UFS is going to be a CIME user.
+
+After this: we will meet bi-weekly.
+
 # Oct 23, 2019
 First meeting in a while.
 
