@@ -19,6 +19,8 @@ CIME repo is taking a long time to download for some people.  (Need more data;  
 
 UFS is going to be a CIME user.
 
+We need to add a Code of Conduct.
+
 After this: we will meet bi-weekly.
 
 # Oct 23, 2019
