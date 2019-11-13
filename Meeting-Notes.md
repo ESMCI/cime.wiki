@@ -2,6 +2,32 @@ The joint CIME development team has weekly telecons to coordinate development. M
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Nov 13, 2019
+Bill had question about build-libs.  See https://github.com/ESMCI/cime/issues/3286
+
+Want more autotesting.  Can use the Sandia Auto-Test tool?  Get some help from CISL on setting up continuous integration on Cheyanne.  Will at least need a Jenkins instance running there or able to connect without OTP.
+
+JimF still thinking about how to mimic a specific machine so we don't have to actually test on it.  VM?  Container?
+What happens as CIME user base grows?
+
+"dryrun" capability.  Would do things like print submit command from machine X even though you are developing on machine Y.  Could compare output with what your PR would print and flag differences.  Would need to establish a baseline of these good dryrun outputs on all supported machines.
+
+Does "supported" mean all CIME developers have access to it?   May not be possible with DOD, NOAA users.   They would have to supply dryrun output.  Or describe machine and see if we can get on one close-enough.
+
+
+Current testing:  TravisCI runs on every PR.  Only some basic python and Cmake tests.
+
+TODO:  drop python2.7 on TravisCI and add env=E3SM.
+
+jenkins then runs the full scripts_regression_tests on a set of machine.
+
+TODO: JimF will make sure compiler/mpilib env variables are set so they show up in dashboard.
+
+Decision:  Drop python2 support entirely.   use
+#!/usr/bin/env python3 in all our scripts.
+
+We should at least require python3.6.  Cheyanne default is 3.4.  Help with "string.format"
+
 
 # Oct 30, 2019
 Welcome new Sandia developer Wesley 
