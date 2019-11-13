@@ -1,7 +1,8 @@
-The joint CIME development team has weekly telecons to coordinate development. Most recent notes are at the top of this page.
+The joint CIME development team has bi-weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+
 # Nov 13, 2019
 Bill had question about build-libs.  See https://github.com/ESMCI/cime/issues/3286
 
