@@ -2,6 +2,32 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Jan 21, 2020
+Agenda:
+Config compilers changes (JimF)
+
+# Jan 7, 2020
+
+Lot of concern from CESM scientists about changes to things like flux calculations which are going in without careful checking on CESM science.
+
+Flux calculation is very model-science-specific.  We will need to separate it out to one or more files.  Per model.
+
+Data models:  Can they really be shared?  Also model-science specific.  Its a selling point of CIME.  Do we want to give it up?
+Data model science differences could maybe be handled by more namelist options, components.
+
+CIME development.  Still trying to get people to follow procedure for making mods to CIME.
+Making cime a submodule in E3SM would help force e3sm developers to do it.
+
+modifying env_run: Want to be able to queue-up changes in env_run for the next run.  How to do that?   Will a real database help?
+Could introduce a "Wizard" mode where the particular protection in question is turned off.
+A cime process is active while case.run is running.  Needs to be consistent with what is in the xml files.
+
+Could possibly re-read the XML between runs of a long resubmit job
+
+Segregate variables into ones that are save to change?   Maybe but resubmit isn't one that would qualify.
+
+Queueing up changes:  problem is lots of other variables that are defined off of xml vars.  Only way to really force it is to exit the python (what is currently required for the workflow).
+
 
 # Nov 13, 2019
 Bill had question about build-libs.  See https://github.com/ESMCI/cime/issues/3286
