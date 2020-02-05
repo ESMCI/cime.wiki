@@ -6,6 +6,8 @@ Tags of the main cime branches (master, maint-*, etc.) are named
 `cimeX.Y.Z`. These tags roughly follow semantic versioning
 conventions. See Semantic Versioning 2.0.0 for details.
 
+However, see below ("Tags of Release Branches") for the versioning of branches that are put together to support specific model releases.
+
 ## Tags of Intermediate Commits on Main Branches
 
 Consider the situation where a new tag is wanted between two existing
@@ -23,8 +25,11 @@ which case the tag should be named `foo-2`, etc.
 ## Tags of Release Branches
 
 Sometimes it is necessary to create long lived branches corresponding to releases of external software.  
-These branch names should reflect the name of the external software package (eg `ufs_release_v1.0`, `cesm2.1`, etc)
-and tags on the branch should include the branch name: `ufs_release_v1.0/cimex.x.x_001`
+These branch names should reflect the name of the external software package (eg `ufs_release_v1.0`, `cesm2.1`, etc.)
+and tags on the branch should include the branch name: `ufs_release_v1.0/cimex.y.z_001`.
+Here, cimex.y.z is the cime version from which this release branch started.
+We envision that, in most cases, later versions of cime will *not* be merged into this release branch (though individual commits may be cherry-picked into it), so this starting point is the cime master version that the branch is up-to-date with (or, in git speak, the "merge-base" of the release branch and master).
+The final component of the tag name (`001` in the above example) will be incremented with each new tag on this cime branch.
 
 ## Tags of Other Branches
 
