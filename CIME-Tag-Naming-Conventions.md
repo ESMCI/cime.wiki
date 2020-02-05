@@ -24,7 +24,7 @@ which case the tag should be named `foo-2`, etc.
 
 Sometimes it is necessary to create long lived branches corresponding to releases of external software.  
 These branch names should reflect the name of the external software package (eg `ufs_release_v1.0`, `cesm2.1`, etc)
-and tags on the branch should include the branch name: `ufs_release_v1.0/cime5.8.6_ufs1.0.0`
+and tags on the branch should include the branch name: `ufs_release_v1.0/cimex.x.x_001`
 
 ## Tags of Other Branches
 
