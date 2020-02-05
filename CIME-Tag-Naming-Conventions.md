@@ -20,6 +20,12 @@ That is, to introduce a tag before some other tag `foo`, the new tag
 will be named `foo-1`, unless there is already a tag named `foo-1`, in
 which case the tag should be named `foo-2`, etc.
 
+## Tags of Release Branches
+
+Sometimes it is necessary to create long lived branches corresponding to releases of external software.  
+These branch names should reflect the name of the external software package (eg `ufs_release_v1.0`, `cesm2.1`, etc)
+and tags on the branch should include the branch name: `ufs_release_v1.0/cime5.8.6_ufs1.0.0`
+
 ## Tags of Other Branches
 
 Tags of commits that do not appear on one of the main branches should be
