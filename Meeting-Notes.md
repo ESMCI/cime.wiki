@@ -2,6 +2,10 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Feb 19, 2020
+
+Refresh Rob on how namelist_defaults.xml works in CAM, CLM
+
 # Jan 21, 2020
 Agenda:
 Config compilers changes (JimF)
