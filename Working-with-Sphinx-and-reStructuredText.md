@@ -8,15 +8,17 @@ documentation in many other formats, such as PDF and LaTeX.
 
 The CIME documentation is stored in the `doc/source` directory of the
 [ESMCI/cime](https://github.com/ESMCI/cime) repository, and Sphinx will generate the documentation
-into the `doc/build` directory. 
+into the `doc/build` directory. However, as noted below, we typically do
+an out-of-source build.
 
 *Note: the `build` directory is ignored and nothing below it should be committed to the repository.*
 
-When the documentation is published to <http://esmci.github.io/cime/>, the Sphinx generated HTML
-website (in `doc/build/html`) will be copied into the *orphaned* `gh-pages` CIME branch. 
+To publish the documentation to <http://esmci.github.io/cime/>, the
+build process should be done using a method that generates the HTML
+website in an appropriate subdirectory of the *orphan* `gh-pages` CIME
+branch.
 
 The next two sections describe how to work with and publish the documentation. 
-
 
 ### Working with the docs
 
@@ -35,16 +37,14 @@ to install sphinx is by using `pip`:
 ```sh
 pip install sphinx
 pip install sphinxcontrib-programoutput
+pip install git+https://github.com/esmci/sphinx_rtd_theme.git@version-dropdown-with-fixes
 ```
 
 *Note: you may need to update your PATH environment variable to include the 
 path to the sphinx-build script. On a mac, the default location for this script is
 `python-packages/bin/sphinx-build`.*
 
-*Note: For Mac users with Macports (CGD folks, IS will install it for you if you don't already have
-it), I recommend: `sudo port install py27-sphinx`*
-
-Then you can build the documentation by navigating to `$CIME/doc` and issuing these commands:
+Then you can build a local copy of the documentation by navigating to `$CIME/doc` and issuing these commands:
 
 ```sh
 make clean
@@ -55,15 +55,15 @@ make html
 which will generate an HTML version of the website in `$CIME/doc/build/html`. You can view
 the documentation locally in your favorite web browser. 
 
-
 ### Publishing the docs
 
 When a feature is complete and merged into master, the updated documentation will need to be
 published. 
 
-Because the published documentation lives in an orphaned `gh-pages` branch, it is best to
-have a separate clone of just the `gh-pages` branch outside of your CIME development clone (or
-fork). First navigate out of your CIME clone to where you'd like to keep a copy of the published
+Because the published documentation lives in an orphaned `gh-pages`
+branch, it is best to have a separate clone of just the `gh-pages`
+branch outside of your CIME development clone. First navigate out of
+your CIME clone to where you'd like to keep a copy of the published
 documentation and issue these commands:
 
 ```sh
@@ -75,27 +75,30 @@ export CIMEDOCS=$PWD/cime-gh-pages
 ESMCI/cime.*
 
 Then, you can navigate back into your development clone, and build a clean version of the
-documentation:
+documentation. **The following assumes that you are building the
+documentation for master; if you are building for one of the release
+branches, change the BRANCH variable below. Note that there is
+intentionally no BUILDDIR in the** `make api` **command.**
 
 ```sh
 cd $CIME/doc
-make clean
+export BRANCH=master
+make BUILDDIR=${CIMEDOCS}/versions/${BRANCH} clean
 make api
-make html
+make BUILDDIR=${CIMEDOCS}/versions/${BRANCH} html
 ```
 
-Now, copy the generated website to your `gh-pages` clone, and commit the new website:
+Now, commit the new website:
 
 ```sh
-rm -rf $CIMEDOCS/*
-cp -r build/html/* $CIMEDOCS/
 cd $CIMEDOCS
 git add .
 git commit
+git push origin gh-pages
 ```
 
 Once those changes are pushed to github, <http://esmci.github.io/cime/> will be automatically
-updated (it may take a few moments for any cached versions to clear). 
+updated (it may take a few minutes for any cached versions to clear). 
 
 *Note: if you're working in a fork, make sure to push to your fork and the docs will be hosted at
 `http://UNAME.github.io/cime/`, where `UNAME` is your github user name. Additionally, when you issue
