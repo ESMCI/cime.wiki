@@ -48,12 +48,13 @@ Then you can build a local copy of the documentation by navigating to `$CIME/doc
 
 ```sh
 make clean
-make api
 make html
 ```
 
 which will generate an HTML version of the website in `$CIME/doc/build/html`. You can view
-the documentation locally in your favorite web browser. 
+the documentation locally in your favorite web browser. (Note: `make html` will
+automatically run `make api`, which generates API documentation in-source. `make clean`
+cleans both the build directory and the in-source generated API documentation.)
 
 ### Publishing the docs
 
@@ -77,16 +78,18 @@ ESMCI/cime.*
 Then, you can navigate back into your development clone, and build a clean version of the
 documentation. **The following assumes that you are building the
 documentation for master; if you are building for one of the release
-branches, change the BRANCH variable below. Note that there is
-intentionally no BUILDDIR in the** `make api` **command.**
+branches, change the BRANCH variable below.**
 
 ```sh
 cd $CIME/doc
 export BRANCH=master
 make BUILDDIR=${CIMEDOCS}/versions/${BRANCH} clean
-make api
 make BUILDDIR=${CIMEDOCS}/versions/${BRANCH} html
 ```
+
+(As above, note that `make html` automatically runs `make api`, which generates API
+documentation in-source, *not* in the given BUILDDIR. `make clean` cleans both the build
+directory and the in-source generated API documentation.)
 
 Now, commit the new website:
 
