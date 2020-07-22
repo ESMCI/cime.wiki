@@ -2,9 +2,18 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
-# Feb 19, 2020
 
-Refresh Rob on how namelist_defaults.xml works in CAM, CLM
+# Jul 22, 2020
+Questions about rules for "CAM" string in config_compsets.xml.  New version of config_components.xml sets rules.  Not sure what controls it in older versions.
+
+Making XML and Python Dictionary test suite styles more explicit.  Yes we should do that.
+
+Splitting up CIME Fortran pieces into more separate things?
+
+If, in future, cime/src is only used by E3SM, why would the PR traffic for that have to go to CIME?
+If we get to that point, then yes should move all the MCT pieces under cime/src to E3SM.
+
+(We met other times since Jan 21 but did not take notes).
 
 # Jan 21, 2020
 Agenda:
