@@ -3,6 +3,14 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Aug 19, 2020
+
+Talked about how to allow volatile env_run vars.
+
+How to split up the shared physics code?  Sperate out driver, data models, flux.   E3SM should subtree out to simplify its workflow.
+
+What can we share in cime/src/share?   Need to be aware of pieces that affect science.  shr_const,  shr_tfreeze.
+
 # Jul 22, 2020
 Questions about rules for "CAM" string in config_compsets.xml.  New version of config_components.xml sets rules.  Not sure what controls it in older versions.
 
