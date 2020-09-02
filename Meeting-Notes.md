@@ -9,6 +9,18 @@ Discussion of how to break CIME in to separate repos.
 
 Most of what we collaborate on is under scripts.   Also cprnc.
 
+What to do about things like cprnc that we want to collaborate on but don't live under scripts? Do we have a separate repo for those? After some discussion, we think it would be best to move all of the shared stuff under scripts (even though this isn't an ideal location  for it).
+
+Steve's suggestion of overall organization... there is general approval of this:
+- We have a `cime_ccs` repository with the shared stuff
+- E3SM inlines the other cime stuff and submodules in `cime_ccs`
+- `ESMCI/cime` only exists for the sake of standalone testing: it will retain frozen versions of driver and data models
+
+What do we need to do with `cime/config`? Move it to individual models. Top-level cime will contain a config that's used for standalone testing.
+
+We want to keep scripts in the directory `cime/scripts`: even though it may be possible to move it up a level, that would be disruptive to users.
+
+Rob suggests that the new repo just be called `ESMCI/CaseControlSystem`.
 
 
 # Aug 19, 2020
