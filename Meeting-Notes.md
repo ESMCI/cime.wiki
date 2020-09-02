@@ -3,6 +3,14 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Sep 2, 2020
+
+Discussion of how to break CIME in to separate repos.
+
+Most of what we collaborate on is under scripts.   Also cprnc.
+
+
+
 # Aug 19, 2020
 
 Talked about how to allow volatile env_run vars.
