@@ -109,6 +109,36 @@ a PR for your feature, you can similarly issue a PR for the documentation. To do
 pull request form your fork and set *base fork* to `ESMCI/cime`, *base* to `gh-pages`, *head fork*
 to `UNAME/cime`, and the *compare* to `gh-pages`.* 
 
+### Adding a new version
+
+If you want to add a new version of the built documentation, so that it
+appears in the dropdown menu, follow this process:
+
+- In the gh-pages branch, create a new directory under `versions` with
+  the name of the new version. Our convention is that this name should
+  be the same as the name of the branch in the CIME repository that
+  contains this version of the documentation source.
+  
+- In the gh-pages branch repository, add a line in the file
+  `versions/versions.json`. Note that each line is a colon-delimited
+  mapping; the name before the colon is the directory name (i.e., the
+  name of the directory you just created, which is the same as the
+  branch name in the CIME repository), and the name after the colon is
+  the version name that you want to appear in the dropdown menu. Make
+  sure there is a comma at the end of every line except for the last in
+  this file.
+
+- In your cime clone, check out the branch from which you want to build
+  the documentation.
+  
+- In your cime clone, with your branch checked out, edit the file
+  `doc/source/conf.py`: edit the `version` and `release` variables
+  (these should probably be the same as the version name that will
+  appear in the dropdown menu) and anything else that needs to be
+  changed for this release (`copyright`, etc.)
+  
+- Build the documentation as described above, being sure to specify your
+  new directory for `BUILDDIR`.
 
 ## Generating PDF
 
