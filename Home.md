@@ -8,7 +8,7 @@ See sidebar for additional documentation.
 
 CIME is pronounced 'seem'.
 
-Testing Dashboard:  http://my.cdash.org/index.php?project=CIME
+Testing Dashboard:  https://my.cdash.org/index.php?project=CIME
 
 
 CIME is developed by the E3SM and CESM projects.
