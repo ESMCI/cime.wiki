@@ -3,6 +3,21 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Dec 16, 2020
+
+CESM has made some thinking on splitting up CIME.  Motivated by https://github.com/ESMCI/cime/issues/3780
+
+Can't build cime in standalone with CIME_MODEL=e3sm because root CMakefile is in E3SM/components
+
+Revisiting what we had discussed in Sept, the new ESMCI/cime would use manage_externals to create a buildable/testable cime.
+cime/scripts would stay, so would cime/tools
+cime/src/CMake and cime/src/build_scripts.   Could move latter to cime/scripts
+
+What is cime/src/CMake  ?
+
+Testing: Need a deep-dive on CIME testing situation.  Can we autotest in CESM and E3SM mode?   Couldn't run a Fortran job in current automatic testing that uses Github Actions.
+
+
 # Sep 2, 2020
 
 Discussion of how to break CIME in to separate repos.
