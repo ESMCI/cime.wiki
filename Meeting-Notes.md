@@ -3,6 +3,16 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Jan 27, 2020
+
+Introduce Jason B as a developer
+
+No progress yet on either side on splitting up Fortran parts of cime.
+
+We need a better way to discuss/plan big changes to CIME.  pythonification.  Could use github "Projects" track work once we decide what to do.
+
+JimF will work with JasonB to hand off some existing issues.
+
 # Dec 16, 2020
 
 CESM has made some thinking on splitting up CIME.  Motivated by https://github.com/ESMCI/cime/issues/3780
