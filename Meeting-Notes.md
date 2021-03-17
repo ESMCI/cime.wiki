@@ -3,7 +3,34 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
-# Jan 27, 2020
+# Mar 17, 2021
+
+CESM should be ready to split off the Fortran parts end of this month.  Chris Fischer has done a lot of work.  He found some issues in moving driver and share directories.  We'll meet next week to go over what he has done.
+
+Discussion of https://github.com/ESMCI/cime/issues/3886
+
+Going to all cmake build?  Would be a problem for CESM.
+JimF doesn't like config_compilers and its interface.
+Cmake cache format is better.   Make cmake cache a consistent thing in repo?
+Maybe can translate from cmake cache back to Make include?
+In CESM, only CDEPS and PIO use cmake.
+CIME current supports a cmake or make path through the build.  Strengthen that?
+
+IDE's and python and CIME:  Need someone you uses IDE's to help with this.
+
+New CIME features:  less building.  Already there.  Can  tell CIME a suite needs only one executable.
+create_newcase also supports pointing to a pre-built executable.
+
+Scan a suite and figure out how many things to build?
+
+Old issues.  Should we age them out?  
+Frivolous tickets.
+
+We should each check the issues we authored to see if they should stay open.
+
+
+
+# Jan 27, 2021
 
 Introduce Jason B as a developer
 
