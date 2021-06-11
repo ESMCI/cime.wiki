@@ -8,6 +8,8 @@ PR 3990 will introduce ability to bring in important code by Manage_externals in
 Then another PR to remove the old code 
 Then a CESM alpha tag to use the rearranged CIME
 
+E3SM has already moved code to within E3SM.  Only src/externals/mct is still used for now.
+
 Can .gitmodules be used in parallel with manage_externals?
 
 Maybe but in E3SM a git clone --recursive would go in to cime and clone all the extra code that E3SM doesn't need.
