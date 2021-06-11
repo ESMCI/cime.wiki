@@ -2,6 +2,18 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Jun 11, 2021
+
+PR 3990 will introduce ability to bring in important code by Manage_externals in new locations but won't delete old locations. 
+Then another PR to remove the old code 
+Then a CESM alpha tag to use the rearranged CIME
+
+Can .gitmodules be used in parallel with manage_externals?
+
+Maybe but in E3SM a git clone --recursive would go in to cime and clone all the extra code that E3SM doesn't need.
+
+The fundamental XML variables currently in cime/src/driver/mct/cime_config will be moved to cime/config
+
 
 # Mar 17, 2021
 
