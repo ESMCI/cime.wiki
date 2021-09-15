@@ -2,6 +2,22 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Sep 15, 2021
+
+First meeting in a while.
+
+mappy testing of cime is better.  Wesley working on ERIO test.  Will be leaving E3SM soon.
+
+Would still like to increase testing of PRs on multiple machines.
+Current PR testing is pylint, doctest and compiles of Fortran but no submissions.  Using github actions.
+
+JasonB's reorg will help with testing.
+
+Sometimes its a really obscure config that breaks.  Hard to protect against that.
+
+We discussed the E3SM cmake macro PR to replace config_compilers.xml
+https://github.com/E3SM-Project/E3SM/pull/4537
+
 # Jun 11, 2021
 
 PR 3990 will introduce ability to bring in important code by Manage_externals in new locations but won't delete old locations. 
