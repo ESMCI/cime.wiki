@@ -2,6 +2,28 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+
+# Oct 13, 2021
+
+Now that CIME pieces have been split up, need to fix licenses.
+
+We (chris) will clean up the licenses as follows:
+https://github.com/ESMCI/cime  - Just NCAR, SNL
+https://github.com/ESCOMP/CESM_CPL7andDataComps  Just NCAR, ANL
+https://github.com/ESCOMP/CESM_share  Just NCAR
+
+Rob will clean up as follows:
+https://github.com/E3SM-Project/E3SM
+driver-mct - Add NCAR, ANL license
+Add NCAR license to
+components/data_comps
+components/xcpl_comps
+components/stub_comps
+
+
+Also make docuentation changes: change the master documentation to remove data models and coupler.  Change the "What is CIME" description and README
+
+
 # Sep 15, 2021
 
 First meeting in a while.
