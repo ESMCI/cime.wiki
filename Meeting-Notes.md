@@ -7,18 +7,18 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 Now that CIME pieces have been split up, need to fix licenses.
 
-We (chris) will clean up the licenses as follows:
-https://github.com/ESMCI/cime  - Just NCAR, SNL
-https://github.com/ESCOMP/CESM_CPL7andDataComps  Just NCAR, ANL
-https://github.com/ESCOMP/CESM_share  Just NCAR
+We (chris) will clean up the licenses as follows: 
+https://github.com/ESMCI/cime  - Just NCAR, SNL 
+https://github.com/ESCOMP/CESM_CPL7andDataComps  Just NCAR, ANL 
+https://github.com/ESCOMP/CESM_share  Just NCAR 
 
-Rob will clean up as follows:
-https://github.com/E3SM-Project/E3SM
-driver-mct - Add NCAR, ANL license
-Add NCAR license to
-components/data_comps
-components/xcpl_comps
-components/stub_comps
+Rob will clean up as follows: 
+https://github.com/E3SM-Project/E3SM  
+driver-mct - Add NCAR, ANL license 
+Add NCAR license to 
+components/data_comps  
+components/xcpl_comps 
+components/stub_comps 
 
 
 Also make docuentation changes: change the master documentation to remove data models and coupler.  Change the "What is CIME" description and README
