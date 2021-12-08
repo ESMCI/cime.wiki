@@ -3,6 +3,25 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Dec 8, 2021
+
+At last meeting, JasonB went over CCS reorg and what it means for versioning.
+
+What does conda, etc mean for containers?
+
+We are thinking of conda install for users, not developers.
+
+The main problem:  CIME CCS currently only requires a basic python install.  If we start requiring more, then conda or containers become a way to manage those dependencies.
+
+Example: some of the non-BFB tests E3SM added require additional python libraries.  User has to load "cime_env" conda environment before running create_test.  But if you're not running those tests, you don't need to.
+
+Problem:  if the machine file is also messing with python environment through "module load" etc., this will typically conflict with conda in weird ways.
+
+Problem:  if we add python dependencies deep in CCS, then all users, developers will have to use the conda or container for development/use.
+
+Conclusion:  Bill think the new python dependencies can be isolated.
+
+
 # Oct 13, 2021
 
 Now that CIME pieces have been split up, need to fix licenses.
