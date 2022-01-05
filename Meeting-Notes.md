@@ -3,6 +3,22 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Jan 5, 2021
+
+Documentation has tons of old XML files re: stub models, data models.  Remove them
+
+Rebuilding docs?  Still have to do it manually.  JasonB is working on a github action to do it.
+
+github cime has tons of personal branches on it.  We should use our forks for development.
+
+Should we rename "master" to "main"?  After the pythonic PR.
+
+When do we do the directory rename to make CIME more pythonic?   JasonB should have a PR ready in a week or 2.
+
+
+
+
+
 # Dec 8, 2021
 
 At last meeting, JasonB went over CCS reorg and what it means for versioning.
