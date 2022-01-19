@@ -3,7 +3,19 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
-# Jan 5, 2021
+# Jan 19, 2022
+
+Now possible to get rid of config_compilers.xml entirely.
+
+Jason's upcoming CIME reorg would break existing cases if the code version those cases pointed to updated cime.  We are ok with that.  We never guarantee you can keep running existing cases after updating CIME.  (Its just worked out that way).
+
+We want to move E3SM provenance code out of cime proper and in to cime_config.  There is some stuff that could be generalized but a lot of it is e3sm specific so easier to just move it all right now.
+
+How to more routinely close issues?
+
+
+
+# Jan 5, 2022
 
 Documentation has tons of old XML files re: stub models, data models.  Remove them
 
