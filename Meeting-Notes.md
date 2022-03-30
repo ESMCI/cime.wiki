@@ -2,6 +2,10 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Mar 30, 2022
+
+Developers guide:  we will use the github wiki, remove developer stuff from github.io, point to to files in repo as appropriate.
+
 
 # Jan 19, 2022
 
