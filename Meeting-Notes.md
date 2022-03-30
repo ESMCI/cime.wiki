@@ -3,6 +3,10 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 # Mar 30, 2022
+We talked about how to use black in development.  Decision to encourage use of .git/hooks.   `pre-commit --install` will do it for you.
+
+Testing PR, testing with containers using github actions.   There is a weekly limit for free testing but JimE hasn't hit it yet.
+Testing is currently nobatch but slurm and pbs are available.  Would just need one slurm and one pbs case for coverage.
 
 Developers guide:  we will use the github wiki, remove developer stuff from github.io, point to to files in repo as appropriate.
 
