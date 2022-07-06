@@ -2,10 +2,10 @@
 
 **Fix bugs and harden for release and improve CIME performance  in E3SM and CESM.**
 ## Coupler and driver
-* Support for configuring system with different couplers (CSEG and E3SM) 
-* An alternate coupling layer and driver using NUOPC/EMSF (CSEG) (this includes run-time maps and 2nd order conservative maps)
-* An alternative coupling layer and driver supporting exascale (E3SM) (MOAB)
-* Support for pause/resume/rewind capability and the addition of a new component that will perform ensemble kalman filter file-based data assimilation. Rewind capability will also be leveraged to incorporate new fault tolerant capabilities (CSEG)
+* Support for configuring system with different couplers (CSEG and E3SM) - DONE
+* An alternate coupling layer and driver using NUOPC/EMSF (CSEG) (this includes run-time maps and 2nd order conservative maps) - DONE
+* An alternative coupling layer and driver supporting exascale (E3SM) (MOAB) - not DONE
+* Support for pause/resume/rewind capability and the addition of a new component that will perform ensemble kalman filter file-based data assimilation. Rewind capability will also be leveraged to incorporate new fault tolerant capabilities (CSEG) - CIME parts DONE
 * Removal of hard-coding of fields exchanged by components and incorporation of new xml-based namelist generation mechanism to generate the required fields exchanged from the compset specification (CSEG and E3SM)
 
 ## Main scripts and testing
