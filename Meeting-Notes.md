@@ -2,6 +2,26 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
+# Jul 6, 2022
+Discussed possible future developments.
+
+See https://github.com/ESMCI/cime/issues/3886 
+
+See https://github.com/ESMCI/cime/wiki/CIME-Development-Plans 
+
+Collaborate on moving to paramgen in buildnml 
+E3SM could move data models to paramgen. 
+Could maybe move ELM if a collaborator can be found.
+
+Making shared libs actually shared between cases (E3SM). 
+shared libs built with cmake
+
+XML handling:  different formats for different files leads to complexity 
+Many thousand of lines to handle. 
+
+Replacing test scheduler with CWL. 
+Can type `create_test suitname` and CWL with a CWL engine could ship off to other machines.
+
 # Mar 30, 2022
 We talked about how to use black in development.  Decision to encourage use of .git/hooks.   `pre-commit --install` will do it for you.
 
