@@ -1,33 +1,66 @@
-----------------
-**Before making a Pull Request to the ESCMI/CIME repository on GitHub, test your changes.**
+### **Before making a Pull Request to the ESCMI/CIME repository on GitHub, test your changes.**
+# Testing changes
+CIME splits it's testing into two categories `unit` and `sys`.
 
-----------------
-Changes to python
-----------------
-CIME uses doctest and unittest for unit testing, and unittest for regression tests. All of these tests can be run at once by running scripts_regression_tests.py.
+The `unit` category covers both doctests and unit tests. While the `sys` category covers regression tests. The tests are named accordingly e.g. `unit` tests are found as `CIME/tests/test_unit*`.
 
-**Required**
+There are two possible methods to run these tests.
 
-Run the regression test suite.
+# pytest
+CIME also supports running tests using `pytest`. By using `pytest` coverage reports are automatically generated.
 
-cd to scripts/tests ::
+To get started install `pytest` and `pytest-cov`.
+```bash
+pip install pytest pytest-cov
+# or
+# conda install -c conda-forge pytest pytest-cov
+```
+## Examples
+### Run all tests
+```bash
+pytest
+```
+### Running tests by category
+```bash
+pytest CIME/tests/test_unit*
+# or
+pytest CIME/tests/test_sys*
+```
+### Running a specific test file
+```bash
+pytest CIME/tests/test_unit_case.py
+```
+### Running a specific test case
+```bash
+pytest CIME/tests/test_unit_case.py::TestCaseSubmit::test_check_case
+```
+# scripts_regression_tests.py
+The `scripts_regression_tests.py` script is located under `CIME/tests`.
 
-   ./scripts_regression_tests.py > scripts_regression_tests.out 2>&1
+You can pass either the module name or the file path of a test.
 
-This will run X and A system tests (the same as what you get from running `./create_test cime_developer`) in addition to the python-specific tests. If you want to skip the system tests, you can add `--fast`, but running the system tests is required prior to making a pull request. Capturing the output as shown above allows you to either verify that all tests pass or track down a problem.
+## Examples
+### Running all tests
+```bash
+python CIME/tests/scripts_regression_tests.py
+```
+### Running tests by category
+```bash
+python CIME/tests/scripts_regression_tests.py CIME/tests/test_unit*
+# or
+python CIME/tests/scripts_regression_tests.py CIME/tests/test_sys*
+```
+### Running a specific test file
+```bash
+python CIME/tests/scripts_regression_tests.py CIME.tests.test_unit_case
+```
+### Running a specific test case
+```bash
+python CIME/tests/scripts_regression_tests.py CIME.tests.test_unit_case.TestCaseSubmit.test_check_case
+```
 
-The indication that all tests passed is from the last line of the captured output:
-`All pass, removing directory: <scratch>/scripts_regression_test.date_time`
 
-If errors are indicated, see the **What if something fails?** section below.
 
-** On Cheyenne **
-
-1. Set the CIME_MODEL environment variable to cesm
-2. Load the python environment:
-   * Run either `module load python/2.7.16` or `module load python/3.6.8`
-   * Run `ncar_pylib`
-3. Run using qcmd, tests will not run on login nodes
 
 **Recommended**
 
