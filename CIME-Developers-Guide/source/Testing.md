@@ -1,18 +1,18 @@
 **Before making a Pull Request to the ESCMI/CIME repository on GitHub, test your changes.**
 - [Testing changes](#testing-changes)
-- [Testing methods](#testing-methods)
-  * [pytest](#pytest)
-    + [Examples](#examples)
-      - [Run all tests](#run-all-tests)
-      - [Running tests by category](#running-tests-by-category)
-      - [Running a specific test file](#running-a-specific-test-file)
-      - [Running a specific test case](#running-a-specific-test-case)
-  * [scripts_regression_tests.py](#scripts-regression-testspy)
-    + [Examples](#examples-1)
-      - [Running all tests](#running-all-tests)
-      - [Running tests by category](#running-tests-by-category-1)
-      - [Running a specific test file](#running-a-specific-test-file-1)
-      - [Running a specific test case](#running-a-specific-test-case-1)
+  * [Testing methods](#testing-methods)
+    + [pytest](#pytest)
+      - [Examples](#examples)
+        * [Run all tests](#run-all-tests)
+        * [Running tests by category](#running-tests-by-category)
+        * [Running a specific test file](#running-a-specific-test-file)
+        * [Running a specific test case](#running-a-specific-test-case)
+    + [scripts_regression_tests.py](#scripts-regression-testspy)
+      - [Examples](#examples-1)
+        * [Running all tests](#running-all-tests)
+        * [Running tests by category](#running-tests-by-category-1)
+        * [Running a specific test file](#running-a-specific-test-file-1)
+        * [Running a specific test case](#running-a-specific-test-case-1)
 - [Code Quality](#code-quality)
   * [Install pre-commit](#install-pre-commit)
   * [Run pre-commit](#run-pre-commit)
@@ -24,10 +24,10 @@ CIME splits it's testing into two categories `unit` and `sys`.
 
 The `unit` category covers both doctests and unit tests. While the `sys` category covers regression tests. The tests are named accordingly e.g. `unit` tests are found as `CIME/tests/test_unit*`.
 
-# Testing methods
+## Testing methods
 There are two possible methods to run these tests.
 
-## pytest
+### pytest
 CIME also supports running tests using `pytest`. By using `pytest` coverage reports are automatically generated.
 
 To get started install `pytest` and `pytest-cov`.
@@ -36,46 +36,46 @@ pip install pytest pytest-cov
 # or
 # conda install -c conda-forge pytest pytest-cov
 ```
-### Examples
-#### Run all tests
+#### Examples
+##### Run all tests
 ```bash
 pytest
 ```
-#### Running tests by category
+##### Running tests by category
 ```bash
 pytest CIME/tests/test_unit*
 # or
 pytest CIME/tests/test_sys*
 ```
-#### Running a specific test file
+##### Running a specific test file
 ```bash
 pytest CIME/tests/test_unit_case.py
 ```
-#### Running a specific test case
+##### Running a specific test case
 ```bash
 pytest CIME/tests/test_unit_case.py::TestCaseSubmit::test_check_case
 ```
-## scripts_regression_tests.py
+### scripts_regression_tests.py
 The `scripts_regression_tests.py` script is located under `CIME/tests`.
 
 You can pass either the module name or the file path of a test.
 
-### Examples
-#### Running all tests
+#### Examples
+##### Running all tests
 ```bash
 python CIME/tests/scripts_regression_tests.py
 ```
-#### Running tests by category
+##### Running tests by category
 ```bash
 python CIME/tests/scripts_regression_tests.py CIME/tests/test_unit*
 # or
 python CIME/tests/scripts_regression_tests.py CIME/tests/test_sys*
 ```
-#### Running a specific test file
+##### Running a specific test file
 ```bash
 python CIME/tests/scripts_regression_tests.py CIME.tests.test_unit_case
 ```
-#### Running a specific test case
+##### Running a specific test case
 ```bash
 python CIME/tests/scripts_regression_tests.py CIME.tests.test_unit_case.TestCaseSubmit.test_check_case
 ```
