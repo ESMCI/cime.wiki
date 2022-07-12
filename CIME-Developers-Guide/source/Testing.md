@@ -13,6 +13,11 @@
       - [Running tests by category](#running-tests-by-category-1)
       - [Running a specific test file](#running-a-specific-test-file-1)
       - [Running a specific test case](#running-a-specific-test-case-1)
+- [Code Quality](#code-quality)
+  * [Install pre-commit](#install-pre-commit)
+  * [Run pre-commit](#run-pre-commit)
+  * [Installing git hook scripts](#installing-git-hook-scripts)
+- [Continuous Intgeration Testing](#continuous-intgeration-testing)
 - [Changes to Fortran or to the test scripts in SystemTests](#changes-to-fortran-or-to-the-test-scripts-in-systemtests)
 # Testing changes
 CIME splits it's testing into two categories `unit` and `sys`.
@@ -74,60 +79,28 @@ python CIME/tests/scripts_regression_tests.py CIME.tests.test_unit_case
 ```bash
 python CIME/tests/scripts_regression_tests.py CIME.tests.test_unit_case.TestCaseSubmit.test_check_case
 ```
-**Recommended**
+# Code Quality
+To ensure code quality we require all code to be linted by `pylint` and formatted using `black`. We run a few other tools to check XML formatting, end of file and trailing white spaces.
 
-`./scripts_regression_tests.py B_CheckCode ` will run pylint on all python files with a few exceptions.
-
-The above command invokes "code_checker" that lives in scripts/Tools. It supports checking the full code base in parallel and checking individual files. It also encapsulated the pylint settings that the team has agreed upon.
-
-For more information on using scripts_regression_tests, see the [CIME manual](http://esmci.github.io/cime/users_guide/testing.html#scripts-regression-tests)
-
-`scripts/Tools/advanced-py-prof `  Will profile your python code.
-
-**Useful**
-
-python doctest (https://docs.python.org/2/library/doctest.html) is used in many of the modules and the doctests are run as part of the A_RunUnitTests portion of scripts_regression_tests.py 
-It's also possible to run doctest on an individual file.  To do this you would run
-`PYTHONPATH=$CIMEROOT/scripts/lib python -mdoctest testthis.py ` where testthis.py is the module you are interested in testing.
-
-**Continuous Intgeration Testing**
+To ensure consistency when running these tools we require the use of [`pre-commit`](https://pre-commit.com/).
+## Install pre-commit
+```bash
+pip install pre_commit
+# or
+# conda install -c conda-forge pre_commit
+```
+## Run pre-commit
+```bash
+pre-commit run -a
+```
+## Installing git hook scripts
+If you install these scripts then `pre-commit` will automatically run on `git commit`.
+```bash
+pre-commit install
+```
+# Continuous Intgeration Testing
 
 CIME uses Jenkins to run scripts_regression_tests nightly.  Latest results are on http://my.cdash.org/index.php?project=CIME.
-
-**What if something fails?**
-
-scripts_regression_tests.py outputs one line for each test class (some classes include more than one test).  If the test passes that line will look like:
-
-`test_a_createnewcase (__main__.J_TestCreateNewcase) ... ok`
-
-if however the test fails that line will look like:
-
-`test_build_time_base_flags (__main__.H_TestMakeMacros)`
-`Test selection of base flags based on build-time attributes. ... FAIL`
-
-After all tests have completed, more detailed output will be printed for failed tests:
-
-`FAIL: test_build_time_base_flags_same_parent (__main__.I_TestCMakeMacros)`
-
-`Test selection of base flags in the same parent element.`
-
-`----------------------------------------------------------------------`
-
-`Traceback (most recent call last):`
-
-  `File "./scripts_regression_tests.py", line 1800, in test_build_time_base_flags_same_parent`
-
-    `tester.assert_variable_equals("FFLAGS", "-O2")`
-
-  `File "./scripts_regression_tests.py", line 1599, in assert_variable_equals`
-
-    `self.parent.assertEqual(self.query_var(var_name, env, var), value)`
-
-`AssertionError: '-O3' != '-O2'`
-
-If you want to rerun just the failed test you can do it by specifying the test name on the command line:
-
-`scripts_regression_tests.py H_TestMakeMacros`
 
 # Changes to Fortran or to the test scripts in SystemTests
 
