@@ -80,9 +80,11 @@ python CIME/tests/scripts_regression_tests.py CIME.tests.test_unit_case
 python CIME/tests/scripts_regression_tests.py CIME.tests.test_unit_case.TestCaseSubmit.test_check_case
 ```
 # Code Quality
-To ensure code quality we require all code to be linted by `pylint` and formatted using `black`. We run a few other tools to check XML formatting, end of file and trailing white spaces.
+To ensure code quality we require all code to be linted by `pylint` and formatted using `black`. We run a few other tools to check XML formatting, ending files with newlines and trailing white spaces.
 
-To ensure consistency when running these tools we require the use of [`pre-commit`](https://pre-commit.com/).
+To ensure consistency when running these checks we require the use of [`pre-commit`](https://pre-commit.com/).
+
+Our GitHub actions will lint and check the format of each PR but will not automatically fix any issues. It's up to the developer to resolve linting and formatting issues. We encourage installing `pre-commit`'s [Git hooks](#installing-git-hook-scripts) that will run these checks before code can be committed.
 ## Install pre-commit
 ```bash
 pip install pre_commit
