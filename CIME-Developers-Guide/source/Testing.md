@@ -1,6 +1,6 @@
 **Before making a Pull Request to the ESCMI/CIME repository on GitHub, test your changes.**
 - [Testing changes](#testing-changes)
-  * [Testing methods](#testing-methods)
+  * [How to run the tests](#how-to-run-the-tests)
     + [pytest](#pytest)
       - [Examples](#examples)
         * [Run all tests](#run-all-tests)
@@ -31,7 +31,7 @@ CIME splits it's testing into two categories `unit` and `sys`.
 
 The `unit` category covers both doctests and unit tests. While the `sys` category covers regression tests. The tests are named accordingly e.g. `unit` tests are found as `CIME/tests/test_unit*`.
 
-## Testing methods
+## How to run the tests
 There are two possible methods to run these tests.
 
 ### pytest
