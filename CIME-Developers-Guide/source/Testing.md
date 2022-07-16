@@ -35,7 +35,7 @@ The `unit` category covers both doctests and unit tests. While the `sys` categor
 There are two possible methods to run these tests.
 
 ### pytest
-CIME also supports running tests using `pytest`. By using `pytest` coverage reports are automatically generated.
+CIME supports running tests using `pytest`. By using `pytest` coverage reports are automatically generated. `pytest` supports all the same arguments as `scripts_regression_tests.py`, see `--help` for details.
 
 To get started install `pytest` and `pytest-cov`.
 ```bash
@@ -200,6 +200,14 @@ Environment variables to modify the container environment.
 | CESM_REPO | CESM repository URL | https://github.com/ESCOMP/CESM |
 | CESM_BRANCH | CESM branch that will be cloned | master |
 
+Examples
+```bash
+# Start just the container no checking out code
+docker run -it -e INIT=false cime:latest bash
+
+# Checkout a specific branch from a repository
+docker run -it -e CIME_REPO=https://github.com/user/cime -e CIME_BRANCH=updates_xyz cime:latest bash
+```
 ## Persisting data
 
 The `config_machines.xml` definition as been setup to provided persistance for inputdata, cases, archives and tools. The following paths can be mounted as volumes to provide persistance.
