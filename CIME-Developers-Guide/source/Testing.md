@@ -7,7 +7,7 @@
         * [Running tests by category](#running-tests-by-category)
         * [Running a specific test file](#running-a-specific-test-file)
         * [Running a specific test case](#running-a-specific-test-case)
-    + [scripts_regression_tests.py](#scripts-regression-testspy)
+    + [scripts_regression_tests.py](#scripts_regression_testspy)
       - [Examples](#examples-1)
         * [Running all tests](#running-all-tests)
         * [Running tests by category](#running-tests-by-category-1)
