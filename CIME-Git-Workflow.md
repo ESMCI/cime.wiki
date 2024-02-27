@@ -503,7 +503,7 @@ Create and switch to a branch in which to conduct the work.
 
 ```
 $ git remote add <external_name> <external_url>
-$ git remote fetch --no-tags <external_name>
+$ git fetch --no-tags <external_name>
 ```
 
 **Add code from external git repo to CIME:**
