@@ -35,9 +35,7 @@ To build the documentation, you will need to have sphinx installed on your local
 to install sphinx is by using `pip`:
 
 ```sh
-pip install sphinx
-pip install sphinxcontrib-programoutput
-pip install git+https://github.com/esmci/sphinx_rtd_theme.git@version-dropdown-with-fixes
+pip install -r $CIME/doc/requirements.txt
 ```
 
 *Note: you may need to update your PATH environment variable to include the 
@@ -56,89 +54,59 @@ the documentation locally in your favorite web browser. (Note: `make html` will
 automatically run `make api`, which generates API documentation in-source. `make clean`
 cleans both the build directory and the in-source generated API documentation.)
 
+### Previewing the docs
+
+If your feature branch is made from the `ESMCI/cime` repo and not a fork then a preview of the 
+documentation will be generated and a url will be provided via a comment in the PR.
+
 ### Publishing the docs
 
-When a feature is complete and merged into master, the updated documentation will need to be
-published. 
-
-Because the published documentation lives in an orphaned `gh-pages`
-branch, it is best to have a separate clone of just the `gh-pages`
-branch outside of your CIME development clone. First navigate out of
-your CIME clone to where you'd like to keep a copy of the published
-documentation and issue these commands:
-
-```sh
-git clone -b gh-pages git@github.com:ESMCI/cime.git cime-gh-pages
-export CIMEDOCS=$PWD/cime-gh-pages
-```
-
-*Note: If you're working in a fork, make sure to check out the `gh-pages` branch from your fork, NOT
-ESMCI/cime.*
-
-Then, you can navigate back into your development clone, and build a clean version of the
-documentation. **The following assumes that you are building the
-documentation for master; if you are building for one of the release
-branches, change the BRANCH variable below.**
-
-```sh
-cd $CIME/doc
-export BRANCH=master
-make BUILDDIR=${CIMEDOCS}/versions/${BRANCH} clean
-make BUILDDIR=${CIMEDOCS}/versions/${BRANCH} html
-```
-
-(As above, note that `make html` automatically runs `make api`, which generates API
-documentation in-source, *not* in the given BUILDDIR. `make clean` cleans both the build
-directory and the in-source generated API documentation.)
-
-Now, commit the new website:
-
-```sh
-cd $CIMEDOCS
-git add .
-git commit
-git push origin gh-pages
-```
-
-Once those changes are pushed to github, <http://esmci.github.io/cime/> will be automatically
-updated (it may take a few minutes for any cached versions to clear). 
-
-*Note: if you're working in a fork, make sure to push to your fork and the docs will be hosted at
-`http://UNAME.github.io/cime/`, where `UNAME` is your github user name. Additionally, when you issue
-a PR for your feature, you can similarly issue a PR for the documentation. To do so, create a new
-pull request form your fork and set *base fork* to `ESMCI/cime`, *base* to `gh-pages`, *head fork*
-to `UNAME/cime`, and the *compare* to `gh-pages`.* 
+When a feature is complete and merged into master, the updated documentation will automatically
+be built and deployed by a Github Actions [workflow](https://github.com/ESMCI/cime/blob/master/.github/workflows/docs.yml).
 
 ### Adding a new version
 
-If you want to add a new version of the built documentation, so that it
+If you want to add a new version of the documentation, so that it
 appears in the dropdown menu, follow this process:
 
-- In the gh-pages branch, create a new directory under `versions` with
-  the name of the new version. Our convention is that this name should
-  be the same as the name of the branch in the CIME repository that
-  contains this version of the documentation source.
-  
-- In the gh-pages branch repository, add a line in the file
-  `versions/versions.json`. Note that each line is a colon-delimited
-  mapping; the name before the colon is the directory name (i.e., the
-  name of the directory you just created, which is the same as the
-  branch name in the CIME repository), and the name after the colon is
-  the version name that you want to appear in the dropdown menu. Make
-  sure there is a comma at the end of every line except for the last in
-  this file.
+1. Check out the branch you want to build the documentation from.
+```bash
+git checkout <source branch>
+```
 
-- In your cime clone, check out the branch from which you want to build
-  the documentation.
-  
-- In your cime clone, with your branch checked out, edit the file
-  `doc/source/conf.py`: edit the `version` and `release` variables
-  (these should probably be the same as the version name that will
-  appear in the dropdown menu) and anything else that needs to be
-  changed for this release (`copyright`, etc.)
-  
-- Build the documentation as described above, being sure to specify your
-  new directory for `BUILDDIR`.
+2. Install the tools required to build the documentation.
+```bash
+pip install -r $CIME/doc/requirements.txt
+```
+
+3. Checkout the `gh-pages` branch using either clone or worktree.
+```bash
+git clone -b gh-pages https://github.com/esmci/cime ../cime-gh-pages
+```
+or
+```bash
+git worktree add ../cime-gh-pages gh-pages
+```
+
+4. Update the `version` and `release` variables in `doc/source/conf.py` before building the docs.
+
+5. Build the docs and output to the `versions` directory in the `gh-pages` branch. Replace `<name>` with
+the branch name.
+```bash
+make BUILDDIR=../../cime-gh-pages/versions/<name> -C doc/ html
+```
+
+6. Edit the `versions.json` file in the `gh-pages` branch. This is a dictionary mapping the directory name to the display name in the documentation. If `test` was used for `<name>` above and the display name should be `Test` then you would add an entry like `"test": "Test",` to the file.
+```bash
+cd ../cime-gh-pages
+$EDITOR versions/versions.json
+```
+7. Commit your changes and push the branch.
+```bash
+git add .
+git commit -m <commit message>
+git push -u origin gh-pages
+```
 
 ## Generating PDF
 
