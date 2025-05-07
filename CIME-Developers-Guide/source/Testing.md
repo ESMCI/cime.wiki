@@ -235,11 +235,17 @@ docker run -v ${PWD}:/src/cime cime:latest bash
 
 docker run -v ${PWD}:/src/E3SM cime:latest bash
 ```
-# Continuous Intgeration Testing
+# Continuous Integeration Testing
 
 CIME uses Jenkins to run scripts_regression_tests nightly.  Latest results are on http://my.cdash.org/index.php?project=CIME.
 
 # Changes to Fortran or to the test scripts in SystemTests
+
+[2025-5-7  kdraeder: This section needs many updates.
+  \<root\> before '/utils/python' doesn't appear.
+  There is no longer (cesm3) a cime/utils/python,
+  README.unit_testing, update_acme_tests.py,
+  probably more, which I can't fix.]
 
 If there are changes to Fortran code in CIME or to the scripts in <root>/utils/python/CIME/SystemTests, you _**must**_ run the cime_developer tests.
 
