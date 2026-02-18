@@ -22,6 +22,28 @@ Many thousand of lines to handle.
 Replacing test scheduler with CWL. 
 Can type `create_test suitname` and CWL with a CWL engine could ship off to other machines.
 
+# February 18, 2026
+# Agenda
+
+### AI in Workflow
+- PR review + small fixes  
+- Test/doc generation  
+- Issue triage  
+- Failure analysis in CIME  
+
+### CLI & Packaging
+- XML refactor (scope + impact)  
+- Formalize public API  
+- Enforce SemVer rules  
+- Improve test coverage / CI  
+- Move `config_files.xml` out of CIME  
+- Remove symlinked tools from Cases (E3SM)  
+
+### Open Discussion
+
+# What happened?
+
+
 # Mar 30, 2022
 We talked about how to use black in development.  Decision to encourage use of .git/hooks.   `pre-commit --install` will do it for you.
 
