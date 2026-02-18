@@ -26,7 +26,6 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 ### Open Discussion
 
-# What happened?
 
 # Jul 6, 2022
 Discussed possible future developments.
