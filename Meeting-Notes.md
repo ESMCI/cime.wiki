@@ -21,11 +21,34 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 - Move `config_files.xml` out of CIME  
 - Remove symlinked tools from Cases (E3SM)  
 
-### What happened?
-
-
 ### Open Discussion
 
+### Take away
+- AI to be used in repo for code review, small fixes, test/doc generation, issue triage. Consensus ok with moving forward.
+- Need to be mindful with hallucinations (incorrect code/details).
+- Issue triage with chat in comments for AI to build context, possibly move straight to fix.
+
+- Add AI to CIME, could be new tool. Could assist in case anyalsis e.g. compile/crash errors. Maybe a one shot tool, could be a chat as well. Instruct LLM with system prompt (similar to AGENTS.md) where to find logs, build, run data. Would build up context before query LLM.
+
+- With LLM context is king when ensuring the LLM can accomplish task.
+
+- Can AI process entire repo? Would probably blow up the context. Need to process module by module. Finer grain is better. Being very specific improves accuracy.
+
+- XML/Case refactor (ensuring only XML classes modify the XML).
+
+- Refactor will clean up API and make way for a formal API (Case, TestScheduler, XML, etc).
+
+- Enforce SemVer rules. No breaking change tracking. Will fix workflow to start bumping minor. Looking to utilize Conventional Commits (https://www.conventionalcommits.org/en/v1.0.0/) to mark where bumps should occur.
+
+- Improve test coverage/CI, working on making testing easier. Refactoring API will help. Adding tools to assist. AI could assist and improving code coverage. Maybe block PR merge until tests added.
+
+- Possible to completely remove model `config_files.xml` from repo. Define a standard for using CIME in a repo e.g. (submodule and `cime_config` must be top-level). CIME will just know to go up a directory to find the model configuration.
+
+- Symlinked tools easy/convenient.
+- How can tools be found if not symlinked? Python virtual env with CIME installed as package.
+- Can average user setup virtual env and install CIME? May be complex, could provide templated script in repo that will checkout model, create venv, install CIME.
+- CIME could find model repo with runtime flag. Could be configured in user home e.g. ~/.cime/instances.json (just an example).
+- If user has multiple model repo clones but only one CIME. Each repo could have virtual env with specific CIME required.
 
 # Jul 6, 2022
 Discussed possible future developments.
