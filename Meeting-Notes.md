@@ -3,6 +3,21 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# March 18, 2026
+# Agenda
+
+### Review refactor/api plan
+https://github.com/ESMCI/cime/issues/4950
+
+### Version bump workflow
+Action uses [semantic-release](https://github.com/semantic-release/semantic-release). Merge messages need to follow [Angular Commit Message Conventions](https://github.com/angular/angular/blob/main/contributing-docs/commit-message-guidelines.md), appears to be almost identical to [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/). There are subtle differences and the latter is formalized. We should move forward with Conventional Commits, we can change GitHub action later if needed.
+
+TLDR;
+`fix...` bumps patch, `feat...` bumps minor, `BREAKING CHANGE:...` bumps major.
+
+### Open Discussion
+
+### Take Away
 
 # February 18, 2026
 # Agenda
