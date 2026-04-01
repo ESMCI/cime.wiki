@@ -12,6 +12,13 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 ## Open Discussion
 
 ## Take Away
+- Will standardize CIME usage e.g. top-level submodule and `cime_config` directory.
+- Rework CIME symlinks in case; refactor all tools under single `cime` entrypoint that will be symlinked. Tools will become light shell wrappers around entrypoint e.g. `case.setup` will call `./cime case_setup` (or something similar).
+- CIME container is now public. Reproduce anything that happens in GHCI.
+- Reviewed https://github.com/ESMCI/cime/pull/4951, functionality is fine, method needs updated name. Not replacing entire baseline phase only allowing additional baseline files.
+- NorE3SM to review CIME documentation for release.
+- Proposed adding stub-model; would be deterministic coupler + components. Will replace model specific testing in CIME CI. Replace current [Stub SystemTests](https://github.com/ESMCI/cime/blob/025f09aba0b72177df7e22705f0eadbe351b5add/CIME/SystemTests/system_tests_common.py#L1178) used to test CIME behavior. Will let AI take an initial shot at implementation.
+- `cime_developer` suite has broken tests `IRT` and `ERR`. Might have been affected by changes in archiving code, fails to restore from archive.
 
 # March 18, 2026
 # Agenda
