@@ -1,18 +1,17 @@
 The joint CIME development team has bi-weekly telecons to coordinate development. Most recent notes are at the top of this page.
 
-
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 # April 1, 2026
 # Agenda
-## Review new discussion issues
+### Review new discussion issues
 - https://github.com/ESMCI/cime/issues/4956
 
-## Rework CIME symlinks in case directory
+### Rework CIME symlinks in case directory
 
-# Open Discussion
+## Open Discussion
 
-# Take Away
+## Take Away
 
 # March 18, 2026
 # Agenda
