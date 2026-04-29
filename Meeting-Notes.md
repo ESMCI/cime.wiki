@@ -10,6 +10,8 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 ## Open Discussion
 
 ## Take Away
+- Will wait to [discuss](https://github.com/ESMCI/cime/issues/4973) with more people. If users come to CIME documentation as primary source, should we be including some model specific documentation. Can we generalize it in a way that the user can be walked through their specific use case e.g. I'm running model Y and need to modify our Makefile build, how do I identify this documentation?
+- Agent [run](https://github.com/ESMCI/cime/pull/4976) to resolve documentation [issue](https://github.com/ESMCI/cime/issues/4975) issue. 
 
 # April 1, 2026
 # Agenda
