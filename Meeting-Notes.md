@@ -4,12 +4,17 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 # May 27, 2026
 ## Agenda
-### Review new issues
+### Review new PRs
 - https://github.com/ESMCI/cime/pull/4960
 - https://github.com/ESMCI/cime/pull/4976
 - https://github.com/ESMCI/cime/pull/4982
 - https://github.com/ESMCI/cime/pull/4983
 - https://github.com/ESMCI/cime/pull/4984
+### Look at old PRs
+- https://github.com/ESMCI/cime/pull/4045
+- https://github.com/ESMCI/cime/pull/4574
+- https://github.com/ESMCI/cime/pull/4809
+- https://github.com/ESMCI/cime/pull/4925
 
 ## Open Discussion
 
