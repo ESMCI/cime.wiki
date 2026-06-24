@@ -11,6 +11,13 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 - MCP server #4993
 ## Open Discussion
 ## Take Away
+- Assign PR reviews to Bill Sacks or Chris Fischer, will review if time permits. **Note in PR body how warranted additional reviews are.**
+- Will include motivations in refactor PR's
+- #4976 will be merged, another documentation round will come to further clean up documentation context
+- Will update container to run rootless, improve compatibility when running on HPC
+- Work will start on MCP server
+- E3SM will move to Ninja for CMake build system. Support is being improved alongside the batched build feature
+- Chris Fischer from CESM is exploring turning on batched builds
 
 # May 27, 2026
 ## Agenda
