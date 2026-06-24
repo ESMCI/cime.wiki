@@ -2,6 +2,16 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# June 24, 2026
+## Agenda
+- #4984 and #4983 depend on #4982
+- #4976 has been updated and needs another review
+- #4960 looking into building the container rootless, will provide better compatibility on HPC
+- Converted refactor docs to issues #4996, #4997, #4998, #4999, #5000
+- MCP server #4993
+## Open Discussion
+## Take Away
+
 # May 27, 2026
 ## Agenda
 ### Review new PRs
