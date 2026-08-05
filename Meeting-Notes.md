@@ -4,6 +4,10 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 # August 05, 2026
 ## Agenda
+- Issues
+- PR reviews/status
+## Open Discussion
+## Take Away
 - Two issues (#5018, #5017) to support [Flux](https://flux-framework.org/), PRs (#5021, #5020) are made
 - #5015 Update cime_developer for all 28 test types, find common grid or create multiple "cime_developer" suites, move ciime_developer into GH CI.
 - #5014, fixed upstream, verify and close.
@@ -13,8 +17,6 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 - #5021, #5020 are done and will be merged
 - #5016 will merge to remove stale issue workflow
 - #4960 waiting to hear back from Sam, issue related to HPC podman and unmappable UID/GID
-## Open Discussion
-## Take Away
 
 # July 22, 2026
 ## Agenda
