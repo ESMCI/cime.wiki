@@ -16,7 +16,7 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 - #5022 will review and we can merge
 - #5021, #5020 are done and will be merged
 - #5016 will merge to remove stale issue workflow
-- #4960 waiting to hear back from Sam, issue related to HPC podman and unmappable UID/GID
+- #4960 waiting to hear back from Sam. Issue related to HPC podman and unmappable UID/GID. Should probably merge PR, move discussion to issue and update docs later once we have a resolution
 
 # July 22, 2026
 ## Agenda
