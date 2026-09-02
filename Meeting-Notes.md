@@ -9,7 +9,12 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 ## Open Discussion
 
 Issue:  Some HPCs have old python on their compute nodes AND the only way to bring in a new one is to "module load python" in your bashrc.
+
 Claude analysis of python 3.6 and cime:  https://claude.ai/code/artifact/f531bdbb-ab5e-4a54-bb2e-e9b6840c6ad9
+
+How much do we really use in versions greater then 3.6?
+
+Yes.   We may be able to relax below 3.9 but don't want to remove the hard exit because then you get a bizzare stack trace error.
 
 ## Take Away
 
