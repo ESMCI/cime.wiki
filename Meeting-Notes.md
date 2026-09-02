@@ -17,6 +17,13 @@ How much do we really use in versions greater then 3.6?
 Yes.   We may be able to relax below 3.9 but don't want to remove the hard exit because then you get a bizzare stack trace error.
 
 ## Take Away
+- Moving forward with drafting AI usage policy for CIME.
+- Will keep hard version check, and minimum at 3.9. Early failures are preferred, will only support non end-of-life python versions.
+- Depenedabot was enabled, only concerns dev tooling, will merge and update as suggested.
+- Aware `--keep` isn't working, will watch for PR to review.
+- Set aside time in future meeting to discuss groups testing workflows.
+- CESM ok to document Makefile flags (#4974) in CIME documentation.
+- Working to restore `cime_developer`, will open up talks about removing unused test types, should be testing all types we offer, working on a "stub" model to better instrument test types (speed up testing, remove dependency on actual model for testing, better cover edge cases).
 
 # August 05, 2026
 ## Agenda
