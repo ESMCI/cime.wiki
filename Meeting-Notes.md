@@ -4,6 +4,13 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
 # August 05, 2026
 ## Agenda
+- AI usage policy, PR template (provider, model), updating contributing (every commit is responsibility of a person)
+- Hard python requirement check, do we need it? Can we support just stating what we officially support?
+## Open Discussion
+## Take Away
+
+# August 05, 2026
+## Agenda
 - Issues
 - PR reviews/status
 ## Open Discussion
