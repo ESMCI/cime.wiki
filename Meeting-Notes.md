@@ -7,6 +7,10 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 - AI usage policy, PR template (provider, model), updating contributing (every commit is responsibility of a person)
 - Hard python requirement check, do we need it? Can we support just stating what we officially support?
 ## Open Discussion
+
+Issue:  Some HPCs have old python on their compute nodes AND the only way to bring in a new one is to "module load python" in your bashrc.
+Claude analysis of python 3.6 and cime:  https://claude.ai/code/artifact/f531bdbb-ab5e-4a54-bb2e-e9b6840c6ad9
+
 ## Take Away
 
 # August 05, 2026
