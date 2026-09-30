@@ -9,6 +9,12 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 - Repo Merge policy
 ## Open Discussion
 ## Take Away
+- CI Fixed, another issue came up (Jason is fixing it)
+- AI policy initial review, will update with changes for second review
+- Updating AGENTS.md, adding some generic controls, fix split logic wording, don't always prefer pytest conventions. Add tool to make agent running tests more reliable
+- No repo merge policy, concensus to keep using just merges, interactive rebase to squash when necessary
+- #5066, should be good to move forward with
+- #5063, should use the `Config` class to opt into behavior, E3SM can add it to customize.py file, default should be `true`
 
 # Sept 16, 2026
 ## Agenda
