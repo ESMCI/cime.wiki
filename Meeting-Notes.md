@@ -2,7 +2,20 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
-# August 05, 2026
+# Sept 30, 2026
+## Agenda
+- Broken CI, now fixed (broken test in master that passed on fix branch
+- AI policy changes
+- Repo Merge policy
+## Open Discussion
+## Take Away
+
+# Sept 16, 2026
+## Agenda
+## Open Discussion
+## Take Away
+
+# Sept 2, 2026
 ## Agenda
 - AI usage policy, PR template (provider, model), updating contributing (every commit is responsibility of a person)
 - Hard python requirement check, do we need it? Can we support just stating what we officially support?
