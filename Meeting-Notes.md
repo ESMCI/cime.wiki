@@ -2,6 +2,13 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Oct 14, 2026
+## Agenda
+- State of CI
+- CESM branch/tag
+## Open Discussion
+## Take Away
+
 # Sept 30, 2026
 ## Agenda
 - Broken CI, now fixed (broken test in master that passed on fix branch
