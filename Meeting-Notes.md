@@ -8,6 +8,16 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 - CESM branch/tag
 ## Open Discussion
 ## Take Away
+- CI is good again, re-enabled fortran tests
+- AI policy will be merged
+- AGENTS.md updated and adding tools/skills to empower agents
+- #5028 Jason review
+- #5024 needs CESM review
+- #5026 Doesn't effect E3SM, rebase, free to merge when tests pass
+- #4989 Rebase, Jason review
+- #4083 Rebase, then merge once tests pass
+- Cleaned up PRs
+- CESM branch/tagging, modify GH CI workflow in new branch, waiting a few days to create branch, need build status fix #5085
 
 # Sept 30, 2026
 ## Agenda
