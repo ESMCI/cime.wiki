@@ -7,6 +7,9 @@ Testing dashboard: http://my.cdash.org/index.php?project=CIME
 - PRs
 ## Open Discussion
 ## Take Away
+- #5098 Merged no likely to impact E3SM
+- #5097 Jim solved issue, another test was modify config_machines
+- #5090 Symlink skills, add .gitignore, add comment to .gitignore entry
 
 # Oct 14, 2026
 ## Agenda
