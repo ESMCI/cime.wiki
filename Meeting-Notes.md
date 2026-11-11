@@ -2,6 +2,12 @@ The joint CIME development team has bi-weekly telecons to coordinate development
 
 Testing dashboard: http://my.cdash.org/index.php?project=CIME
 
+# Nov 11, 2026
+## Agenda
+- PRs
+## Open Discussion
+## Take Away
+
 # Oct 28, 2026
 ## Agenda
 - PRs
